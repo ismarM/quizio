@@ -1,0 +1,82 @@
+﻿M01 - matrika sledljivosti
+d00a03bad8de449c04dfa47d58d24e145811ec45
+ripgrep 15.2.0
+
+Prijava in seja
+> rg --no-heading -n -H -- 'signInWithEmailAndPassword\(auth, email, password\)' 'next/src/app/login/LoginForm.tsx'
+next/src/app/login/LoginForm.tsx:96:      const result = await signInWithEmailAndPassword(auth, email, password);
+> rg --no-heading -n -H -- 'await adminAuth.createSessionCookie' 'next/src/app/api/session/route.ts'
+next/src/app/api/session/route.ts:106:    const sessionCookie = await adminAuth.createSessionCookie(idToken, {
+> rg --no-heading -n -H -- 'TC-01-04 preferences survive a new session' 'testing/functional_testing/tests/01-theme-language.spec.ts'
+testing/functional_testing/tests/01-theme-language.spec.ts:135:    test("TC-01-04 preferences survive a new session", async ({ browser, baseURL }) => {
+Sledi potrjene: True
+
+Brskanje in podrobnosti
+> rg --no-heading -n -H -- '<QuizBrowser' 'next/src/app/quizzes/page.tsx'
+next/src/app/quizzes/page.tsx:57:        <QuizBrowser quizzes={quizzes} />
+> rg --no-heading -n -H -- '<QuizDetailCard' 'next/src/app/quizzes/[id]/page.tsx'
+next/src/app/quizzes/[id]/page.tsx:70:          <QuizDetailCard
+> rg --no-heading -n -H -- 'await searchQuiz\(page, quiz.title|await expect\(page\).toHaveURL.*quizzes/' 'testing/functional_testing/omar/support.ts'
+testing/functional_testing/omar/support.ts:132:  await searchQuiz(page, quiz.title, "/admin");
+testing/functional_testing/omar/support.ts:155:  await searchQuiz(page, quiz.title, "/quizzes");
+testing/functional_testing/omar/support.ts:157:  await expect(page).toHaveURL(`/quizzes/${quiz.id}`);
+> rg --no-heading -n -H -- 'await startQuiz\(userPage, quiz\)' 'testing/functional_testing/omar/scenarios.spec.ts'
+testing/functional_testing/omar/scenarios.spec.ts:60:    await startQuiz(userPage, quiz);
+Sledi potrjene: True
+
+Skrbniško upravljanje
+> rg --no-heading -n -H -- 'func .* CreateQuiz\(' 'backend/internal/httpapi/quizzes/create_quiz.go'
+backend/internal/httpapi/quizzes/create_quiz.go:22:func (h *Handler) CreateQuiz(w http.ResponseWriter, r *http.Request) {
+> rg --no-heading -n -H -- 'func .* PublishQuiz\(' 'backend/internal/httpapi/quizzes/publish_quiz.go'
+backend/internal/httpapi/quizzes/publish_quiz.go:28:func (h *Handler) PublishQuiz(w http.ResponseWriter, r *http.Request) {
+> rg --no-heading -n -H -- 'TC-02-02 create a minimal quiz' 'testing/functional_testing/tests/02-admin-create-quiz.spec.ts'
+testing/functional_testing/tests/02-admin-create-quiz.spec.ts:191:    test("TC-02-02 create a minimal quiz", async ({ page }) => {
+> rg --no-heading -n -H -- 'ISM-FT-01.*objava osnutka' 'testing/functional_testing/ismar/scenarios.spec.ts'
+testing/functional_testing/ismar/scenarios.spec.ts:9:test("ISM-FT-01 – objava osnutka in dostop uporabnika", async ({ page, browser }, testInfo) => {
+Sledi potrjene: True
+
+Sestavljanje vprašanj
+> rg --no-heading -n -H -- 'qtx.CreateQuestion|qtx.CreateAnswer' 'backend/internal/httpapi/quizzes/create_quiz.go'
+backend/internal/httpapi/quizzes/create_quiz.go:90:		questionRow, err := qtx.CreateQuestion(ctx, sqlc.CreateQuestionParams{
+backend/internal/httpapi/quizzes/create_quiz.go:106:			answerRow, err := qtx.CreateAnswer(ctx, sqlc.CreateAnswerParams{
+> rg --no-heading -n -H -- 'TC-02-03 create a full quiz' 'testing/functional_testing/tests/02-admin-create-quiz.spec.ts'
+testing/functional_testing/tests/02-admin-create-quiz.spec.ts:212:    test("TC-02-03 create a full quiz", async ({ page }) => {
+Sledi potrjene: True
+
+Reševanje in shranjevanje odgovorov
+> rg --no-heading -n -H -- 'UpsertAttemptQuestion' 'backend/internal/httpapi/attempts/update_attempt_status.go'
+backend/internal/httpapi/attempts/update_attempt_status.go:107:		if err := h.queries.UpsertAttemptQuestion(r.Context(), sqlc.UpsertAttemptQuestionParams{
+> rg --no-heading -n -H -- 'OMR-FT-02.*osvežitev|restored.json' 'ZK_NALOGE/ZK_naloga6/omar/testi/additional.spec.ts'
+ZK_NALOGE/ZK_naloga6/omar/testi/additional.spec.ts:133:test("OMR-FT-02 – osvežitev, ponovno odprtje, dva zavihka in izpad povezave", async ({ browser }, testInfo) => {
+ZK_NALOGE/ZK_naloga6/omar/testi/additional.spec.ts:152:    expect((await restored.json()).responses).toHaveLength(1);
+Sledi potrjene: True
+
+Zaključek in rezultat
+> rg --no-heading -n -H -- 'h.buildAttemptResult' 'backend/internal/httpapi/attempts/finish_attempt.go'
+backend/internal/httpapi/attempts/finish_attempt.go:65:	result, err := h.buildAttemptResult(r.Context(), attemptDTO, quizID, true)
+> rg --no-heading -n -H -- 'ISM-FT-02.*ročna oddaja in rezultat 2/5' 'testing/functional_testing/ismar/scenarios.spec.ts'
+testing/functional_testing/ismar/scenarios.spec.ts:29:test("ISM-FT-02 – ročna oddaja in rezultat 2/5", async ({ page, browser }, testInfo) => {
+> rg --no-heading -n -H -- 'OMR-FT-02.*samodejno zaključi' 'testing/functional_testing/omar/scenarios.spec.ts'
+testing/functional_testing/omar/scenarios.spec.ts:49:test("OMR-FT-02 – poskus se samodejno zaključi po izteku časa", async ({ browser }, testInfo) => {
+Sledi potrjene: True
+
+Zgodovina in nastavitve
+> rg --no-heading -n -H -- '/api/users/me/submissions' 'next/src/app/dashboard/page.tsx'
+next/src/app/dashboard/page.tsx:94:        `/api/users/me/submissions?limit=${DASHBOARD_SUBMISSIONS_LIMIT}&offset=0`
+> rg --no-heading -n -H -- 'func .* UpdatePreferences\(' 'backend/internal/httpapi/users/update_preferences.go'
+backend/internal/httpapi/users/update_preferences.go:20:func (h *Handler) UpdatePreferences(w http.ResponseWriter, r *http.Request) {
+> rg --no-heading -n -H -- 'TC-03-01 the finished attempt is listed' 'testing/functional_testing/tests/03-attempt-history.spec.ts'
+testing/functional_testing/tests/03-attempt-history.spec.ts:30:  test("TC-03-01 the finished attempt is listed", async ({ page }) => {
+> rg --no-heading -n -H -- 'TC-01-02 save the dark theme' 'testing/functional_testing/tests/01-theme-language.spec.ts'
+testing/functional_testing/tests/01-theme-language.spec.ts:101:    test("TC-01-02 save the dark theme", async ({ page }) => {
+Sledi potrjene: True
+
+Lestvica
+> rg --no-heading -n -H -- 'func .* StreamLeaderboard\(' 'backend/internal/httpapi/quizzes/stream_leaderboard.go'
+backend/internal/httpapi/quizzes/stream_leaderboard.go:25:func (h *Handler) StreamLeaderboard(w http.ResponseWriter, r *http.Request) {
+> rg --no-heading -n -H -- 'OMR-FT-03.*prek SSE|row.toContainText' 'testing/functional_testing/omar/scenarios.spec.ts'
+testing/functional_testing/omar/scenarios.spec.ts:92:test("OMR-FT-03 – lestvica se prek SSE posodobi brez osvežitve", async ({ browser }, testInfo) => {
+Sledi potrjene: True
+
+I = 8 od 8
+M01 = 100 %

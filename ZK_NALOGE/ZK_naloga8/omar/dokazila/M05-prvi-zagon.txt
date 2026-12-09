@@ -1,0 +1,37 @@
+﻿
+Running 1 test using 1 worker
+
+
+
+[1/1] ZK_NALOGE\ZK_naloga8\omar\M05.spec.ts:8:5 › M05 – obnovitev shranjenega odgovora po zaprtju zavihka
+  1) ZK_NALOGE\ZK_naloga8\omar\M05.spec.ts:8:5 › M05 – obnovitev shranjenega odgovora po zaprtju zavihka 
+
+    Error: expect(page).toHaveURL(expected) failed
+
+    Expected pattern: /\/quizzes$/
+    Received string:  "http://localhost:3000/login"
+    Timeout: 5000ms
+
+    Call log:
+      - Expect "toHaveURL" with timeout 5000ms
+        14 × locator resolved to <html lang="en" class="h-full antialiased font-sans">…</html>
+           - unexpected value "http://localhost:3000/login"
+
+
+       at ..\..\..\testing\functional_testing\omar\support.ts:82
+
+      80 |     await page.locator("#password").fill("", { timeout: 1000 }).catch(() => undefined);
+      81 |     try {
+    > 82 |       await expect(page).toHaveURL(/\/quizzes$/);
+         |                          ^
+      83 |       break;
+      84 |     } catch (error) {
+      85 |       const networkError = page.getByText("Firebase: Error (auth/network-request-failed).", { exact: true });
+        at login (C:\Users\Korisnik\Documents\Faks\2. letnik\Praktikum\Quizio-projekt\Praktikum\quizio\testing\functional_testing\omar\support.ts:82:26)
+        at C:\Users\Korisnik\Documents\Faks\2. letnik\Praktikum\Quizio-projekt\Praktikum\quizio\ZK_NALOGE\ZK_naloga8\omar\M05.spec.ts:18:5
+
+    Error Context: ..\..\..\..\..\..\..\AppData\Local\Temp\quizio-naloga8-playwright\M05-M05-–-obnovitev-shranjenega-odgovora-po-zaprtju-zavihka\error-context.md
+
+
+  1 failed
+    ZK_NALOGE\ZK_naloga8\omar\M05.spec.ts:8:5 › M05 – obnovitev shranjenega odgovora po zaprtju zavihka 

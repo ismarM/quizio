@@ -1,0 +1,332 @@
+Deluj kot strokovnjak za zagotavljanje kakovosti programske opreme (Software Quality Assurance) in pripravi dokumentacijo za fakultetni predmet Zagotavljanje kakovosti na obstoječem projektu Quizio.
+
+## 1. Navodilo naloge
+Na izbranem projektu boste izvedli presojo kakovosti po postopku ISO/IEC 25040. Na podlagi modela ISO/IEC 25010:2023 izberite 3–4 karakteristike kakovosti, ki so za vaš projekt najpomembnejše, in izbiro utemeljite. 
+Za vsako izbrano podkarakteristiko določite vsaj eno merljivo metriko, kriterije odločanja (mejne vrednosti) in način merjenja. 
+Za vsako metriko nato preverite, ali res meri izbrano podkarakteristiko, ali jo je na vašem projektu mogoče izmeriti in na čem temelji mejna vrednost. Meritve za sedaj še ne izvedete.
+
+## 2. Analiza obstoječega projekta
+Pred pripravo dokumentacije podrobno analiziraj trenutno stanje projekta Quizio v lokalnem repozitoriju.
+
+Preglej predvsem:
+
+- README in projektno dokumentacijo.
+- Strukturo projekta in uporabljene tehnologije.
+- Implementirane funkcionalnosti aplikacije.
+- Arhitekturo aplikacije.
+- Uporabniške vmesnike in uporabniške scenarije.
+- Poslovno logiko aplikacije.
+- Podatkovno bazo in komunikacijo med komponentami, če obstajata.
+- Obstoječe avtomatizirane in ročne teste.
+- Predhodne naloge pri predmetu Zagotavljanje kakovosti.
+- Mapo `ZK_NALOGE`, predvsem podmape uporabnika `omar`.
+- Predhodno pripravljene testne scenarije, testne primere, poročila o testiranju in evidentirane napake.
+Ugotovi, katere funkcionalnosti so dejansko implementirane in katere so samo načrtovane.
+
+Vse ugotovitve utemelji z dejanskimi datotekami in komponentami projekta. Ne izmišljaj si funkcionalnosti, tehnologij, zahtev ali rezultatov testiranja.
+
+## 3. Opredelitev presoje kakovosti
+Pripravi uvodno poglavje, ki vsebuje:
+
+- Kratek opis aplikacije Quizio.
+- Namen presoje kakovosti.
+- Predmet in obseg presoje.
+- Ciljne uporabnike aplikacije.
+- Najpomembnejše uporabniške scenarije.
+- Pričakovane lastnosti kakovostne aplikacije.
+- Omejitve presoje.
+Presojo strukturiraj skladno s postopkom ISO/IEC 25040. Uporabi različico ISO/IEC 25040:2024, razen če fakultetno gradivo izrecno zahteva drugo različico.
+
+Izvedi samo aktivnosti, povezane z opredelitvijo zahtev, specifikacijo in načrtovanjem presoje. Aktivnosti dejanskega merjenja in vrednotenja rezultatov pusti za naslednjo nalogo.
+
+## 4. Izbira karakteristik kakovosti
+Uporabi izključno model kakovosti ISO/IEC 25010:2023.
+
+Najprej razmisli o vseh devetih karakteristikah:
+
+- Functional suitability
+- Performance efficiency
+- Compatibility
+- Interaction capability
+- Reliability
+- Security
+- Maintainability
+- Flexibility
+- Safety
+Na podlagi analize projekta izberi tri ali štiri najpomembnejše karakteristike.
+
+Predlagane karakteristike za Quizio so:
+
+1. Functional suitability – funkcionalna ustreznost.
+2. Interaction capability – sposobnost interakcije z uporabnikom.
+3. Reliability – zanesljivost.
+4. Performance efficiency – učinkovitost delovanja.
+Če ugotoviš, da je katera druga karakteristika za projekt pomembnejša, jo lahko izbereš namesto predlagane, vendar spremembo jasno utemelji.
+
+Za vsako izbrano karakteristiko opiši:
+
+- Kaj karakteristika pomeni.
+- Zakaj je pomembna za Quizio.
+- Na katere funkcionalnosti aplikacije se nanaša.
+- Kakšne posledice bi imela nezadostna kakovost.
+- Katere podkarakteristike bodo vključene v presojo.
+Na kratko utemelji tudi, zakaj preostale karakteristike niso bile vključene.
+
+Uporabljaj pravilna poimenovanja iz različice ISO/IEC 25010:2023. Ne mešaj terminologije iz različic 2011 in 2023.
+
+## 5. Izbira podkarakteristik
+Za vsako izbrano karakteristiko izberi relevantne podkarakteristike, ki jih je mogoče smiselno presojati na projektu Quizio.
+
+Kot izhodišče uporabi naslednje podkarakteristike:
+
+### Funkcionalna ustreznost
+
+- Functional completeness – funkcionalna popolnost.
+- Functional correctness – funkcionalna pravilnost.
+- Functional appropriateness – funkcionalna primernost.
+
+### Sposobnost interakcije
+
+- Learnability – učljivost.
+- Operability – operabilnost.
+- User error protection – zaščita pred napakami uporabnika.
+- Self-descriptiveness – samoopisnost.
+- Druge relevantne podkarakteristike, če jih analiza projekta upravičuje.
+
+### Zanesljivost
+
+- Faultlessness – brezhibnost.
+- Availability – razpoložljivost.
+- Fault tolerance – odpornost proti napakam.
+- Recoverability – obnovljivost.
+
+### Učinkovitost delovanja
+
+- Time behaviour – časovno obnašanje.
+- Resource utilization – izraba virov.
+- Capacity – zmogljivost.
+Ni treba izbrati vseh podkarakteristik posamezne karakteristike, če navodilo predmeta tega izrecno ne zahteva. Za izpuščene podkarakteristike navedi razlog.
+
+Izberi približno 8–12 relevantnih podkarakteristik skupaj, če to omogoča smiselno in dovolj obsežno presojo projekta.
+
+## 6. Določitev merljivih metrik
+Za vsako izbrano podkarakteristiko določi najmanj eno merljivo metriko.
+
+Vsaka metrika mora imeti:
+
+- Enolično oznako, na primer M01.
+- Ime metrike.
+- Pripadajočo karakteristiko.
+- Pripadajočo podkarakteristiko.
+- Namen metrike.
+- Definicijo metrike.
+- Matematično formulo oziroma natančen način izračuna.
+- Pomen vseh spremenljivk v formuli.
+- Mersko enoto.
+- Vir podatkov.
+- Način merjenja.
+- Predvideno orodje za merjenje.
+- Potrebne pogoje in okolje merjenja.
+- Mejno vrednost.
+- Kriterije odločanja.
+- Utemeljitev mejne vrednosti.
+Metrike morajo biti konkretne, objektivne, ponovljive in povezane z dejansko implementacijo aplikacije Quizio.
+
+Možni primeri metrik, ki jih prilagodi dejanskemu projektu:
+
+- Delež implementiranih zahtevanih funkcionalnosti.
+- Delež pravilno izvedenih funkcionalnih testov.
+- Pravilnost izračuna rezultatov kviza.
+- Čas, potreben za izvedbo uporabniškega scenarija.
+- Delež uspešno izvedenih uporabniških nalog brez pomoči.
+- Delež nepravilnih uporabniških vnosov, ki jih aplikacija pravilno zavrne.
+- Delež uspešno zaključenih uporabniških sej brez sistemskih napak.
+- Čas obnovitve po prekinitvi delovanja.
+- Odzivni čas aplikacije.
+- Poraba delovnega pomnilnika.
+- Največje število sočasnih uporabnikov ob sprejemljivem odzivnem času.
+To so samo predlogi. Uporabi jih izključno, če ustrezajo analiziranemu projektu.
+
+Ne uporabljaj subjektivnih ocen brez jasno definiranega načina merjenja.
+
+## 7. Kriteriji odločanja
+Za vsako metriko določi konkretne številčne mejne vrednosti.
+
+Kjer je smiselno, uporabi tri ravni:
+
+- Ustrezno.
+- Delno ustrezno.
+- Neustrezno.
+Primer:
+
+Metrika: delež pravilno izvedenih funkcionalnih testov.
+
+Formula: M = (A / B) × 100 %
+
+A = število uspešno izvedenih testnih primerov.
+
+B = skupno število izvedenih testnih primerov.
+
+Kriteriji:
+
+- Ustrezno: M ≥ 95 %.
+- Delno ustrezno: 85 % ≤ M < 95 %.
+- Neustrezno: M < 85 %.
+Za kritične funkcionalnosti razmisli o strožjih kriterijih, na primer zahtevi po 100-odstotni pravilnosti.
+
+Zagotoviti moraš, da se intervali ne prekrivajo in da med njimi ni vrzeli.
+
+Vsako mejno vrednost posebej utemelji. Utemeljitev lahko temelji na:
+
+- Funkcionalnih zahtevah projekta.
+- Pričakovanjih uporabnikov.
+- Kritičnosti posamezne funkcionalnosti.
+- Strokovni literaturi.
+- Priznanih priporočilih.
+- Primerljivih aplikacijah.
+- Razumno določenih projektnih kriterijih.
+Ne trdi, da ISO/IEC 25010 ali ISO/IEC 25040 predpisujeta konkretne številčne mejne vrednosti, če tega ni mogoče dokazati.
+
+Če mejno vrednost določiš sam na podlagi potreb projekta, jo jasno označi kot predlagani projektni kriterij sprejemljivosti.
+
+Ne predstavljaj predlaganih mejnih vrednosti kot dejansko dosežene rezultate.
+
+## 8. Preverjanje ustreznosti metrik
+Za vsako metriko posebej izvedi konceptualno preverjanje, ki odgovori na naslednja tri obvezna vprašanja:
+
+### Veljavnost
+Ali metrika dejansko meri izbrano podkarakteristiko kakovosti?
+
+Pojasni povezavo med metriko in podkarakteristiko. Preveri, ali gre za neposredno meritev ali posredni kazalnik.
+
+### Izvedljivost
+Ali je metriko mogoče izmeriti na trenutnem projektu Quizio?
+
+Navedi:
+
+- Katere komponente projekta so potrebne.
+- Kateri podatki so potrebni.
+- Katera orodja bodo potrebna.
+- Ali je treba pripraviti dodatne testne primere oziroma testno okolje.
+- Ali je meritev mogoča brez sprememb produkcijske kode.
+- Katere omejitve obstajajo.
+
+### Utemeljenost mejne vrednosti
+Na čem temelji izbrana mejna vrednost?
+
+Pojasni, zakaj je določena vrednost primerna za Quizio in kakšne posledice bi imelo njeno nedoseganje.
+
+Če posamezna metrika ne meri ustrezne podkarakteristike ali je ni mogoče smiselno izmeriti, jo nadomesti z bolj primerno metriko.
+
+Pripravi pregledno validacijsko tabelo s stolpci:
+
+| ID metrike | Podkarakteristika | Ali meri pravo lastnost? | Utemeljitev veljavnosti | Ali je merljiva? | Pogoji merjenja | Osnova mejne vrednosti | Omejitve |
+
+Tabela mora vsebovati vse izbrane metrike.
+
+## 9. Načrt prihodnjega merjenja
+Za vsako metriko pripravi postopek, po katerem jo bo mogoče izmeriti pri naslednji nalogi.
+
+Opredeli:
+
+- Pripravo testnega okolja.
+- Potrebne vhodne podatke.
+- Predvideno število ponovitev oziroma velikost vzorca.
+- Korake izvajanja meritev.
+- Način zbiranja rezultatov.
+- Način izračuna metrike.
+- Primerjavo rezultata z mejnimi vrednostmi.
+- Način dokumentiranja dokazov.
+Kjer je mogoče, ponovno uporabi testne scenarije in testne primere iz predhodnih nalog uporabnika `omar`.
+
+Izberi orodja, ki so združljiva s tehnologijami obstoječega projekta. Ne predlagaj nepotrebnih orodij samo zaradi večjega obsega dokumentacije.
+
+## 10. Struktura končnega poročila
+Ustvari datoteko:
+
+`ZK_NALOGE/ZK_naloga7/omar/POROCILO.md`
+
+Če repozitorij uporablja drugačno poimenovanje map, upoštevaj obstoječo strukturo.
+
+Poročilo naj vsebuje naslednja poglavja:
+
+1. Uvod.
+2. Predstavitev projekta Quizio.
+3. Namen in obseg presoje kakovosti.
+4. Postopek presoje po ISO/IEC 25040.
+5. Izbira in utemeljitev karakteristik kakovosti.
+6. Izbira podkarakteristik kakovosti.
+7. Definicije metrik kakovosti.
+8. Kriteriji odločanja in utemeljitev mejnih vrednosti.
+9. Preverjanje veljavnosti in izvedljivosti metrik.
+10. Načrt prihodnjega merjenja.
+11. Omejitve presoje.
+12. Zaključek.
+13. Viri in literatura.
+Vključi tudi osrednjo pregledno tabelo:
+
+| ID | Karakteristika | Podkarakteristika | Metrika | Formula in enota | Način merjenja | Ustrezno | Delno ustrezno | Neustrezno | Utemeljitev kriterija |
+
+Za vsako metriko poleg tabele pripravi podrobnejšo razlago in postopek merjenja.
+
+Uporabi uradne vire:
+
+- ISO/IEC 25010:2023: [https://www.iso.org/standard/78176.html](https://www.iso.org/standard/78176.html)
+- ISO/IEC 25040:2024: [https://www.iso.org/standard/83467.html](https://www.iso.org/standard/83467.html)
+- ISO/IEC 25023 kot morebitni dodatni vir za oblikovanje metrik, ob upoštevanju razlik med različicami modela kakovosti.
+Ne izmišljaj si bibliografskih virov, številk poglavij standardov ali citatov. Če polno besedilo standarda ni dostopno, to jasno navedi.
+
+## 11. Slog pisanja
+Celotno dokumentacijo napiši v slovenščini.
+
+Poročilo napiši tako, kot bi ga pripravil študent drugega letnika informatike pri predmetu Zagotavljanje kakovosti.
+
+Uporabi naraven, strokoven in razumljiv jezik. Piši v prvi osebi množine, na primer:
+
+- Za presojo kakovosti smo izbrali ...
+- Na podlagi analize aplikacije smo določili ...
+- Pri naslednji nalogi bomo metriko izmerili ...
+Izogibaj se nepotrebnemu ponavljanju, generičnim opisom in pretirano akademskemu jeziku.
+
+Vsebina naj bo konkretno povezana s projektom Quizio in ne splošno poročilo, ki bi ga lahko uporabili za katerokoli aplikacijo.
+
+## 12. Stroge omejitve
+
+- Ne izvajaj dejanskih meritev.
+- Ne zaganjaj avtomatiziranih testov.
+- Ne izvajaj obremenitvenih testov.
+- Ne izvajaj benchmarkov.
+- Ne izvajaj statične analize z namenom pridobivanja rezultatov metrik.
+- Ne izmišljaj si rezultatov meritev.
+- Ne spreminjaj produkcijske kode.
+- Ne dodajaj novih funkcionalnosti.
+- Ne spreminjaj obstoječih testov.
+- Ne spreminjaj dokumentacije drugih članov skupine.
+- Ne briši obstoječih datotek.
+- Ne izvajaj commitov ali pushov brez mojega dovoljenja.
+Dovoljeni so pregled izvorne kode, pregled dokumentacije, analiza obstoječih testnih primerov in priprava dokumentacije za prihodnjo presojo.
+
+## 13. Končno preverjanje
+Pred zaključkom preveri:
+
+- Ali so izbrane 3–4 karakteristike kakovosti.
+- Ali so vse karakteristike in podkarakteristike skladne z ISO/IEC 25010:2023.
+- Ali je izbor utemeljen z dejanskim stanjem projekta Quizio.
+- Ali ima vsaka izbrana podkarakteristika najmanj eno metriko.
+- Ali ima vsaka metrika natančno definicijo in način merjenja.
+- Ali ima vsaka metrika jasne mejne vrednosti.
+- Ali je vsaka mejna vrednost utemeljena.
+- Ali je preverjena veljavnost vsake metrike.
+- Ali je preverjena izvedljivost vsake metrike.
+- Ali je mogoče načrtovane meritve pozneje ponoviti.
+- Ali poročilo v celoti izpolnjuje navodilo naloge.
+- Ali so vse meritve ostale neizvedene.
+Po izdelavi dokumentacije mi v pogovoru izpiši:
+
+1. Katere karakteristike si izbral in zakaj.
+2. Katere podkarakteristike si vključil.
+3. Koliko metrik si pripravil.
+4. Katere datoteke si ustvaril.
+5. Kaj bo potrebno pripraviti za naslednjo fazo merjenja.
+6. Morebitne omejitve in manjkajoče informacije.
+Nalogo izvedi v celoti samostojno na podlagi analize obstoječega repozitorija. Končni rezultat naj bo dokumentacija, pripravljena za pregled in oddajo pri predmetu Zagotavljanje kakovosti.

@@ -1,0 +1,22 @@
+﻿
+Running 1 test using 1 worker
+
+
+
+[1/1] ZK_NALOGE\ZK_naloga8\omar\M07.spec.ts:5:5 › M07 – zmogljivost seznama kategorij
+ZK_NALOGE\ZK_naloga8\omar\M07.spec.ts:5:5 › M07 – zmogljivost seznama kategorij
+{"rate":8,"startedAt":"2026-12-09T10:22:09.192Z","durationSeconds":120.65,"attempts":968,"failures":0,"incompleteAtStop":8,"observedRequestsPerSecond":8.023207625362618,"statusCounts":{"200":960},"networkErrors":0,"timeouts":0,"invalidBodies":0,"failureRate":0,"p95Ms":546.7094,"passes":true}
+
+{"rate":9,"startedAt":"2026-12-09T10:24:09.861Z","durationSeconds":120.7,"attempts":1089,"failures":0,"incompleteAtStop":9,"observedRequestsPerSecond":9.022369511184756,"statusCounts":{"200":1080},"networkErrors":0,"timeouts":0,"invalidBodies":0,"failureRate":0,"p95Ms":633.8581,"passes":true}
+
+{"rate":10,"startedAt":"2026-12-09T10:26:10.566Z","durationSeconds":120.69,"attempts":1210,"failures":0,"incompleteAtStop":10,"observedRequestsPerSecond":10.02568564089817,"statusCounts":{"200":1200},"networkErrors":0,"timeouts":0,"invalidBodies":0,"failureRate":0,"p95Ms":556.0579,"passes":true}
+
+{"rate":11,"startedAt":"2026-12-09T10:28:11.262Z","durationSeconds":120.62,"attempts":1329,"failures":0,"incompleteAtStop":11,"observedRequestsPerSecond":11.018073288011937,"statusCounts":{"200":1318},"networkErrors":0,"timeouts":0,"invalidBodies":0,"failureRate":0,"p95Ms":646.0888,"passes":true}
+
+{"rate":12,"startedAt":"2026-12-09T10:30:11.892Z","durationSeconds":120.71,"attempts":1452,"failures":0,"incompleteAtStop":12,"observedRequestsPerSecond":12.028829425896777,"statusCounts":{"200":1440},"networkErrors":0,"timeouts":0,"invalidBodies":0,"failureRate":0,"p95Ms":657.2509,"passes":true}
+
+M07 Rmax: 12 zahtev/s
+
+  Slow test file: ZK_NALOGE\ZK_naloga8\omar\M07.spec.ts (10.2m)
+  Consider running tests from slow files in parallel. See: https://playwright.dev/docs/test-parallel
+  1 passed (10.2m)

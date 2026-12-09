@@ -1,0 +1,102 @@
+[
+  {
+    "repetition": 1,
+    "quizId": 1,
+    "attemptId": 1,
+    "restoredInMs": 856.661,
+    "sameAttempt": true,
+    "savedAnswer": true,
+    "lastStep": "končano",
+    "passes": true
+  },
+  {
+    "repetition": 2,
+    "quizId": 2,
+    "attemptId": 2,
+    "restoredInMs": 772.812,
+    "sameAttempt": true,
+    "savedAnswer": true,
+    "lastStep": "končano",
+    "passes": true
+  },
+  {
+    "repetition": 3,
+    "quizId": 3,
+    "attemptId": 3,
+    "restoredInMs": 1541.062,
+    "sameAttempt": true,
+    "savedAnswer": true,
+    "lastStep": "končano",
+    "passes": true
+  },
+  {
+    "repetition": 4,
+    "quizId": 4,
+    "attemptId": 4,
+    "restoredInMs": 953.528,
+    "sameAttempt": true,
+    "savedAnswer": true,
+    "lastStep": "končano",
+    "passes": true
+  },
+  {
+    "repetition": 5,
+    "quizId": 5,
+    "attemptId": 5,
+    "restoredInMs": 907.233,
+    "sameAttempt": true,
+    "savedAnswer": true,
+    "lastStep": "končano",
+    "passes": true
+  },
+  {
+    "repetition": 6,
+    "quizId": 6,
+    "attemptId": 6,
+    "restoredInMs": 712.186,
+    "sameAttempt": true,
+    "savedAnswer": true,
+    "lastStep": "končano",
+    "passes": true
+  },
+  {
+    "repetition": 7,
+    "quizId": 7,
+    "attemptId": 7,
+    "restoredInMs": 942.33,
+    "sameAttempt": true,
+    "savedAnswer": true,
+    "lastStep": "končano",
+    "passes": true
+  },
+  {
+    "repetition": 8,
+    "quizId": 8,
+    "attemptId": 8,
+    "restoredInMs": 791.769,
+    "sameAttempt": true,
+    "savedAnswer": true,
+    "lastStep": "končano",
+    "passes": true
+  },
+  {
+    "repetition": 9,
+    "quizId": 9,
+    "attemptId": 9,
+    "restoredInMs": 834.328,
+    "sameAttempt": true,
+    "savedAnswer": true,
+    "lastStep": "končano",
+    "passes": true
+  },
+  {
+    "repetition": 10,
+    "quizId": 10,
+    "attemptId": 10,
+    "restoredInMs": 851.134,
+    "sameAttempt": true,
+    "savedAnswer": true,
+    "lastStep": "končano",
+    "passes": true
+  }
+]

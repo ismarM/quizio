@@ -1,14 +1,11 @@
 # Poročilo avtomatiziranega funkcionalnega testiranja – Naloga 5
 
-**Izvajalec:** Omar Ždralović  
-**Datum izvedbe:** 16. 11. 2026  
-**Končni rezultat:** **PASS**
 
 ## Izbira in okolje
 
 Za moje tri testne primere iz Naloge 3 sem uporabil Playwright 1.64.1, TypeScript in Chromium v načinu headless. Izbral sem ga, ker podpira več ločenih sej, samodejno čakanje na elemente, spremljanje omrežnih odzivov in pravo SSE povezavo. Primeren je tudi za CI, kjer ne potrebuje grafičnega vmesnika ali ločenega gonilnika brskalnika.
 
-Teste sem izvedel lokalno na Windows 10.0.26300 z Node.js 24.18.0, Docker 29.6.2, Docker Compose 5.3.1, procesorjem AMD Ryzen 7 5825U in približno 15,4 GiB RAM. Uporabil sem Chromium, lokalni Next.js, Go API, PostgreSQL 16 in razvojni Firebase. Izhodiščni commit je bil `7932464680a0ff39dea03d78fbfc195be22cab54`.
+Teste sem izvedel lokalno na Windows 10.0.26300 z Node.js 24.18.0, Docker 29.6.2, Docker Compose 5.3.1, procesorjem AMD Ryzen 7 5825U in približno 15,4 GiB RAM. Uporabil sem Chromium, lokalni Next.js, Go API, PostgreSQL 16 in razvojni Firebase.
 
 Pripravil sem tri namenske račune: enega administratorja in dva navadna uporabnika. Gesla sem shranil samo v lokalni Git-ignorirani `.env`. Nisem izvedel skupnega seeda ali brisanja baze. Ustvarjal sem samo kvize s predpono `N5-Omar`, po vsakem testu pa sem svoj kviz arhiviral.
 

@@ -1,0 +1,16 @@
+﻿Zagon meritev: 2026-12-09T11:17:00.8009520+01:00
+Commit: d00a03bad8de449c04dfa47d58d24e145811ec45
+OS: Microsoft Windows NT 10.0.26300.0
+CPU: AMD Ryzen 7 5825U with Radeon Graphics         
+RAM (GiB): 15.4
+Docker: 29.6.2
+Next.js: 16.2.6
+Node.js: v24.18.0
+Go: go version go1.27.0 windows/amd64
+PostgreSQL: postgres (PostgreSQL) 16.15 (Debian 16.15-1.pgdg13+2)
+Playwright: Version 1.64.1
+Autocannon: 8.0.0
+NAME                        IMAGE                    COMMAND                  SERVICE    CREATED          STATUS                    PORTS
+quizio-naloga8-backend-1    quizio-naloga8-backend   "sh -c './server mig…"   backend    19 seconds ago   Up 12 seconds (healthy)   127.0.0.1:8080->8080/tcp, [::]:8080->8080/tcp
+quizio-naloga8-next-1       quizio-naloga8-next      "docker-entrypoint.s…"   next       19 seconds ago   Up 6 seconds              127.0.0.1:3000->3000/tcp, [::]:3000->3000/tcp
+quizio-naloga8-postgres-1   postgres:16              "docker-entrypoint.s…"   postgres   20 seconds ago   Up 18 seconds (healthy)   127.0.0.1:5432->5432/tcp, [::]:5432->5432/tcp
