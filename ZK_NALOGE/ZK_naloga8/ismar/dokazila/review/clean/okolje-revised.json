@@ -1,0 +1,31 @@
+{
+  "at": "2026-12-09T14:58:29.328Z",
+  "commit": "86fcb6f0e53c0c4708da90590bed99525695a390",
+  "os": "#1 SMP PREEMPT_DYNAMIC Fri, 04 Dec 2026 16:41:30 +0000",
+  "kernel": "7.3.7-arch1-1",
+  "playwright": "1.64.1",
+  "chromium": "156.0.8078.4",
+  "cpu": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+  "logicalCPUs": 16,
+  "ramBytes": 32909320192,
+  "loadAverage": [
+    0.86,
+    1.3,
+    1.39
+  ],
+  "freeMemory": 16927797248,
+  "node": "v24.22.2",
+  "go": "go version go1.27.4-X:nodwarf5 linux/amd64",
+  "k6": "k6 v2.3.0 (commit/e088784614, go1.26.8, linux/amd64)",
+  "docker": "Docker version 29.10.1, build c48360f51c",
+  "postgres": "PostgreSQL 16.13 (Debian 16.13-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "frontend": "Next.js 16.2.6 production build/start; http://localhost:3002",
+  "notes": "Other pre-existing Supabase services remain running; no claim of idle host.",
+  "profile": "clean",
+  "correction": {
+    "reason": "Hardcoded descriptive port label in runner metadata; actual addresses come from live guard and service launch",
+    "original_frontend_description": "Next.js 16.2.6 production build/start; port 3001",
+    "actual_frontend": "http://localhost:3002",
+    "actual_backend": "http://10.164.29.132:18082"
+  }
+}

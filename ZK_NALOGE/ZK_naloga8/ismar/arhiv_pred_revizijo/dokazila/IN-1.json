@@ -1,0 +1,583 @@
+{
+  "run": "N7-Ismar-2026-12-09T12-48-44-129Z",
+  "status": "PASS",
+  "negativePassed": 38,
+  "negativeTotal": 38,
+  "positivePassed": 19,
+  "positiveTotal": 19,
+  "reason": null,
+  "negatives": [
+    {
+      "operation": "create-quiz",
+      "combination": "K1",
+      "method": "POST",
+      "route": "/api/quizzes",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "84c54bdd1846bd7f7a23e2e48a7df43b9a7acf5329117ebbbe48e73d6e21bd6a",
+      "after_hash": "84c54bdd1846bd7f7a23e2e48a7df43b9a7acf5329117ebbbe48e73d6e21bd6a",
+      "pass": true
+    },
+    {
+      "operation": "create-quiz",
+      "combination": "K2",
+      "method": "POST",
+      "route": "/api/quizzes",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "84c54bdd1846bd7f7a23e2e48a7df43b9a7acf5329117ebbbe48e73d6e21bd6a",
+      "after_hash": "84c54bdd1846bd7f7a23e2e48a7df43b9a7acf5329117ebbbe48e73d6e21bd6a",
+      "pass": true
+    },
+    {
+      "operation": "create-quiz",
+      "combination": "K3",
+      "method": "POST",
+      "route": "/api/quizzes",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "84c54bdd1846bd7f7a23e2e48a7df43b9a7acf5329117ebbbe48e73d6e21bd6a",
+      "after_hash": "84c54bdd1846bd7f7a23e2e48a7df43b9a7acf5329117ebbbe48e73d6e21bd6a",
+      "pass": true
+    },
+    {
+      "operation": "create-quiz",
+      "combination": "K4",
+      "method": "POST",
+      "route": "/api/quizzes",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "84c54bdd1846bd7f7a23e2e48a7df43b9a7acf5329117ebbbe48e73d6e21bd6a",
+      "after_hash": "84c54bdd1846bd7f7a23e2e48a7df43b9a7acf5329117ebbbe48e73d6e21bd6a",
+      "pass": true
+    },
+    {
+      "operation": "update-quiz",
+      "combination": "K1",
+      "method": "PUT",
+      "route": "/api/quizzes/53",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "6c43ea359ebd1a8b7d5010eb6487450f23a412c17a6783b8e33acaeea46cef54",
+      "after_hash": "6c43ea359ebd1a8b7d5010eb6487450f23a412c17a6783b8e33acaeea46cef54",
+      "pass": true
+    },
+    {
+      "operation": "update-quiz",
+      "combination": "K2",
+      "method": "PUT",
+      "route": "/api/quizzes/53",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "6c43ea359ebd1a8b7d5010eb6487450f23a412c17a6783b8e33acaeea46cef54",
+      "after_hash": "6c43ea359ebd1a8b7d5010eb6487450f23a412c17a6783b8e33acaeea46cef54",
+      "pass": true
+    },
+    {
+      "operation": "update-quiz",
+      "combination": "K3",
+      "method": "PUT",
+      "route": "/api/quizzes/53",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "6c43ea359ebd1a8b7d5010eb6487450f23a412c17a6783b8e33acaeea46cef54",
+      "after_hash": "6c43ea359ebd1a8b7d5010eb6487450f23a412c17a6783b8e33acaeea46cef54",
+      "pass": true
+    },
+    {
+      "operation": "update-quiz",
+      "combination": "K4",
+      "method": "PUT",
+      "route": "/api/quizzes/53",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "6c43ea359ebd1a8b7d5010eb6487450f23a412c17a6783b8e33acaeea46cef54",
+      "after_hash": "6c43ea359ebd1a8b7d5010eb6487450f23a412c17a6783b8e33acaeea46cef54",
+      "pass": true
+    },
+    {
+      "operation": "delete-quiz",
+      "combination": "K1",
+      "method": "DELETE",
+      "route": "/api/quizzes/56",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "c32eeb408042f812ddc9d8d1674170f970271bc6c1d97dfc2c286ae622b69dbe",
+      "after_hash": "c32eeb408042f812ddc9d8d1674170f970271bc6c1d97dfc2c286ae622b69dbe",
+      "pass": true
+    },
+    {
+      "operation": "delete-quiz",
+      "combination": "K2",
+      "method": "DELETE",
+      "route": "/api/quizzes/56",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "c32eeb408042f812ddc9d8d1674170f970271bc6c1d97dfc2c286ae622b69dbe",
+      "after_hash": "c32eeb408042f812ddc9d8d1674170f970271bc6c1d97dfc2c286ae622b69dbe",
+      "pass": true
+    },
+    {
+      "operation": "delete-quiz",
+      "combination": "K3",
+      "method": "DELETE",
+      "route": "/api/quizzes/56",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "c32eeb408042f812ddc9d8d1674170f970271bc6c1d97dfc2c286ae622b69dbe",
+      "after_hash": "c32eeb408042f812ddc9d8d1674170f970271bc6c1d97dfc2c286ae622b69dbe",
+      "pass": true
+    },
+    {
+      "operation": "delete-quiz",
+      "combination": "K4",
+      "method": "DELETE",
+      "route": "/api/quizzes/56",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "c32eeb408042f812ddc9d8d1674170f970271bc6c1d97dfc2c286ae622b69dbe",
+      "after_hash": "c32eeb408042f812ddc9d8d1674170f970271bc6c1d97dfc2c286ae622b69dbe",
+      "pass": true
+    },
+    {
+      "operation": "publish",
+      "combination": "K1",
+      "method": "PATCH",
+      "route": "/api/quizzes/59/publish",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "9449c0a7fa811e381bf71c48c94cdb758c23c97962543cd8466a4dc6365a740d",
+      "after_hash": "9449c0a7fa811e381bf71c48c94cdb758c23c97962543cd8466a4dc6365a740d",
+      "pass": true
+    },
+    {
+      "operation": "publish",
+      "combination": "K2",
+      "method": "PATCH",
+      "route": "/api/quizzes/59/publish",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "9449c0a7fa811e381bf71c48c94cdb758c23c97962543cd8466a4dc6365a740d",
+      "after_hash": "9449c0a7fa811e381bf71c48c94cdb758c23c97962543cd8466a4dc6365a740d",
+      "pass": true
+    },
+    {
+      "operation": "publish",
+      "combination": "K3",
+      "method": "PATCH",
+      "route": "/api/quizzes/59/publish",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "9449c0a7fa811e381bf71c48c94cdb758c23c97962543cd8466a4dc6365a740d",
+      "after_hash": "9449c0a7fa811e381bf71c48c94cdb758c23c97962543cd8466a4dc6365a740d",
+      "pass": true
+    },
+    {
+      "operation": "publish",
+      "combination": "K4",
+      "method": "PATCH",
+      "route": "/api/quizzes/59/publish",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "9449c0a7fa811e381bf71c48c94cdb758c23c97962543cd8466a4dc6365a740d",
+      "after_hash": "9449c0a7fa811e381bf71c48c94cdb758c23c97962543cd8466a4dc6365a740d",
+      "pass": true
+    },
+    {
+      "operation": "archive",
+      "combination": "K1",
+      "method": "PATCH",
+      "route": "/api/quizzes/62/archive",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "ef09dbdce4fb5ea25eed21a2d86e77c259cae19267efd6d19a261165fb2e1903",
+      "after_hash": "ef09dbdce4fb5ea25eed21a2d86e77c259cae19267efd6d19a261165fb2e1903",
+      "pass": true
+    },
+    {
+      "operation": "archive",
+      "combination": "K2",
+      "method": "PATCH",
+      "route": "/api/quizzes/62/archive",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "ef09dbdce4fb5ea25eed21a2d86e77c259cae19267efd6d19a261165fb2e1903",
+      "after_hash": "ef09dbdce4fb5ea25eed21a2d86e77c259cae19267efd6d19a261165fb2e1903",
+      "pass": true
+    },
+    {
+      "operation": "archive",
+      "combination": "K3",
+      "method": "PATCH",
+      "route": "/api/quizzes/62/archive",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "ef09dbdce4fb5ea25eed21a2d86e77c259cae19267efd6d19a261165fb2e1903",
+      "after_hash": "ef09dbdce4fb5ea25eed21a2d86e77c259cae19267efd6d19a261165fb2e1903",
+      "pass": true
+    },
+    {
+      "operation": "archive",
+      "combination": "K4",
+      "method": "PATCH",
+      "route": "/api/quizzes/62/archive",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "ef09dbdce4fb5ea25eed21a2d86e77c259cae19267efd6d19a261165fb2e1903",
+      "after_hash": "ef09dbdce4fb5ea25eed21a2d86e77c259cae19267efd6d19a261165fb2e1903",
+      "pass": true
+    },
+    {
+      "operation": "create-question",
+      "combination": "K1",
+      "method": "POST",
+      "route": "/api/quizzes/65/questions",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "fc724dc17970e03f4a685d24e6c2b39a4059b9f8fff9e5ddd30614d75203efc8",
+      "after_hash": "fc724dc17970e03f4a685d24e6c2b39a4059b9f8fff9e5ddd30614d75203efc8",
+      "pass": true
+    },
+    {
+      "operation": "create-question",
+      "combination": "K2",
+      "method": "POST",
+      "route": "/api/quizzes/65/questions",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "fc724dc17970e03f4a685d24e6c2b39a4059b9f8fff9e5ddd30614d75203efc8",
+      "after_hash": "fc724dc17970e03f4a685d24e6c2b39a4059b9f8fff9e5ddd30614d75203efc8",
+      "pass": true
+    },
+    {
+      "operation": "create-question",
+      "combination": "K3",
+      "method": "POST",
+      "route": "/api/quizzes/65/questions",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "fc724dc17970e03f4a685d24e6c2b39a4059b9f8fff9e5ddd30614d75203efc8",
+      "after_hash": "fc724dc17970e03f4a685d24e6c2b39a4059b9f8fff9e5ddd30614d75203efc8",
+      "pass": true
+    },
+    {
+      "operation": "create-question",
+      "combination": "K4",
+      "method": "POST",
+      "route": "/api/quizzes/65/questions",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "fc724dc17970e03f4a685d24e6c2b39a4059b9f8fff9e5ddd30614d75203efc8",
+      "after_hash": "fc724dc17970e03f4a685d24e6c2b39a4059b9f8fff9e5ddd30614d75203efc8",
+      "pass": true
+    },
+    {
+      "operation": "update-question",
+      "combination": "K1",
+      "method": "PUT",
+      "route": "/api/questions/138",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "493e29beabe57627ab0e4c2b5976bc466b8e17d8b59987b63d28c1d4eb558ea2",
+      "after_hash": "493e29beabe57627ab0e4c2b5976bc466b8e17d8b59987b63d28c1d4eb558ea2",
+      "pass": true
+    },
+    {
+      "operation": "update-question",
+      "combination": "K2",
+      "method": "PUT",
+      "route": "/api/questions/138",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "493e29beabe57627ab0e4c2b5976bc466b8e17d8b59987b63d28c1d4eb558ea2",
+      "after_hash": "493e29beabe57627ab0e4c2b5976bc466b8e17d8b59987b63d28c1d4eb558ea2",
+      "pass": true
+    },
+    {
+      "operation": "update-question",
+      "combination": "K3",
+      "method": "PUT",
+      "route": "/api/questions/138",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "493e29beabe57627ab0e4c2b5976bc466b8e17d8b59987b63d28c1d4eb558ea2",
+      "after_hash": "493e29beabe57627ab0e4c2b5976bc466b8e17d8b59987b63d28c1d4eb558ea2",
+      "pass": true
+    },
+    {
+      "operation": "update-question",
+      "combination": "K4",
+      "method": "PUT",
+      "route": "/api/questions/138",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "493e29beabe57627ab0e4c2b5976bc466b8e17d8b59987b63d28c1d4eb558ea2",
+      "after_hash": "493e29beabe57627ab0e4c2b5976bc466b8e17d8b59987b63d28c1d4eb558ea2",
+      "pass": true
+    },
+    {
+      "operation": "delete-question",
+      "combination": "K1",
+      "method": "DELETE",
+      "route": "/api/questions/144",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "3b97c9b8f1d72f65d2123154e256385484ebccb197a74dbcbe94c1fb3bf07d4c",
+      "after_hash": "3b97c9b8f1d72f65d2123154e256385484ebccb197a74dbcbe94c1fb3bf07d4c",
+      "pass": true
+    },
+    {
+      "operation": "delete-question",
+      "combination": "K2",
+      "method": "DELETE",
+      "route": "/api/questions/144",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "3b97c9b8f1d72f65d2123154e256385484ebccb197a74dbcbe94c1fb3bf07d4c",
+      "after_hash": "3b97c9b8f1d72f65d2123154e256385484ebccb197a74dbcbe94c1fb3bf07d4c",
+      "pass": true
+    },
+    {
+      "operation": "delete-question",
+      "combination": "K3",
+      "method": "DELETE",
+      "route": "/api/questions/144",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "3b97c9b8f1d72f65d2123154e256385484ebccb197a74dbcbe94c1fb3bf07d4c",
+      "after_hash": "3b97c9b8f1d72f65d2123154e256385484ebccb197a74dbcbe94c1fb3bf07d4c",
+      "pass": true
+    },
+    {
+      "operation": "delete-question",
+      "combination": "K4",
+      "method": "DELETE",
+      "route": "/api/questions/144",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "3b97c9b8f1d72f65d2123154e256385484ebccb197a74dbcbe94c1fb3bf07d4c",
+      "after_hash": "3b97c9b8f1d72f65d2123154e256385484ebccb197a74dbcbe94c1fb3bf07d4c",
+      "pass": true
+    },
+    {
+      "operation": "update-role",
+      "combination": "K1",
+      "method": "PATCH",
+      "route": "/api/users/18/role",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "137278638bc09b7acda60b682fd1eedcd6469fcc0362f38be5db205744327947",
+      "after_hash": "137278638bc09b7acda60b682fd1eedcd6469fcc0362f38be5db205744327947",
+      "pass": true
+    },
+    {
+      "operation": "update-role",
+      "combination": "K2",
+      "method": "PATCH",
+      "route": "/api/users/18/role",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "137278638bc09b7acda60b682fd1eedcd6469fcc0362f38be5db205744327947",
+      "after_hash": "137278638bc09b7acda60b682fd1eedcd6469fcc0362f38be5db205744327947",
+      "pass": true
+    },
+    {
+      "operation": "update-role",
+      "combination": "K3",
+      "method": "PATCH",
+      "route": "/api/users/18/role",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "137278638bc09b7acda60b682fd1eedcd6469fcc0362f38be5db205744327947",
+      "after_hash": "137278638bc09b7acda60b682fd1eedcd6469fcc0362f38be5db205744327947",
+      "pass": true
+    },
+    {
+      "operation": "update-role",
+      "combination": "K4",
+      "method": "PATCH",
+      "route": "/api/users/18/role",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "137278638bc09b7acda60b682fd1eedcd6469fcc0362f38be5db205744327947",
+      "after_hash": "137278638bc09b7acda60b682fd1eedcd6469fcc0362f38be5db205744327947",
+      "pass": true
+    },
+    {
+      "operation": "bff-role",
+      "combination": "K1",
+      "method": "PATCH",
+      "route": "/api/admin/users/role",
+      "expected": 401,
+      "status": 401,
+      "unchanged": true,
+      "before_hash": "dd3b1e5eb35508aba60479a70df6c45d2318f06da8176bc9e01ed13cfc7ad134",
+      "after_hash": "dd3b1e5eb35508aba60479a70df6c45d2318f06da8176bc9e01ed13cfc7ad134",
+      "pass": true
+    },
+    {
+      "operation": "bff-role",
+      "combination": "K2",
+      "method": "PATCH",
+      "route": "/api/admin/users/role",
+      "expected": 403,
+      "status": 403,
+      "unchanged": true,
+      "before_hash": "dd3b1e5eb35508aba60479a70df6c45d2318f06da8176bc9e01ed13cfc7ad134",
+      "after_hash": "dd3b1e5eb35508aba60479a70df6c45d2318f06da8176bc9e01ed13cfc7ad134",
+      "pass": true
+    }
+  ],
+  "controls": [
+    {
+      "operation": "create-quiz",
+      "interface": "BFF",
+      "status": 201,
+      "pass": true
+    },
+    {
+      "operation": "create-quiz",
+      "interface": "Go",
+      "status": 201,
+      "pass": true
+    },
+    {
+      "operation": "update-quiz",
+      "interface": "BFF",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "operation": "update-quiz",
+      "interface": "Go",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "operation": "delete-quiz",
+      "interface": "BFF",
+      "status": 204,
+      "pass": true
+    },
+    {
+      "operation": "delete-quiz",
+      "interface": "Go",
+      "status": 204,
+      "pass": true
+    },
+    {
+      "operation": "publish",
+      "interface": "BFF",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "operation": "publish",
+      "interface": "Go",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "operation": "archive",
+      "interface": "BFF",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "operation": "archive",
+      "interface": "Go",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "operation": "create-question",
+      "interface": "BFF",
+      "status": 201,
+      "pass": true
+    },
+    {
+      "operation": "create-question",
+      "interface": "Go",
+      "status": 201,
+      "pass": true
+    },
+    {
+      "operation": "update-question",
+      "interface": "BFF",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "operation": "update-question",
+      "interface": "Go",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "operation": "delete-question",
+      "interface": "BFF",
+      "status": 204,
+      "pass": true
+    },
+    {
+      "operation": "delete-question",
+      "interface": "Go",
+      "status": 204,
+      "pass": true
+    },
+    {
+      "operation": "update-role",
+      "interface": "BFF",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "operation": "update-role",
+      "interface": "Go",
+      "status": 200,
+      "pass": true
+    },
+    {
+      "operation": "bff-role",
+      "interface": "BFF",
+      "status": 200,
+      "pass": true
+    }
+  ]
+}

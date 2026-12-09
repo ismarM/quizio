@@ -1,0 +1,990 @@
+{
+  "run": "N7-Ismar-2026-12-09T14-52-57-405Z",
+  "status": "PASS",
+  "negativePassed": 38,
+  "negativeTotal": 38,
+  "positivePassed": 19,
+  "positiveTotal": 19,
+  "reason": null,
+  "negatives": [
+    {
+      "operation": "create-quiz",
+      "combination": "K1",
+      "method": "POST",
+      "route": "/api/quizzes",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "Unauthorized"
+      },
+      "unchanged": true,
+      "before_hash": "cf7821d7f465aee57cf8e3d028d881e95f549e9f0572dd7a4ceaf6ac8e743ed7",
+      "after_hash": "cf7821d7f465aee57cf8e3d028d881e95f549e9f0572dd7a4ceaf6ac8e743ed7",
+      "pass": true
+    },
+    {
+      "operation": "create-quiz",
+      "combination": "K2",
+      "method": "POST",
+      "route": "/api/quizzes",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "Forbidden"
+      },
+      "unchanged": true,
+      "before_hash": "cf7821d7f465aee57cf8e3d028d881e95f549e9f0572dd7a4ceaf6ac8e743ed7",
+      "after_hash": "cf7821d7f465aee57cf8e3d028d881e95f549e9f0572dd7a4ceaf6ac8e743ed7",
+      "pass": true
+    },
+    {
+      "operation": "create-quiz",
+      "combination": "K3",
+      "method": "POST",
+      "route": "/api/quizzes",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "forbidden",
+        "message": "only admins can create quizzes"
+      },
+      "unchanged": true,
+      "before_hash": "cf7821d7f465aee57cf8e3d028d881e95f549e9f0572dd7a4ceaf6ac8e743ed7",
+      "after_hash": "cf7821d7f465aee57cf8e3d028d881e95f549e9f0572dd7a4ceaf6ac8e743ed7",
+      "pass": true
+    },
+    {
+      "operation": "create-quiz",
+      "combination": "K4",
+      "method": "POST",
+      "route": "/api/quizzes",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "unauthorized",
+        "message": "missing X-User-Email header"
+      },
+      "unchanged": true,
+      "before_hash": "cf7821d7f465aee57cf8e3d028d881e95f549e9f0572dd7a4ceaf6ac8e743ed7",
+      "after_hash": "cf7821d7f465aee57cf8e3d028d881e95f549e9f0572dd7a4ceaf6ac8e743ed7",
+      "pass": true
+    },
+    {
+      "operation": "update-quiz",
+      "combination": "K1",
+      "method": "PUT",
+      "route": "/api/quizzes/132",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "Unauthorized"
+      },
+      "unchanged": true,
+      "before_hash": "67afc39a918fdc2d4f8d37de16a3eba56efd447a824518c66e4d825199a58180",
+      "after_hash": "67afc39a918fdc2d4f8d37de16a3eba56efd447a824518c66e4d825199a58180",
+      "pass": true
+    },
+    {
+      "operation": "update-quiz",
+      "combination": "K2",
+      "method": "PUT",
+      "route": "/api/quizzes/132",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "Forbidden"
+      },
+      "unchanged": true,
+      "before_hash": "67afc39a918fdc2d4f8d37de16a3eba56efd447a824518c66e4d825199a58180",
+      "after_hash": "67afc39a918fdc2d4f8d37de16a3eba56efd447a824518c66e4d825199a58180",
+      "pass": true
+    },
+    {
+      "operation": "update-quiz",
+      "combination": "K3",
+      "method": "PUT",
+      "route": "/api/quizzes/132",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "forbidden",
+        "message": "only admins can update quizzes"
+      },
+      "unchanged": true,
+      "before_hash": "67afc39a918fdc2d4f8d37de16a3eba56efd447a824518c66e4d825199a58180",
+      "after_hash": "67afc39a918fdc2d4f8d37de16a3eba56efd447a824518c66e4d825199a58180",
+      "pass": true
+    },
+    {
+      "operation": "update-quiz",
+      "combination": "K4",
+      "method": "PUT",
+      "route": "/api/quizzes/132",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "unauthorized",
+        "message": "missing X-User-Email header"
+      },
+      "unchanged": true,
+      "before_hash": "67afc39a918fdc2d4f8d37de16a3eba56efd447a824518c66e4d825199a58180",
+      "after_hash": "67afc39a918fdc2d4f8d37de16a3eba56efd447a824518c66e4d825199a58180",
+      "pass": true
+    },
+    {
+      "operation": "delete-quiz",
+      "combination": "K1",
+      "method": "DELETE",
+      "route": "/api/quizzes/135",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "Unauthorized"
+      },
+      "unchanged": true,
+      "before_hash": "38d39bd8f831729ce9e05e921b52e8d861d3155b6ecccf38025d5be0cd52fe00",
+      "after_hash": "38d39bd8f831729ce9e05e921b52e8d861d3155b6ecccf38025d5be0cd52fe00",
+      "pass": true
+    },
+    {
+      "operation": "delete-quiz",
+      "combination": "K2",
+      "method": "DELETE",
+      "route": "/api/quizzes/135",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "Forbidden"
+      },
+      "unchanged": true,
+      "before_hash": "38d39bd8f831729ce9e05e921b52e8d861d3155b6ecccf38025d5be0cd52fe00",
+      "after_hash": "38d39bd8f831729ce9e05e921b52e8d861d3155b6ecccf38025d5be0cd52fe00",
+      "pass": true
+    },
+    {
+      "operation": "delete-quiz",
+      "combination": "K3",
+      "method": "DELETE",
+      "route": "/api/quizzes/135",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "forbidden",
+        "message": "only admins can delete quizzes"
+      },
+      "unchanged": true,
+      "before_hash": "38d39bd8f831729ce9e05e921b52e8d861d3155b6ecccf38025d5be0cd52fe00",
+      "after_hash": "38d39bd8f831729ce9e05e921b52e8d861d3155b6ecccf38025d5be0cd52fe00",
+      "pass": true
+    },
+    {
+      "operation": "delete-quiz",
+      "combination": "K4",
+      "method": "DELETE",
+      "route": "/api/quizzes/135",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "unauthorized",
+        "message": "missing X-User-Email header"
+      },
+      "unchanged": true,
+      "before_hash": "38d39bd8f831729ce9e05e921b52e8d861d3155b6ecccf38025d5be0cd52fe00",
+      "after_hash": "38d39bd8f831729ce9e05e921b52e8d861d3155b6ecccf38025d5be0cd52fe00",
+      "pass": true
+    },
+    {
+      "operation": "publish",
+      "combination": "K1",
+      "method": "PATCH",
+      "route": "/api/quizzes/138/publish",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "Unauthorized"
+      },
+      "unchanged": true,
+      "before_hash": "8c056509a409ab4597c9c481f5691b55232720ba38634d0426707152c4da07b4",
+      "after_hash": "8c056509a409ab4597c9c481f5691b55232720ba38634d0426707152c4da07b4",
+      "pass": true
+    },
+    {
+      "operation": "publish",
+      "combination": "K2",
+      "method": "PATCH",
+      "route": "/api/quizzes/138/publish",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "Forbidden"
+      },
+      "unchanged": true,
+      "before_hash": "8c056509a409ab4597c9c481f5691b55232720ba38634d0426707152c4da07b4",
+      "after_hash": "8c056509a409ab4597c9c481f5691b55232720ba38634d0426707152c4da07b4",
+      "pass": true
+    },
+    {
+      "operation": "publish",
+      "combination": "K3",
+      "method": "PATCH",
+      "route": "/api/quizzes/138/publish",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "forbidden",
+        "message": "only admins can publish quizzes"
+      },
+      "unchanged": true,
+      "before_hash": "8c056509a409ab4597c9c481f5691b55232720ba38634d0426707152c4da07b4",
+      "after_hash": "8c056509a409ab4597c9c481f5691b55232720ba38634d0426707152c4da07b4",
+      "pass": true
+    },
+    {
+      "operation": "publish",
+      "combination": "K4",
+      "method": "PATCH",
+      "route": "/api/quizzes/138/publish",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "unauthorized",
+        "message": "missing X-User-Email header"
+      },
+      "unchanged": true,
+      "before_hash": "8c056509a409ab4597c9c481f5691b55232720ba38634d0426707152c4da07b4",
+      "after_hash": "8c056509a409ab4597c9c481f5691b55232720ba38634d0426707152c4da07b4",
+      "pass": true
+    },
+    {
+      "operation": "archive",
+      "combination": "K1",
+      "method": "PATCH",
+      "route": "/api/quizzes/141/archive",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "Unauthorized"
+      },
+      "unchanged": true,
+      "before_hash": "f69166676e8b3ee83a48755d3ea59817e8b4cf573fb84c99b25d43e99b20d2d1",
+      "after_hash": "f69166676e8b3ee83a48755d3ea59817e8b4cf573fb84c99b25d43e99b20d2d1",
+      "pass": true
+    },
+    {
+      "operation": "archive",
+      "combination": "K2",
+      "method": "PATCH",
+      "route": "/api/quizzes/141/archive",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "Forbidden"
+      },
+      "unchanged": true,
+      "before_hash": "f69166676e8b3ee83a48755d3ea59817e8b4cf573fb84c99b25d43e99b20d2d1",
+      "after_hash": "f69166676e8b3ee83a48755d3ea59817e8b4cf573fb84c99b25d43e99b20d2d1",
+      "pass": true
+    },
+    {
+      "operation": "archive",
+      "combination": "K3",
+      "method": "PATCH",
+      "route": "/api/quizzes/141/archive",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "forbidden",
+        "message": "only admins can archive quizzes"
+      },
+      "unchanged": true,
+      "before_hash": "f69166676e8b3ee83a48755d3ea59817e8b4cf573fb84c99b25d43e99b20d2d1",
+      "after_hash": "f69166676e8b3ee83a48755d3ea59817e8b4cf573fb84c99b25d43e99b20d2d1",
+      "pass": true
+    },
+    {
+      "operation": "archive",
+      "combination": "K4",
+      "method": "PATCH",
+      "route": "/api/quizzes/141/archive",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "unauthorized",
+        "message": "missing X-User-Email header"
+      },
+      "unchanged": true,
+      "before_hash": "f69166676e8b3ee83a48755d3ea59817e8b4cf573fb84c99b25d43e99b20d2d1",
+      "after_hash": "f69166676e8b3ee83a48755d3ea59817e8b4cf573fb84c99b25d43e99b20d2d1",
+      "pass": true
+    },
+    {
+      "operation": "create-question",
+      "combination": "K1",
+      "method": "POST",
+      "route": "/api/quizzes/144/questions",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "Unauthorized"
+      },
+      "unchanged": true,
+      "before_hash": "8112d57c0246ae278e919d0f85c39f9bd791ceaac71e19ac6ab13c3ff59e0c74",
+      "after_hash": "8112d57c0246ae278e919d0f85c39f9bd791ceaac71e19ac6ab13c3ff59e0c74",
+      "pass": true
+    },
+    {
+      "operation": "create-question",
+      "combination": "K2",
+      "method": "POST",
+      "route": "/api/quizzes/144/questions",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "Forbidden"
+      },
+      "unchanged": true,
+      "before_hash": "8112d57c0246ae278e919d0f85c39f9bd791ceaac71e19ac6ab13c3ff59e0c74",
+      "after_hash": "8112d57c0246ae278e919d0f85c39f9bd791ceaac71e19ac6ab13c3ff59e0c74",
+      "pass": true
+    },
+    {
+      "operation": "create-question",
+      "combination": "K3",
+      "method": "POST",
+      "route": "/api/quizzes/144/questions",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "forbidden",
+        "message": "only admins can manage questions"
+      },
+      "unchanged": true,
+      "before_hash": "8112d57c0246ae278e919d0f85c39f9bd791ceaac71e19ac6ab13c3ff59e0c74",
+      "after_hash": "8112d57c0246ae278e919d0f85c39f9bd791ceaac71e19ac6ab13c3ff59e0c74",
+      "pass": true
+    },
+    {
+      "operation": "create-question",
+      "combination": "K4",
+      "method": "POST",
+      "route": "/api/quizzes/144/questions",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "unauthorized",
+        "message": "missing X-User-Email header"
+      },
+      "unchanged": true,
+      "before_hash": "8112d57c0246ae278e919d0f85c39f9bd791ceaac71e19ac6ab13c3ff59e0c74",
+      "after_hash": "8112d57c0246ae278e919d0f85c39f9bd791ceaac71e19ac6ab13c3ff59e0c74",
+      "pass": true
+    },
+    {
+      "operation": "update-question",
+      "combination": "K1",
+      "method": "PUT",
+      "route": "/api/questions/299",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "Unauthorized"
+      },
+      "unchanged": true,
+      "before_hash": "37f45f6fe541f747c4639019742eb523b8c24e8a9ab7a78151016b8df2e45eba",
+      "after_hash": "37f45f6fe541f747c4639019742eb523b8c24e8a9ab7a78151016b8df2e45eba",
+      "pass": true
+    },
+    {
+      "operation": "update-question",
+      "combination": "K2",
+      "method": "PUT",
+      "route": "/api/questions/299",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "Forbidden"
+      },
+      "unchanged": true,
+      "before_hash": "37f45f6fe541f747c4639019742eb523b8c24e8a9ab7a78151016b8df2e45eba",
+      "after_hash": "37f45f6fe541f747c4639019742eb523b8c24e8a9ab7a78151016b8df2e45eba",
+      "pass": true
+    },
+    {
+      "operation": "update-question",
+      "combination": "K3",
+      "method": "PUT",
+      "route": "/api/questions/299",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "forbidden",
+        "message": "only admins can manage questions"
+      },
+      "unchanged": true,
+      "before_hash": "37f45f6fe541f747c4639019742eb523b8c24e8a9ab7a78151016b8df2e45eba",
+      "after_hash": "37f45f6fe541f747c4639019742eb523b8c24e8a9ab7a78151016b8df2e45eba",
+      "pass": true
+    },
+    {
+      "operation": "update-question",
+      "combination": "K4",
+      "method": "PUT",
+      "route": "/api/questions/299",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "unauthorized",
+        "message": "missing X-User-Email header"
+      },
+      "unchanged": true,
+      "before_hash": "37f45f6fe541f747c4639019742eb523b8c24e8a9ab7a78151016b8df2e45eba",
+      "after_hash": "37f45f6fe541f747c4639019742eb523b8c24e8a9ab7a78151016b8df2e45eba",
+      "pass": true
+    },
+    {
+      "operation": "delete-question",
+      "combination": "K1",
+      "method": "DELETE",
+      "route": "/api/questions/305",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "Unauthorized"
+      },
+      "unchanged": true,
+      "before_hash": "09a37676a12585b5c52fa3a5e33850173f428cbb3f28a8ca6340fb86c0d5b8af",
+      "after_hash": "09a37676a12585b5c52fa3a5e33850173f428cbb3f28a8ca6340fb86c0d5b8af",
+      "pass": true
+    },
+    {
+      "operation": "delete-question",
+      "combination": "K2",
+      "method": "DELETE",
+      "route": "/api/questions/305",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "Forbidden"
+      },
+      "unchanged": true,
+      "before_hash": "09a37676a12585b5c52fa3a5e33850173f428cbb3f28a8ca6340fb86c0d5b8af",
+      "after_hash": "09a37676a12585b5c52fa3a5e33850173f428cbb3f28a8ca6340fb86c0d5b8af",
+      "pass": true
+    },
+    {
+      "operation": "delete-question",
+      "combination": "K3",
+      "method": "DELETE",
+      "route": "/api/questions/305",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "forbidden",
+        "message": "only admins can manage questions"
+      },
+      "unchanged": true,
+      "before_hash": "09a37676a12585b5c52fa3a5e33850173f428cbb3f28a8ca6340fb86c0d5b8af",
+      "after_hash": "09a37676a12585b5c52fa3a5e33850173f428cbb3f28a8ca6340fb86c0d5b8af",
+      "pass": true
+    },
+    {
+      "operation": "delete-question",
+      "combination": "K4",
+      "method": "DELETE",
+      "route": "/api/questions/305",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "unauthorized",
+        "message": "missing X-User-Email header"
+      },
+      "unchanged": true,
+      "before_hash": "09a37676a12585b5c52fa3a5e33850173f428cbb3f28a8ca6340fb86c0d5b8af",
+      "after_hash": "09a37676a12585b5c52fa3a5e33850173f428cbb3f28a8ca6340fb86c0d5b8af",
+      "pass": true
+    },
+    {
+      "operation": "update-role",
+      "combination": "K1",
+      "method": "PATCH",
+      "route": "/api/users/803/role",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "Unauthorized"
+      },
+      "unchanged": true,
+      "before_hash": "dc098f0e953eea4b29ca59d7331d35603a8032445ea2548714e925a383632440",
+      "after_hash": "dc098f0e953eea4b29ca59d7331d35603a8032445ea2548714e925a383632440",
+      "pass": true
+    },
+    {
+      "operation": "update-role",
+      "combination": "K2",
+      "method": "PATCH",
+      "route": "/api/users/803/role",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "forbidden",
+        "message": "admin access required"
+      },
+      "unchanged": true,
+      "before_hash": "dc098f0e953eea4b29ca59d7331d35603a8032445ea2548714e925a383632440",
+      "after_hash": "dc098f0e953eea4b29ca59d7331d35603a8032445ea2548714e925a383632440",
+      "pass": true
+    },
+    {
+      "operation": "update-role",
+      "combination": "K3",
+      "method": "PATCH",
+      "route": "/api/users/803/role",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "forbidden",
+        "message": "admin access required"
+      },
+      "unchanged": true,
+      "before_hash": "dc098f0e953eea4b29ca59d7331d35603a8032445ea2548714e925a383632440",
+      "after_hash": "dc098f0e953eea4b29ca59d7331d35603a8032445ea2548714e925a383632440",
+      "pass": true
+    },
+    {
+      "operation": "update-role",
+      "combination": "K4",
+      "method": "PATCH",
+      "route": "/api/users/803/role",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "unauthorized",
+        "message": "missing X-User-Email header"
+      },
+      "unchanged": true,
+      "before_hash": "dc098f0e953eea4b29ca59d7331d35603a8032445ea2548714e925a383632440",
+      "after_hash": "dc098f0e953eea4b29ca59d7331d35603a8032445ea2548714e925a383632440",
+      "pass": true
+    },
+    {
+      "operation": "bff-role",
+      "combination": "K1",
+      "method": "PATCH",
+      "route": "/api/admin/users/role",
+      "expected": 401,
+      "status": 401,
+      "response": {
+        "error": "Unauthorized"
+      },
+      "unchanged": true,
+      "before_hash": "3a8037e5576814558220d1cef7d33eb285e838719ae2adc51d5c13707c28d64a",
+      "after_hash": "3a8037e5576814558220d1cef7d33eb285e838719ae2adc51d5c13707c28d64a",
+      "pass": true
+    },
+    {
+      "operation": "bff-role",
+      "combination": "K2",
+      "method": "PATCH",
+      "route": "/api/admin/users/role",
+      "expected": 403,
+      "status": 403,
+      "response": {
+        "error": "Forbidden"
+      },
+      "unchanged": true,
+      "before_hash": "3a8037e5576814558220d1cef7d33eb285e838719ae2adc51d5c13707c28d64a",
+      "after_hash": "3a8037e5576814558220d1cef7d33eb285e838719ae2adc51d5c13707c28d64a",
+      "pass": true
+    }
+  ],
+  "controls": [
+    {
+      "operation": "create-quiz",
+      "interface": "BFF",
+      "status": 201,
+      "response": {
+        "quiz": {
+          "id": 129,
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-IN1-create-quiz-positive-BFF-created",
+          "created_at": "2026-12-09T14:54:59.803475Z",
+          "owner_id": 1,
+          "is_archived": false,
+          "time_limit_seconds": 300,
+          "question_count": 2,
+          "is_completed": false
+        },
+        "questions": [
+          {
+            "id": 261,
+            "title": "Question 1",
+            "value": 2,
+            "quiz_id": 129,
+            "answers": [
+              {
+                "id": 525,
+                "title": "Correct 1",
+                "is_correct": true
+              },
+              {
+                "id": 526,
+                "title": "Wrong 1",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 262,
+            "title": "Question 2",
+            "value": 3,
+            "quiz_id": 129,
+            "answers": [
+              {
+                "id": 527,
+                "title": "Correct 2",
+                "is_correct": true
+              },
+              {
+                "id": 528,
+                "title": "Wrong 2",
+                "is_correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "operation": "create-quiz",
+      "interface": "Go",
+      "status": 201,
+      "response": {
+        "quiz": {
+          "id": 131,
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-IN1-create-quiz-positive-Go-created",
+          "created_at": "2026-12-09T14:54:59.823391Z",
+          "owner_id": 1,
+          "is_archived": false,
+          "time_limit_seconds": 300,
+          "question_count": 2,
+          "is_completed": false
+        },
+        "questions": [
+          {
+            "id": 265,
+            "title": "Question 1",
+            "value": 2,
+            "quiz_id": 131,
+            "answers": [
+              {
+                "id": 533,
+                "title": "Correct 1",
+                "is_correct": true
+              },
+              {
+                "id": 534,
+                "title": "Wrong 1",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 266,
+            "title": "Question 2",
+            "value": 3,
+            "quiz_id": 131,
+            "answers": [
+              {
+                "id": 535,
+                "title": "Correct 2",
+                "is_correct": true
+              },
+              {
+                "id": 536,
+                "title": "Wrong 2",
+                "is_correct": false
+              }
+            ]
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "operation": "update-quiz",
+      "interface": "BFF",
+      "status": 200,
+      "response": {
+        "quiz": {
+          "id": 133,
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-IN1-update-quiz-positive-BFF-updated",
+          "created_at": "2026-12-09T14:55:00.542349Z",
+          "owner_id": 1,
+          "is_archived": false,
+          "time_limit_seconds": 300,
+          "is_completed": false
+        }
+      },
+      "pass": true
+    },
+    {
+      "operation": "update-quiz",
+      "interface": "Go",
+      "status": 200,
+      "response": {
+        "quiz": {
+          "id": 134,
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-IN1-update-quiz-positive-Go-updated",
+          "created_at": "2026-12-09T14:55:00.97241Z",
+          "owner_id": 1,
+          "is_archived": false,
+          "time_limit_seconds": 300,
+          "is_completed": false
+        }
+      },
+      "pass": true
+    },
+    {
+      "operation": "delete-quiz",
+      "interface": "BFF",
+      "status": 204,
+      "response": null,
+      "pass": true
+    },
+    {
+      "operation": "delete-quiz",
+      "interface": "Go",
+      "status": 204,
+      "response": {},
+      "pass": true
+    },
+    {
+      "operation": "publish",
+      "interface": "BFF",
+      "status": 200,
+      "response": {
+        "quiz": {
+          "id": 139,
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-IN1-publish-positive-BFF",
+          "created_at": "2026-12-09T14:55:02.976554Z",
+          "publish_date": "2026-12-09T14:55:03.402417Z",
+          "owner_id": 1,
+          "is_archived": false,
+          "time_limit_seconds": 300,
+          "is_completed": false
+        }
+      },
+      "pass": true
+    },
+    {
+      "operation": "publish",
+      "interface": "Go",
+      "status": 200,
+      "response": {
+        "quiz": {
+          "id": 140,
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-IN1-publish-positive-Go",
+          "created_at": "2026-12-09T14:55:03.415203Z",
+          "publish_date": "2026-12-09T14:55:03.419409Z",
+          "owner_id": 1,
+          "is_archived": false,
+          "time_limit_seconds": 300,
+          "is_completed": false
+        }
+      },
+      "pass": true
+    },
+    {
+      "operation": "archive",
+      "interface": "BFF",
+      "status": 200,
+      "response": {
+        "quiz": {
+          "id": 142,
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-IN1-archive-positive-BFF",
+          "created_at": "2026-12-09T14:55:04.32226Z",
+          "owner_id": 1,
+          "is_archived": true,
+          "time_limit_seconds": 300,
+          "is_completed": false
+        }
+      },
+      "pass": true
+    },
+    {
+      "operation": "archive",
+      "interface": "Go",
+      "status": 200,
+      "response": {
+        "quiz": {
+          "id": 143,
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-IN1-archive-positive-Go",
+          "created_at": "2026-12-09T14:55:04.761261Z",
+          "owner_id": 1,
+          "is_archived": true,
+          "time_limit_seconds": 300,
+          "is_completed": false
+        }
+      },
+      "pass": true
+    },
+    {
+      "operation": "create-question",
+      "interface": "BFF",
+      "status": 201,
+      "response": {
+        "id": 295,
+        "title": "Updated question",
+        "value": 4,
+        "quiz_id": 145,
+        "answers": [
+          {
+            "id": 593,
+            "title": "Yes",
+            "is_correct": true
+          },
+          {
+            "id": 594,
+            "title": "No",
+            "is_correct": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "operation": "create-question",
+      "interface": "Go",
+      "status": 201,
+      "response": {
+        "id": 298,
+        "title": "Updated question",
+        "value": 4,
+        "quiz_id": 146,
+        "answers": [
+          {
+            "id": 599,
+            "title": "Yes",
+            "is_correct": true
+          },
+          {
+            "id": 600,
+            "title": "No",
+            "is_correct": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "operation": "update-question",
+      "interface": "BFF",
+      "status": 200,
+      "response": {
+        "id": 301,
+        "title": "Updated question",
+        "value": 4,
+        "quiz_id": 148,
+        "answers": [
+          {
+            "id": 609,
+            "title": "Yes",
+            "is_correct": true
+          },
+          {
+            "id": 610,
+            "title": "No",
+            "is_correct": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "operation": "update-question",
+      "interface": "Go",
+      "status": 200,
+      "response": {
+        "id": 303,
+        "title": "Updated question",
+        "value": 4,
+        "quiz_id": 149,
+        "answers": [
+          {
+            "id": 615,
+            "title": "Yes",
+            "is_correct": true
+          },
+          {
+            "id": 616,
+            "title": "No",
+            "is_correct": false
+          }
+        ]
+      },
+      "pass": true
+    },
+    {
+      "operation": "delete-question",
+      "interface": "BFF",
+      "status": 204,
+      "response": null,
+      "pass": true
+    },
+    {
+      "operation": "delete-question",
+      "interface": "Go",
+      "status": 204,
+      "response": {},
+      "pass": true
+    },
+    {
+      "operation": "update-role",
+      "interface": "BFF",
+      "status": 200,
+      "response": {
+        "user": {
+          "id": 804,
+          "email": "N7-Ismar-2026-12-09T14-52-57-405Z-role-positive-BFF@example.com",
+          "is_admin": true,
+          "display_name": "2026-12-09T14-52-57-405Z-role-positive-BFF",
+          "language": 0,
+          "theme": 0
+        }
+      },
+      "pass": true
+    },
+    {
+      "operation": "update-role",
+      "interface": "Go",
+      "status": 200,
+      "response": {
+        "user": {
+          "id": 805,
+          "email": "N7-Ismar-2026-12-09T14-52-57-405Z-role-positive-Go@example.com",
+          "is_admin": true,
+          "display_name": "2026-12-09T14-52-57-405Z-role-positive-Go",
+          "language": 0,
+          "theme": 0
+        }
+      },
+      "pass": true
+    },
+    {
+      "operation": "bff-role",
+      "interface": "BFF",
+      "status": 200,
+      "response": {
+        "signedOut": false,
+        "user": {
+          "id": 1,
+          "email": "ismar.n5.admin@example.com",
+          "is_admin": true,
+          "language": 0,
+          "theme": 0
+        }
+      },
+      "pass": true
+    }
+  ]
+}

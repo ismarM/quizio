@@ -1,0 +1,12 @@
+{
+  "at": "2026-12-09T14:58:29.328Z",
+  "database": "quizio_ismar_n8_clean",
+  "migration": {
+    "version": "4",
+    "dirty": false
+  },
+  "backend": "http://10.164.29.132:18082",
+  "frontend": "http://localhost:3002",
+  "accounts": "existing dedicated Ismar N5 accounts; no credentials recorded",
+  "run": "N7-Ismar-2026-12-09T14-58-29-275Z"
+}

@@ -1,0 +1,1351 @@
+{
+  "run": "N7-Ismar-2026-12-09T14-52-57-405Z",
+  "status": "PASS",
+  "passed": 11,
+  "total": 11,
+  "goPassed": 11,
+  "uiPassed": 11,
+  "vectors": [
+    {
+      "name": "no-answers",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        null,
+        null
+      ],
+      "score": 0,
+      "max": 5,
+      "quiz_id": 113,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 0,
+        "max_points": 5,
+        "time_taken_seconds": 0
+      },
+      "entries": [
+        {
+          "user_id": 2,
+          "email": "ismar.n5.user@example.com",
+          "achieved_points": 0,
+          "max_points": 5,
+          "time_taken_seconds": 0
+        }
+      ],
+      "quiz_fixture": {
+        "id": 113,
+        "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-no-answers",
+        "created_at": "2026-12-09T14:53:06.287539Z",
+        "owner_id": 1,
+        "is_archived": false,
+        "time_limit_seconds": 300,
+        "question_count": 2,
+        "is_completed": false,
+        "questions": [
+          {
+            "id": 228,
+            "title": "Question 1",
+            "value": 2,
+            "quiz_id": 113,
+            "answers": [
+              {
+                "id": 459,
+                "title": "Correct 1",
+                "is_correct": true
+              },
+              {
+                "id": 460,
+                "title": "Wrong 1",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 229,
+            "title": "Question 2",
+            "value": 3,
+            "quiz_id": 113,
+            "answers": [
+              {
+                "id": 461,
+                "title": "Correct 2",
+                "is_correct": true
+              },
+              {
+                "id": 462,
+                "title": "Wrong 2",
+                "is_correct": false
+              }
+            ]
+          }
+        ],
+        "payload": {
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-no-answers",
+          "time_limit_seconds": 300,
+          "questions": [
+            {
+              "title": "Question 1",
+              "value": 2,
+              "answers": [
+                {
+                  "title": "Correct 1",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 1",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "title": "Question 2",
+              "value": 3,
+              "answers": [
+                {
+                  "title": "Correct 2",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 2",
+                  "is_correct": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": "0/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "all-correct",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        0,
+        0
+      ],
+      "score": 5,
+      "max": 5,
+      "quiz_id": 114,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 5,
+        "max_points": 5,
+        "time_taken_seconds": 0
+      },
+      "entries": [
+        {
+          "user_id": 2,
+          "email": "ismar.n5.user@example.com",
+          "achieved_points": 5,
+          "max_points": 5,
+          "time_taken_seconds": 0
+        }
+      ],
+      "quiz_fixture": {
+        "id": 114,
+        "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-all-correct",
+        "created_at": "2026-12-09T14:53:08.165132Z",
+        "owner_id": 1,
+        "is_archived": false,
+        "time_limit_seconds": 300,
+        "question_count": 2,
+        "is_completed": false,
+        "questions": [
+          {
+            "id": 230,
+            "title": "Question 1",
+            "value": 2,
+            "quiz_id": 114,
+            "answers": [
+              {
+                "id": 463,
+                "title": "Correct 1",
+                "is_correct": true
+              },
+              {
+                "id": 464,
+                "title": "Wrong 1",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 231,
+            "title": "Question 2",
+            "value": 3,
+            "quiz_id": 114,
+            "answers": [
+              {
+                "id": 465,
+                "title": "Correct 2",
+                "is_correct": true
+              },
+              {
+                "id": 466,
+                "title": "Wrong 2",
+                "is_correct": false
+              }
+            ]
+          }
+        ],
+        "payload": {
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-all-correct",
+          "time_limit_seconds": 300,
+          "questions": [
+            {
+              "title": "Question 1",
+              "value": 2,
+              "answers": [
+                {
+                  "title": "Correct 1",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 1",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "title": "Question 2",
+              "value": 3,
+              "answers": [
+                {
+                  "title": "Correct 2",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 2",
+                  "is_correct": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": "5/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "all-wrong",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        1,
+        1
+      ],
+      "score": 0,
+      "max": 5,
+      "quiz_id": 115,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 0,
+        "max_points": 5,
+        "time_taken_seconds": 0
+      },
+      "entries": [
+        {
+          "user_id": 2,
+          "email": "ismar.n5.user@example.com",
+          "achieved_points": 0,
+          "max_points": 5,
+          "time_taken_seconds": 0
+        }
+      ],
+      "quiz_fixture": {
+        "id": 115,
+        "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-all-wrong",
+        "created_at": "2026-12-09T14:53:09.366992Z",
+        "owner_id": 1,
+        "is_archived": false,
+        "time_limit_seconds": 300,
+        "question_count": 2,
+        "is_completed": false,
+        "questions": [
+          {
+            "id": 232,
+            "title": "Question 1",
+            "value": 2,
+            "quiz_id": 115,
+            "answers": [
+              {
+                "id": 467,
+                "title": "Correct 1",
+                "is_correct": true
+              },
+              {
+                "id": 468,
+                "title": "Wrong 1",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 233,
+            "title": "Question 2",
+            "value": 3,
+            "quiz_id": 115,
+            "answers": [
+              {
+                "id": 469,
+                "title": "Correct 2",
+                "is_correct": true
+              },
+              {
+                "id": 470,
+                "title": "Wrong 2",
+                "is_correct": false
+              }
+            ]
+          }
+        ],
+        "payload": {
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-all-wrong",
+          "time_limit_seconds": 300,
+          "questions": [
+            {
+              "title": "Question 1",
+              "value": 2,
+              "answers": [
+                {
+                  "title": "Correct 1",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 1",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "title": "Question 2",
+              "value": 3,
+              "answers": [
+                {
+                  "title": "Correct 2",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 2",
+                  "is_correct": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": "0/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "mixed-2-of-5",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        0,
+        1
+      ],
+      "score": 2,
+      "max": 5,
+      "quiz_id": 116,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 2,
+        "max_points": 5,
+        "time_taken_seconds": 0
+      },
+      "entries": [
+        {
+          "user_id": 2,
+          "email": "ismar.n5.user@example.com",
+          "achieved_points": 2,
+          "max_points": 5,
+          "time_taken_seconds": 0
+        }
+      ],
+      "quiz_fixture": {
+        "id": 116,
+        "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-mixed-2-of-5",
+        "created_at": "2026-12-09T14:53:10.692904Z",
+        "owner_id": 1,
+        "is_archived": false,
+        "time_limit_seconds": 300,
+        "question_count": 2,
+        "is_completed": false,
+        "questions": [
+          {
+            "id": 234,
+            "title": "Question 1",
+            "value": 2,
+            "quiz_id": 116,
+            "answers": [
+              {
+                "id": 471,
+                "title": "Correct 1",
+                "is_correct": true
+              },
+              {
+                "id": 472,
+                "title": "Wrong 1",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 235,
+            "title": "Question 2",
+            "value": 3,
+            "quiz_id": 116,
+            "answers": [
+              {
+                "id": 473,
+                "title": "Correct 2",
+                "is_correct": true
+              },
+              {
+                "id": 474,
+                "title": "Wrong 2",
+                "is_correct": false
+              }
+            ]
+          }
+        ],
+        "payload": {
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-mixed-2-of-5",
+          "time_limit_seconds": 300,
+          "questions": [
+            {
+              "title": "Question 1",
+              "value": 2,
+              "answers": [
+                {
+                  "title": "Correct 1",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 1",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "title": "Question 2",
+              "value": 3,
+              "answers": [
+                {
+                  "title": "Correct 2",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 2",
+                  "is_correct": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": "2/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "different-values",
+      "values": [
+        1,
+        4,
+        10
+      ],
+      "choices": [
+        0,
+        1,
+        0
+      ],
+      "score": 11,
+      "max": 15,
+      "quiz_id": 117,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 11,
+        "max_points": 15,
+        "time_taken_seconds": 0
+      },
+      "entries": [
+        {
+          "user_id": 2,
+          "email": "ismar.n5.user@example.com",
+          "achieved_points": 11,
+          "max_points": 15,
+          "time_taken_seconds": 0
+        }
+      ],
+      "quiz_fixture": {
+        "id": 117,
+        "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-different-values",
+        "created_at": "2026-12-09T14:53:12.006825Z",
+        "owner_id": 1,
+        "is_archived": false,
+        "time_limit_seconds": 300,
+        "question_count": 3,
+        "is_completed": false,
+        "questions": [
+          {
+            "id": 236,
+            "title": "Question 1",
+            "value": 1,
+            "quiz_id": 117,
+            "answers": [
+              {
+                "id": 475,
+                "title": "Correct 1",
+                "is_correct": true
+              },
+              {
+                "id": 476,
+                "title": "Wrong 1",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 237,
+            "title": "Question 2",
+            "value": 4,
+            "quiz_id": 117,
+            "answers": [
+              {
+                "id": 477,
+                "title": "Correct 2",
+                "is_correct": true
+              },
+              {
+                "id": 478,
+                "title": "Wrong 2",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 238,
+            "title": "Question 3",
+            "value": 10,
+            "quiz_id": 117,
+            "answers": [
+              {
+                "id": 479,
+                "title": "Correct 3",
+                "is_correct": true
+              },
+              {
+                "id": 480,
+                "title": "Wrong 3",
+                "is_correct": false
+              }
+            ]
+          }
+        ],
+        "payload": {
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-different-values",
+          "time_limit_seconds": 300,
+          "questions": [
+            {
+              "title": "Question 1",
+              "value": 1,
+              "answers": [
+                {
+                  "title": "Correct 1",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 1",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "title": "Question 2",
+              "value": 4,
+              "answers": [
+                {
+                  "title": "Correct 2",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 2",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "title": "Question 3",
+              "value": 10,
+              "answers": [
+                {
+                  "title": "Correct 3",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 3",
+                  "is_correct": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": "11/15",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "binary-fractions",
+      "values": [
+        0.5,
+        1.5
+      ],
+      "choices": [
+        0,
+        0
+      ],
+      "score": 2,
+      "max": 2,
+      "quiz_id": 118,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 2,
+        "max_points": 2,
+        "time_taken_seconds": 0
+      },
+      "entries": [
+        {
+          "user_id": 2,
+          "email": "ismar.n5.user@example.com",
+          "achieved_points": 2,
+          "max_points": 2,
+          "time_taken_seconds": 0
+        }
+      ],
+      "quiz_fixture": {
+        "id": 118,
+        "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-binary-fractions",
+        "created_at": "2026-12-09T14:53:13.263531Z",
+        "owner_id": 1,
+        "is_archived": false,
+        "time_limit_seconds": 300,
+        "question_count": 2,
+        "is_completed": false,
+        "questions": [
+          {
+            "id": 239,
+            "title": "Question 1",
+            "value": 0.5,
+            "quiz_id": 118,
+            "answers": [
+              {
+                "id": 481,
+                "title": "Correct 1",
+                "is_correct": true
+              },
+              {
+                "id": 482,
+                "title": "Wrong 1",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 240,
+            "title": "Question 2",
+            "value": 1.5,
+            "quiz_id": 118,
+            "answers": [
+              {
+                "id": 483,
+                "title": "Correct 2",
+                "is_correct": true
+              },
+              {
+                "id": 484,
+                "title": "Wrong 2",
+                "is_correct": false
+              }
+            ]
+          }
+        ],
+        "payload": {
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-binary-fractions",
+          "time_limit_seconds": 300,
+          "questions": [
+            {
+              "title": "Question 1",
+              "value": 0.5,
+              "answers": [
+                {
+                  "title": "Correct 1",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 1",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "title": "Question 2",
+              "value": 1.5,
+              "answers": [
+                {
+                  "title": "Correct 2",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 2",
+                  "is_correct": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": "2/2",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "decimal-fractions",
+      "values": [
+        0.1,
+        0.2,
+        0.3
+      ],
+      "choices": [
+        0,
+        0,
+        0
+      ],
+      "score": 0.6,
+      "max": 0.6,
+      "tolerance": 1e-9,
+      "quiz_id": 119,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 0.6000000000000001,
+        "max_points": 0.6000000000000001,
+        "time_taken_seconds": 0
+      },
+      "entries": [
+        {
+          "user_id": 2,
+          "email": "ismar.n5.user@example.com",
+          "achieved_points": 0.6000000000000001,
+          "max_points": 0.6000000000000001,
+          "time_taken_seconds": 0
+        }
+      ],
+      "quiz_fixture": {
+        "id": 119,
+        "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-decimal-fractions",
+        "created_at": "2026-12-09T14:53:14.572599Z",
+        "owner_id": 1,
+        "is_archived": false,
+        "time_limit_seconds": 300,
+        "question_count": 3,
+        "is_completed": false,
+        "questions": [
+          {
+            "id": 241,
+            "title": "Question 1",
+            "value": 0.1,
+            "quiz_id": 119,
+            "answers": [
+              {
+                "id": 485,
+                "title": "Correct 1",
+                "is_correct": true
+              },
+              {
+                "id": 486,
+                "title": "Wrong 1",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 242,
+            "title": "Question 2",
+            "value": 0.2,
+            "quiz_id": 119,
+            "answers": [
+              {
+                "id": 487,
+                "title": "Correct 2",
+                "is_correct": true
+              },
+              {
+                "id": 488,
+                "title": "Wrong 2",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 243,
+            "title": "Question 3",
+            "value": 0.3,
+            "quiz_id": 119,
+            "answers": [
+              {
+                "id": 489,
+                "title": "Correct 3",
+                "is_correct": true
+              },
+              {
+                "id": 490,
+                "title": "Wrong 3",
+                "is_correct": false
+              }
+            ]
+          }
+        ],
+        "payload": {
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-decimal-fractions",
+          "time_limit_seconds": 300,
+          "questions": [
+            {
+              "title": "Question 1",
+              "value": 0.1,
+              "answers": [
+                {
+                  "title": "Correct 1",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 1",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "title": "Question 2",
+              "value": 0.2,
+              "answers": [
+                {
+                  "title": "Correct 2",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 2",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "title": "Question 3",
+              "value": 0.3,
+              "answers": [
+                {
+                  "title": "Correct 3",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 3",
+                  "is_correct": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": "0.6000000000000001/0.6000000000000001",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "single-question",
+      "values": [
+        7
+      ],
+      "choices": [
+        0
+      ],
+      "score": 7,
+      "max": 7,
+      "quiz_id": 120,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 7,
+        "max_points": 7,
+        "time_taken_seconds": 0
+      },
+      "entries": [
+        {
+          "user_id": 2,
+          "email": "ismar.n5.user@example.com",
+          "achieved_points": 7,
+          "max_points": 7,
+          "time_taken_seconds": 0
+        }
+      ],
+      "quiz_fixture": {
+        "id": 120,
+        "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-single-question",
+        "created_at": "2026-12-09T14:53:15.895323Z",
+        "owner_id": 1,
+        "is_archived": false,
+        "time_limit_seconds": 300,
+        "question_count": 1,
+        "is_completed": false,
+        "questions": [
+          {
+            "id": 244,
+            "title": "Question 1",
+            "value": 7,
+            "quiz_id": 120,
+            "answers": [
+              {
+                "id": 491,
+                "title": "Correct 1",
+                "is_correct": true
+              },
+              {
+                "id": 492,
+                "title": "Wrong 1",
+                "is_correct": false
+              }
+            ]
+          }
+        ],
+        "payload": {
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-single-question",
+          "time_limit_seconds": 300,
+          "questions": [
+            {
+              "title": "Question 1",
+              "value": 7,
+              "answers": [
+                {
+                  "title": "Correct 1",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 1",
+                  "is_correct": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": "7/7",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "equal-points-time-order",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        0,
+        1
+      ],
+      "score": 2,
+      "max": 5,
+      "ranking": "time",
+      "quiz_id": 121,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 2,
+        "max_points": 5,
+        "time_taken_seconds": 20
+      },
+      "entries": [
+        {
+          "user_id": 791,
+          "email": "N7-Ismar-2026-12-09T14-52-57-405Z-equal-points-time-order@example.com",
+          "display_name": "2026-12-09T14-52-57-405Z-equal-points-time-or",
+          "achieved_points": 2,
+          "max_points": 5,
+          "time_taken_seconds": 10
+        },
+        {
+          "user_id": 2,
+          "email": "ismar.n5.user@example.com",
+          "achieved_points": 2,
+          "max_points": 5,
+          "time_taken_seconds": 20
+        }
+      ],
+      "quiz_fixture": {
+        "id": 121,
+        "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-equal-points-time-order",
+        "created_at": "2026-12-09T14:53:17.11661Z",
+        "owner_id": 1,
+        "is_archived": false,
+        "time_limit_seconds": 300,
+        "question_count": 2,
+        "is_completed": false,
+        "questions": [
+          {
+            "id": 245,
+            "title": "Question 1",
+            "value": 2,
+            "quiz_id": 121,
+            "answers": [
+              {
+                "id": 493,
+                "title": "Correct 1",
+                "is_correct": true
+              },
+              {
+                "id": 494,
+                "title": "Wrong 1",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 246,
+            "title": "Question 2",
+            "value": 3,
+            "quiz_id": 121,
+            "answers": [
+              {
+                "id": 495,
+                "title": "Correct 2",
+                "is_correct": true
+              },
+              {
+                "id": 496,
+                "title": "Wrong 2",
+                "is_correct": false
+              }
+            ]
+          }
+        ],
+        "payload": {
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-equal-points-time-order",
+          "time_limit_seconds": 300,
+          "questions": [
+            {
+              "title": "Question 1",
+              "value": 2,
+              "answers": [
+                {
+                  "title": "Correct 1",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 1",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "title": "Question 2",
+              "value": 3,
+              "answers": [
+                {
+                  "title": "Correct 2",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 2",
+                  "is_correct": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": "2/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "different-points-order",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        0,
+        1
+      ],
+      "score": 2,
+      "max": 5,
+      "ranking": "points",
+      "quiz_id": 122,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 2,
+        "max_points": 5,
+        "time_taken_seconds": 20
+      },
+      "entries": [
+        {
+          "user_id": 792,
+          "email": "N7-Ismar-2026-12-09T14-52-57-405Z-different-points-order@example.com",
+          "display_name": "2026-12-09T14-52-57-405Z-different-points-ord",
+          "achieved_points": 5,
+          "max_points": 5,
+          "time_taken_seconds": 10
+        },
+        {
+          "user_id": 2,
+          "email": "ismar.n5.user@example.com",
+          "achieved_points": 2,
+          "max_points": 5,
+          "time_taken_seconds": 20
+        }
+      ],
+      "quiz_fixture": {
+        "id": 122,
+        "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-different-points-order",
+        "created_at": "2026-12-09T14:53:18.383742Z",
+        "owner_id": 1,
+        "is_archived": false,
+        "time_limit_seconds": 300,
+        "question_count": 2,
+        "is_completed": false,
+        "questions": [
+          {
+            "id": 247,
+            "title": "Question 1",
+            "value": 2,
+            "quiz_id": 122,
+            "answers": [
+              {
+                "id": 497,
+                "title": "Correct 1",
+                "is_correct": true
+              },
+              {
+                "id": 498,
+                "title": "Wrong 1",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 248,
+            "title": "Question 2",
+            "value": 3,
+            "quiz_id": 122,
+            "answers": [
+              {
+                "id": 499,
+                "title": "Correct 2",
+                "is_correct": true
+              },
+              {
+                "id": 500,
+                "title": "Wrong 2",
+                "is_correct": false
+              }
+            ]
+          }
+        ],
+        "payload": {
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-different-points-order",
+          "time_limit_seconds": 300,
+          "questions": [
+            {
+              "title": "Question 1",
+              "value": 2,
+              "answers": [
+                {
+                  "title": "Correct 1",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 1",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "title": "Question 2",
+              "value": 3,
+              "answers": [
+                {
+                  "title": "Correct 2",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 2",
+                  "is_correct": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": "2/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "foreign-question-answer",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        null,
+        null
+      ],
+      "score": 0,
+      "max": 5,
+      "foreign": true,
+      "quiz_id": 123,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 0,
+        "max_points": 5,
+        "time_taken_seconds": 0
+      },
+      "entries": [
+        {
+          "user_id": 2,
+          "email": "ismar.n5.user@example.com",
+          "achieved_points": 0,
+          "max_points": 5,
+          "time_taken_seconds": 0
+        }
+      ],
+      "quiz_fixture": {
+        "id": 123,
+        "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-foreign-question-answer",
+        "created_at": "2026-12-09T14:53:19.664543Z",
+        "owner_id": 1,
+        "is_archived": false,
+        "time_limit_seconds": 300,
+        "question_count": 2,
+        "is_completed": false,
+        "questions": [
+          {
+            "id": 249,
+            "title": "Question 1",
+            "value": 2,
+            "quiz_id": 123,
+            "answers": [
+              {
+                "id": 501,
+                "title": "Correct 1",
+                "is_correct": true
+              },
+              {
+                "id": 502,
+                "title": "Wrong 1",
+                "is_correct": false
+              }
+            ]
+          },
+          {
+            "id": 250,
+            "title": "Question 2",
+            "value": 3,
+            "quiz_id": 123,
+            "answers": [
+              {
+                "id": 503,
+                "title": "Correct 2",
+                "is_correct": true
+              },
+              {
+                "id": 504,
+                "title": "Wrong 2",
+                "is_correct": false
+              }
+            ]
+          }
+        ],
+        "payload": {
+          "title": "N7-Ismar-2026-12-09T14-52-57-405Z-FC1-foreign-question-answer",
+          "time_limit_seconds": 300,
+          "questions": [
+            {
+              "title": "Question 1",
+              "value": 2,
+              "answers": [
+                {
+                  "title": "Correct 1",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 1",
+                  "is_correct": false
+                }
+              ]
+            },
+            {
+              "title": "Question 2",
+              "value": 3,
+              "answers": [
+                {
+                  "title": "Correct 2",
+                  "is_correct": true
+                },
+                {
+                  "title": "Wrong 2",
+                  "is_correct": false
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "rendered": "0/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    }
+  ]
+}

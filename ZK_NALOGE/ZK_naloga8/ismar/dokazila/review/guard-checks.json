@@ -1,0 +1,46 @@
+[
+  {
+    "settings": {
+      "N8_PROFILE": "production"
+    },
+    "arguments": [
+      "TB-2"
+    ],
+    "exit_code": 1,
+    "expected_rejection": "Unknown measurement profile",
+    "passed": true
+  },
+  {
+    "settings": {
+      "N8_OUTPUT": "../../outside"
+    },
+    "arguments": [
+      "FC-1"
+    ],
+    "exit_code": 1,
+    "expected_rejection": "Output must be",
+    "passed": true
+  },
+  {
+    "settings": {
+      "N8_PROFILE": "clean"
+    },
+    "arguments": [
+      "AU-1"
+    ],
+    "exit_code": 1,
+    "expected_rejection": "reserved for TB-2",
+    "passed": true
+  },
+  {
+    "settings": {
+      "N8_OUTPUT": "review/original"
+    },
+    "arguments": [
+      "FC-1"
+    ],
+    "exit_code": 1,
+    "expected_rejection": "Evidence directory is not empty",
+    "passed": true
+  }
+]

@@ -1,0 +1,302 @@
+{
+  "run": "N7-Ismar-2026-12-09T12-46-33-590Z",
+  "status": "PASS",
+  "passed": 11,
+  "total": 11,
+  "goPassed": 11,
+  "uiPassed": 11,
+  "vectors": [
+    {
+      "name": "no-answers",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        null,
+        null
+      ],
+      "score": 0,
+      "max": 5,
+      "quiz_id": 34,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 0,
+        "max_points": 5,
+        "time_taken_seconds": 0
+      },
+      "rendered": "0/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "all-correct",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        0,
+        0
+      ],
+      "score": 5,
+      "max": 5,
+      "quiz_id": 35,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 5,
+        "max_points": 5,
+        "time_taken_seconds": 0
+      },
+      "rendered": "5/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "all-wrong",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        1,
+        1
+      ],
+      "score": 0,
+      "max": 5,
+      "quiz_id": 36,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 0,
+        "max_points": 5,
+        "time_taken_seconds": 0
+      },
+      "rendered": "0/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "mixed-2-of-5",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        0,
+        1
+      ],
+      "score": 2,
+      "max": 5,
+      "quiz_id": 37,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 2,
+        "max_points": 5,
+        "time_taken_seconds": 0
+      },
+      "rendered": "2/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "different-values",
+      "values": [
+        1,
+        4,
+        10
+      ],
+      "choices": [
+        0,
+        1,
+        0
+      ],
+      "score": 11,
+      "max": 15,
+      "quiz_id": 38,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 11,
+        "max_points": 15,
+        "time_taken_seconds": 0
+      },
+      "rendered": "11/15",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "binary-fractions",
+      "values": [
+        0.5,
+        1.5
+      ],
+      "choices": [
+        0,
+        0
+      ],
+      "score": 2,
+      "max": 2,
+      "quiz_id": 39,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 2,
+        "max_points": 2,
+        "time_taken_seconds": 0
+      },
+      "rendered": "2/2",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "decimal-fractions",
+      "values": [
+        0.1,
+        0.2,
+        0.3
+      ],
+      "choices": [
+        0,
+        0,
+        0
+      ],
+      "score": 0.6,
+      "max": 0.6,
+      "tolerance": 1e-9,
+      "quiz_id": 40,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 0.6000000000000001,
+        "max_points": 0.6000000000000001,
+        "time_taken_seconds": 0
+      },
+      "rendered": "0.6000000000000001/0.6000000000000001",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "single-question",
+      "values": [
+        7
+      ],
+      "choices": [
+        0
+      ],
+      "score": 7,
+      "max": 7,
+      "quiz_id": 41,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 7,
+        "max_points": 7,
+        "time_taken_seconds": 0
+      },
+      "rendered": "7/7",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "equal-points-time-order",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        0,
+        1
+      ],
+      "score": 2,
+      "max": 5,
+      "ranking": "time",
+      "quiz_id": 42,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 2,
+        "max_points": 5,
+        "time_taken_seconds": 20
+      },
+      "rendered": "2/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "different-points-order",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        0,
+        1
+      ],
+      "score": 2,
+      "max": 5,
+      "ranking": "points",
+      "quiz_id": 43,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 2,
+        "max_points": 5,
+        "time_taken_seconds": 20
+      },
+      "rendered": "2/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    },
+    {
+      "name": "foreign-question-answer",
+      "values": [
+        2,
+        3
+      ],
+      "choices": [
+        null,
+        null
+      ],
+      "score": 0,
+      "max": 5,
+      "foreign": true,
+      "quiz_id": 44,
+      "go": {
+        "user_id": 2,
+        "email": "ismar.n5.user@example.com",
+        "achieved_points": 0,
+        "max_points": 5,
+        "time_taken_seconds": 0
+      },
+      "rendered": "0/5",
+      "goOK": true,
+      "uiOK": true,
+      "rankingOK": true,
+      "status": "PASS"
+    }
+  ]
+}

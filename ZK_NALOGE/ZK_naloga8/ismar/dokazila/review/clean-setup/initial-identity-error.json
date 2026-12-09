@@ -1,0 +1,5 @@
+{
+  "status": "INVALID setup step",
+  "postgres_code": "428C9",
+  "reason": "Seed completed; an unnecessary subsequent UPDATE of GENERATED ALWAYS user ID was rejected. No schema or existing data changed. Retained normal seed IDs and verified prepared database read-only."
+}
