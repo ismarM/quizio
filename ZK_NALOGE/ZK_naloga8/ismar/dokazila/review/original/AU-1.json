@@ -1,0 +1,237 @@
+{
+  "run": "N7-Ismar-2026-12-09T14-52-57-405Z",
+  "source": "real non-loopback local interface; no forwarding headers",
+  "target": "http://10.164.29.132:18081",
+  "negativePassed": 10,
+  "negativeTotal": 10,
+  "positivePassed": 3,
+  "status": "PASS",
+  "tests": [
+    {
+      "name": "missing-signature",
+      "negative": true,
+      "http_status": 401,
+      "response_body": {
+        "error": "unauthorized",
+        "message": "missing X-Signature header"
+      },
+      "request_body": {
+        "display_name": "HMAC-09T14-52-57-405Z-0"
+      },
+      "unchanged": true,
+      "before_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "after_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "pass": true
+    },
+    {
+      "name": "missing-timestamp",
+      "negative": true,
+      "http_status": 401,
+      "response_body": {
+        "error": "unauthorized",
+        "message": "missing X-Timestamp header"
+      },
+      "request_body": {
+        "display_name": "HMAC-09T14-52-57-405Z-1"
+      },
+      "unchanged": true,
+      "before_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "after_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "pass": true
+    },
+    {
+      "name": "nonnumeric-timestamp",
+      "negative": true,
+      "http_status": 401,
+      "response_body": {
+        "error": "unauthorized",
+        "message": "invalid X-Timestamp header"
+      },
+      "request_body": {
+        "display_name": "HMAC-09T14-52-57-405Z-2"
+      },
+      "unchanged": true,
+      "before_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "after_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "pass": true
+    },
+    {
+      "name": "nonhex-signature",
+      "negative": true,
+      "http_status": 401,
+      "response_body": {
+        "error": "unauthorized",
+        "message": "invalid X-Signature header"
+      },
+      "request_body": {
+        "display_name": "HMAC-09T14-52-57-405Z-3"
+      },
+      "unchanged": true,
+      "before_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "after_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "pass": true
+    },
+    {
+      "name": "wrong-secret",
+      "negative": true,
+      "http_status": 401,
+      "response_body": {
+        "error": "unauthorized",
+        "message": "invalid X-Signature header"
+      },
+      "request_body": {
+        "display_name": "HMAC-09T14-52-57-405Z-4"
+      },
+      "unchanged": true,
+      "before_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "after_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "pass": true
+    },
+    {
+      "name": "changed-body",
+      "negative": true,
+      "http_status": 401,
+      "response_body": {
+        "error": "unauthorized",
+        "message": "invalid X-Signature header"
+      },
+      "request_body": {
+        "display_name": "Changed-09T14-52-57-405Z"
+      },
+      "unchanged": true,
+      "before_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "after_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "pass": true
+    },
+    {
+      "name": "changed-query",
+      "negative": true,
+      "http_status": 401,
+      "response_body": {
+        "error": "unauthorized",
+        "message": "invalid X-Signature header"
+      },
+      "request_body": {
+        "display_name": "HMAC-09T14-52-57-405Z-6"
+      },
+      "unchanged": true,
+      "before_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "after_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "pass": true
+    },
+    {
+      "name": "changed-identity",
+      "negative": true,
+      "http_status": 401,
+      "response_body": {
+        "error": "unauthorized",
+        "message": "invalid X-Signature header"
+      },
+      "request_body": {
+        "display_name": "HMAC-09T14-52-57-405Z-7"
+      },
+      "unchanged": true,
+      "before_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "after_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "pass": true
+    },
+    {
+      "name": "past-12s",
+      "negative": true,
+      "http_status": 401,
+      "response_body": {
+        "error": "unauthorized",
+        "message": "stale X-Timestamp header"
+      },
+      "request_body": {
+        "display_name": "HMAC-09T14-52-57-405Z-8"
+      },
+      "unchanged": true,
+      "before_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "after_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "pass": true
+    },
+    {
+      "name": "future-12s",
+      "negative": true,
+      "http_status": 401,
+      "response_body": {
+        "error": "unauthorized",
+        "message": "stale X-Timestamp header"
+      },
+      "request_body": {
+        "display_name": "HMAC-09T14-52-57-405Z-9"
+      },
+      "unchanged": true,
+      "before_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "after_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "pass": true
+    },
+    {
+      "name": "valid",
+      "negative": false,
+      "http_status": 200,
+      "response_body": {
+        "user": {
+          "id": 802,
+          "email": "N7-Ismar-2026-12-09T14-52-57-405Z-hmac@example.com",
+          "is_admin": false,
+          "display_name": "HMAC-09T14-52-57-405Z-10",
+          "language": 0,
+          "theme": 0
+        }
+      },
+      "request_body": {
+        "display_name": "HMAC-09T14-52-57-405Z-10"
+      },
+      "unchanged": false,
+      "before_hash": "c94f12ccc4daed0c5bee4124880a497998db9efa49ef91f0978a8aa3ad9cd9ea",
+      "after_hash": "7fe45177a3f2187b3bfe913d3b41ea1e459e46fdc42a6f3359c249e5ce5b4c83",
+      "pass": true
+    },
+    {
+      "name": "past-8s",
+      "negative": false,
+      "http_status": 200,
+      "response_body": {
+        "user": {
+          "id": 802,
+          "email": "N7-Ismar-2026-12-09T14-52-57-405Z-hmac@example.com",
+          "is_admin": false,
+          "display_name": "HMAC-09T14-52-57-405Z-11",
+          "language": 0,
+          "theme": 0
+        }
+      },
+      "request_body": {
+        "display_name": "HMAC-09T14-52-57-405Z-11"
+      },
+      "unchanged": false,
+      "before_hash": "7fe45177a3f2187b3bfe913d3b41ea1e459e46fdc42a6f3359c249e5ce5b4c83",
+      "after_hash": "102e97a8a411e2d680ff486c92d782a8da5a3430ab52340dca37cef2385aedbb",
+      "pass": true
+    },
+    {
+      "name": "future-8s",
+      "negative": false,
+      "http_status": 200,
+      "response_body": {
+        "user": {
+          "id": 802,
+          "email": "N7-Ismar-2026-12-09T14-52-57-405Z-hmac@example.com",
+          "is_admin": false,
+          "display_name": "HMAC-09T14-52-57-405Z-12",
+          "language": 0,
+          "theme": 0
+        }
+      },
+      "request_body": {
+        "display_name": "HMAC-09T14-52-57-405Z-12"
+      },
+      "unchanged": false,
+      "before_hash": "102e97a8a411e2d680ff486c92d782a8da5a3430ab52340dca37cef2385aedbb",
+      "after_hash": "5df12b32cd8a60c136915eac709531302ed50fe7a286f71cf6389af76da94ed6",
+      "pass": true
+    }
+  ]
+}

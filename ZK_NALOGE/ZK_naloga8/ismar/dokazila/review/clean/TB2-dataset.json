@@ -1,0 +1,70 @@
+{
+  "recordedAt": "2026-12-09T14:58:34.805Z",
+  "note": "Dataset recorded before measurement; historical quizzes are preserved.",
+  "totals": {
+    "all_quizzes": 10,
+    "published": 10
+  },
+  "seed": [
+    {
+      "id_quiz": 1,
+      "title": "LT Quiz 01",
+      "questions": 3,
+      "answers": 12
+    },
+    {
+      "id_quiz": 2,
+      "title": "LT Quiz 02",
+      "questions": 3,
+      "answers": 12
+    },
+    {
+      "id_quiz": 3,
+      "title": "LT Quiz 03",
+      "questions": 3,
+      "answers": 12
+    },
+    {
+      "id_quiz": 4,
+      "title": "LT Quiz 04",
+      "questions": 3,
+      "answers": 12
+    },
+    {
+      "id_quiz": 5,
+      "title": "LT Quiz 05",
+      "questions": 3,
+      "answers": 12
+    },
+    {
+      "id_quiz": 6,
+      "title": "LT Quiz 06",
+      "questions": 3,
+      "answers": 12
+    },
+    {
+      "id_quiz": 7,
+      "title": "LT Quiz 07",
+      "questions": 3,
+      "answers": 12
+    },
+    {
+      "id_quiz": 8,
+      "title": "LT Quiz 08",
+      "questions": 3,
+      "answers": 12
+    },
+    {
+      "id_quiz": 9,
+      "title": "LT Quiz 09",
+      "questions": 3,
+      "answers": 12
+    },
+    {
+      "id_quiz": 10,
+      "title": "LT Quiz 10",
+      "questions": 3,
+      "answers": 12
+    }
+  ]
+}

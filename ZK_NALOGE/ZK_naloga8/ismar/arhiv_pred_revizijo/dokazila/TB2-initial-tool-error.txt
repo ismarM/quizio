@@ -1,0 +1,1 @@
+time="2026-12-09T13:48:59+01:00" level=error msg="invalid threshold \"min>=50\" applied on metric active_vus{phase:stable}; reason: unsupported aggregation method min on metric of type gauge. supported aggregation methods for this metric are: value"

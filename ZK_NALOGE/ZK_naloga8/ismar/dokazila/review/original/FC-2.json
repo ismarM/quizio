@@ -1,0 +1,182 @@
+{
+  "run": "N7-Ismar-2026-12-09T14-52-57-405Z",
+  "status": "PASS",
+  "passed": 15,
+  "total": 15,
+  "rounds": [
+    {
+      "round": 1,
+      "quiz_id": 124,
+      "scenarios": [
+        {
+          "id": "S1",
+          "status": 200,
+          "elapsed_before": 25.002209,
+          "stored": [
+            {
+              "tk_question": 251,
+              "tk_answer": 505
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": "S2",
+          "status": 409,
+          "error": "attempt_expired",
+          "before": [
+            {
+              "tk_question": 251,
+              "tk_answer": 505
+            }
+          ],
+          "after": [
+            {
+              "tk_question": 251,
+              "tk_answer": 505
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": "S3",
+          "status": 200,
+          "db_seconds": 30,
+          "api_seconds": 30,
+          "pass": true
+        },
+        {
+          "id": "S4",
+          "status": 200,
+          "e_before": 10.0019,
+          "e_after": 10.020317,
+          "seconds": 10.005813,
+          "api_seconds": 10,
+          "pass": true
+        },
+        {
+          "id": "S5",
+          "status": 409,
+          "error": "attempt_exists",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "round": 2,
+      "quiz_id": 125,
+      "scenarios": [
+        {
+          "id": "S1",
+          "status": 200,
+          "elapsed_before": 25.002401,
+          "stored": [
+            {
+              "tk_question": 253,
+              "tk_answer": 509
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": "S2",
+          "status": 409,
+          "error": "attempt_expired",
+          "before": [
+            {
+              "tk_question": 253,
+              "tk_answer": 509
+            }
+          ],
+          "after": [
+            {
+              "tk_question": 253,
+              "tk_answer": 509
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": "S3",
+          "status": 200,
+          "db_seconds": 30,
+          "api_seconds": 30,
+          "pass": true
+        },
+        {
+          "id": "S4",
+          "status": 200,
+          "e_before": 10.001931,
+          "e_after": 10.008082,
+          "seconds": 10.004646,
+          "api_seconds": 10,
+          "pass": true
+        },
+        {
+          "id": "S5",
+          "status": 409,
+          "error": "attempt_exists",
+          "pass": true
+        }
+      ]
+    },
+    {
+      "round": 3,
+      "quiz_id": 126,
+      "scenarios": [
+        {
+          "id": "S1",
+          "status": 200,
+          "elapsed_before": 25.002159,
+          "stored": [
+            {
+              "tk_question": 255,
+              "tk_answer": 513
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": "S2",
+          "status": 409,
+          "error": "attempt_expired",
+          "before": [
+            {
+              "tk_question": 255,
+              "tk_answer": 513
+            }
+          ],
+          "after": [
+            {
+              "tk_question": 255,
+              "tk_answer": 513
+            }
+          ],
+          "pass": true
+        },
+        {
+          "id": "S3",
+          "status": 200,
+          "db_seconds": 30,
+          "api_seconds": 30,
+          "pass": true
+        },
+        {
+          "id": "S4",
+          "status": 200,
+          "e_before": 10.000706,
+          "e_after": 10.014328,
+          "seconds": 10.002354,
+          "api_seconds": 10,
+          "pass": true
+        },
+        {
+          "id": "S5",
+          "status": 409,
+          "error": "attempt_exists",
+          "pass": true
+        }
+      ]
+    }
+  ]
+}

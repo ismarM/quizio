@@ -1,0 +1,4 @@
+{
+  "status": "INVALID",
+  "reason": "Phase tags used process duration including setup instead of scenario elapsed time. The recorded FAIL for the partial first run is not a valid stable-phase verdict. Second run stopped; raw outputs retained. All three required runs will be repeated with scenario.startTime."
+}

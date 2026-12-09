@@ -1,0 +1,37 @@
+{
+  "run": "N7-Ismar-2026-12-09T13-36-17-220Z",
+  "status": "IN_PROGRESS",
+  "seed_titles": [
+    "N7-Ismar-2026-12-09T13-36-17-220Z-TB2-seed-0",
+    "N7-Ismar-2026-12-09T13-36-17-220Z-TB2-seed-1",
+    "N7-Ismar-2026-12-09T13-36-17-220Z-TB2-seed-2",
+    "N7-Ismar-2026-12-09T13-36-17-220Z-TB2-seed-3",
+    "N7-Ismar-2026-12-09T13-36-17-220Z-TB2-seed-4",
+    "N7-Ismar-2026-12-09T13-36-17-220Z-TB2-seed-5",
+    "N7-Ismar-2026-12-09T13-36-17-220Z-TB2-seed-6",
+    "N7-Ismar-2026-12-09T13-36-17-220Z-TB2-seed-7",
+    "N7-Ismar-2026-12-09T13-36-17-220Z-TB2-seed-8",
+    "N7-Ismar-2026-12-09T13-36-17-220Z-TB2-seed-9"
+  ],
+  "rounds": [
+    {
+      "round": 1,
+      "exit_code": 99,
+      "stable_p95_ms": 1185.68707685,
+      "full_run_p95_ms": 1175.6965778499998,
+      "error_rate": 0,
+      "request_errors": 0,
+      "requests": 3952,
+      "started": 3952,
+      "finished": 3952,
+      "interrupted": 0,
+      "dropped": 0,
+      "load_valid": false,
+      "stable_vu_min": 48,
+      "stable_vu_max": 50,
+      "stable_first_ms": 30007.49633,
+      "stable_last_ms": 149990.446208,
+      "status": "FAIL"
+    }
+  ]
+}

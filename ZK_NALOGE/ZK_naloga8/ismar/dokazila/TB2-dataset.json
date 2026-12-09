@@ -1,0 +1,70 @@
+{
+  "recordedAt": "2026-12-09T13:55:07.285Z",
+  "note": "Read-only audit after the runs; quizzes were not mutated during the three corrected runs.",
+  "totals": {
+    "all_quizzes": 110,
+    "published": 84
+  },
+  "seed": [
+    {
+      "id_quiz": 103,
+      "title": "N7-Ismar-2026-12-09T13-43-54-270Z-TB2-seed-0",
+      "questions": 2,
+      "answers": 4
+    },
+    {
+      "id_quiz": 104,
+      "title": "N7-Ismar-2026-12-09T13-43-54-270Z-TB2-seed-1",
+      "questions": 2,
+      "answers": 4
+    },
+    {
+      "id_quiz": 105,
+      "title": "N7-Ismar-2026-12-09T13-43-54-270Z-TB2-seed-2",
+      "questions": 2,
+      "answers": 4
+    },
+    {
+      "id_quiz": 106,
+      "title": "N7-Ismar-2026-12-09T13-43-54-270Z-TB2-seed-3",
+      "questions": 2,
+      "answers": 4
+    },
+    {
+      "id_quiz": 107,
+      "title": "N7-Ismar-2026-12-09T13-43-54-270Z-TB2-seed-4",
+      "questions": 2,
+      "answers": 4
+    },
+    {
+      "id_quiz": 108,
+      "title": "N7-Ismar-2026-12-09T13-43-54-270Z-TB2-seed-5",
+      "questions": 2,
+      "answers": 4
+    },
+    {
+      "id_quiz": 109,
+      "title": "N7-Ismar-2026-12-09T13-43-54-270Z-TB2-seed-6",
+      "questions": 2,
+      "answers": 4
+    },
+    {
+      "id_quiz": 110,
+      "title": "N7-Ismar-2026-12-09T13-43-54-270Z-TB2-seed-7",
+      "questions": 2,
+      "answers": 4
+    },
+    {
+      "id_quiz": 111,
+      "title": "N7-Ismar-2026-12-09T13-43-54-270Z-TB2-seed-8",
+      "questions": 2,
+      "answers": 4
+    },
+    {
+      "id_quiz": 112,
+      "title": "N7-Ismar-2026-12-09T13-43-54-270Z-TB2-seed-9",
+      "questions": 2,
+      "answers": 4
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-09T13:43:54.311Z",
+  "commit": "86fcb6f0e53c0c4708da90590bed99525695a390",
+  "os": "#1 SMP PREEMPT_DYNAMIC Fri, 04 Dec 2026 16:41:30 +0000",
+  "cpu": "AMD Ryzen 7 8845HS w/ Radeon 780M Graphics",
+  "logicalCPUs": 16,
+  "ramBytes": 32909320192,
+  "loadAverage": [
+    2.43,
+    2.65,
+    2.86
+  ],
+  "freeMemory": 18580905984,
+  "node": "v24.22.2",
+  "go": "go version go1.27.4-X:nodwarf5 linux/amd64",
+  "k6": "k6 v2.3.0 (commit/e088784614, go1.26.8, linux/amd64)",
+  "docker": "Docker version 29.10.1, build c48360f51c",
+  "postgres": "PostgreSQL 16.13 (Debian 16.13-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+  "frontend": "Next.js 16.2.6 production build/start; port 3001",
+  "notes": "Other pre-existing Supabase services remain running; no claim of idle host.",
+  "playwright": "1.64.1",
+  "chromium": "156.0.8078.4",
+  "kernel": "7.3.7-arch1-1",
+  "versionsRecordedAfterExecutionAt": "2026-12-09T13:53:31.795Z"
+}

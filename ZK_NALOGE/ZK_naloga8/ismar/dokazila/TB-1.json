@@ -1,0 +1,5185 @@
+{
+  "run": "N7-Ismar-2026-12-09T13-36-17-220Z",
+  "method": "precommit observer with bounded clock calibration (+/-1ms safety margin)",
+  "status": "PASS",
+  "series": [
+    {
+      "initial": 10,
+      "quiz_id": 87,
+      "samples": [
+        {
+          "index": 1,
+          "user_id": 341,
+          "expected_seconds": 1,
+          "leaderboard_size": 11,
+          "t_request": 10989.222426,
+          "t_notify": 11001.844666,
+          "t_sse": 11105.486467,
+          "upper_ms": 116.26404100000036,
+          "lower_ms": 103.64180099999976,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 115.53955078125,
+          "marker": {
+            "quiz": 87,
+            "attempt": 364,
+            "precommit_epoch_ms": 1796823387703.527
+          },
+          "calibrationBefore": {
+            "before": 10988.769059,
+            "after": 10989.200815,
+            "dbms": 1796823387701.349,
+            "offsetLow": 1796823376711.1482,
+            "offsetHigh": 1796823376713.58
+          },
+          "calibrationAfter": {
+            "before": 11105.645518,
+            "after": 11105.997193,
+            "dbms": 1796823387818.192,
+            "offsetLow": 1796823376711.1946,
+            "offsetHigh": 1796823376713.5464
+          },
+          "clockStable": true
+        },
+        {
+          "index": 2,
+          "user_id": 342,
+          "expected_seconds": 2,
+          "leaderboard_size": 12,
+          "t_request": 11990.881421,
+          "t_notify": 12000.297448,
+          "t_sse": 12105.292037,
+          "upper_ms": 114.41061599999921,
+          "lower_ms": 104.9945889999999,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 113.575927734375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 365,
+            "precommit_epoch_ms": 1796823388705.543
+          },
+          "calibrationBefore": {
+            "before": 11990.006977,
+            "after": 11990.866523,
+            "dbms": 1796823388702.834,
+            "offsetLow": 1796823376710.9675,
+            "offsetHigh": 1796823376713.827
+          },
+          "calibrationAfter": {
+            "before": 12105.353022,
+            "after": 12105.876793,
+            "dbms": 1796823388818.005,
+            "offsetLow": 1796823376711.1282,
+            "offsetHigh": 1796823376713.6519
+          },
+          "clockStable": true
+        },
+        {
+          "index": 3,
+          "user_id": 343,
+          "expected_seconds": 3,
+          "leaderboard_size": 13,
+          "t_request": 12990.918499,
+          "t_notify": 13000.570131,
+          "t_sse": 13104.411851,
+          "upper_ms": 113.49335200000132,
+          "lower_ms": 103.84172000000035,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 113.0537109375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 366,
+            "precommit_epoch_ms": 1796823389705.086
+          },
+          "calibrationBefore": {
+            "before": 12990.29514,
+            "after": 12990.90868,
+            "dbms": 1796823389703.023,
+            "offsetLow": 1796823376711.1143,
+            "offsetHigh": 1796823376713.7278
+          },
+          "calibrationAfter": {
+            "before": 13104.495409,
+            "after": 13104.872351,
+            "dbms": 1796823389817.061,
+            "offsetLow": 1796823376711.1887,
+            "offsetHigh": 1796823376713.5657
+          },
+          "clockStable": true
+        },
+        {
+          "index": 4,
+          "user_id": 344,
+          "expected_seconds": 4,
+          "leaderboard_size": 14,
+          "t_request": 13991.725873,
+          "t_notify": 14001.52766,
+          "t_sse": 14105.636885,
+          "upper_ms": 113.91101200000048,
+          "lower_ms": 104.10922500000015,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 113.2763671875,
+          "marker": {
+            "quiz": 87,
+            "attempt": 367,
+            "precommit_epoch_ms": 1796823390706.022
+          },
+          "calibrationBefore": {
+            "before": 13991.165534,
+            "after": 13991.716325,
+            "dbms": 1796823390703.827,
+            "offsetLow": 1796823376711.1106,
+            "offsetHigh": 1796823376713.6614
+          },
+          "calibrationAfter": {
+            "before": 14106.772392,
+            "after": 14107.148383,
+            "dbms": 1796823390819.333,
+            "offsetLow": 1796823376711.1846,
+            "offsetHigh": 1796823376713.5605
+          },
+          "clockStable": true
+        },
+        {
+          "index": 5,
+          "user_id": 345,
+          "expected_seconds": 5,
+          "leaderboard_size": 15,
+          "t_request": 14992.506979,
+          "t_notify": 15002.305299,
+          "t_sse": 15106.638647,
+          "upper_ms": 114.13166799999999,
+          "lower_ms": 104.33334800000011,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 113.081298828125,
+          "marker": {
+            "quiz": 87,
+            "attempt": 368,
+            "precommit_epoch_ms": 1796823391707.348
+          },
+          "calibrationBefore": {
+            "before": 14991.695554,
+            "after": 14992.475689,
+            "dbms": 1796823391704.486,
+            "offsetLow": 1796823376711.0105,
+            "offsetHigh": 1796823376713.7905
+          },
+          "calibrationAfter": {
+            "before": 15106.696797,
+            "after": 15107.054824,
+            "dbms": 1796823391819.255,
+            "offsetLow": 1796823376711.2,
+            "offsetHigh": 1796823376713.558
+          },
+          "clockStable": true
+        },
+        {
+          "index": 6,
+          "user_id": 346,
+          "expected_seconds": 6,
+          "leaderboard_size": 16,
+          "t_request": 15993.256123,
+          "t_notify": 16002.874032,
+          "t_sse": 16107.310806,
+          "upper_ms": 114.0546830000003,
+          "lower_ms": 104.43677399999979,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 114.052978515625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 369,
+            "precommit_epoch_ms": 1796823392706.929
+          },
+          "calibrationBefore": {
+            "before": 15992.701835,
+            "after": 15993.238189,
+            "dbms": 1796823392705.373,
+            "offsetLow": 1796823376711.1348,
+            "offsetHigh": 1796823376713.6711
+          },
+          "calibrationAfter": {
+            "before": 16109.444822,
+            "after": 16109.868624,
+            "dbms": 1796823392822.044,
+            "offsetLow": 1796823376711.1753,
+            "offsetHigh": 1796823376713.599
+          },
+          "clockStable": true
+        },
+        {
+          "index": 7,
+          "user_id": 347,
+          "expected_seconds": 7,
+          "leaderboard_size": 17,
+          "t_request": 16994.753563,
+          "t_notify": 17004.221469,
+          "t_sse": 17108.780855,
+          "upper_ms": 114.02729200000249,
+          "lower_ms": 104.55938600000081,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 113.8984375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 370,
+            "precommit_epoch_ms": 1796823393708.711
+          },
+          "calibrationBefore": {
+            "before": 16993.847329,
+            "after": 16994.747602,
+            "dbms": 1796823393706.676,
+            "offsetLow": 1796823376710.9285,
+            "offsetHigh": 1796823376713.8286
+          },
+          "calibrationAfter": {
+            "before": 17109.92042,
+            "after": 17110.30687,
+            "dbms": 1796823393822.488,
+            "offsetLow": 1796823376711.1812,
+            "offsetHigh": 1796823376713.5676
+          },
+          "clockStable": true
+        },
+        {
+          "index": 8,
+          "user_id": 348,
+          "expected_seconds": 8,
+          "leaderboard_size": 18,
+          "t_request": 17995.138189,
+          "t_notify": 18004.72541,
+          "t_sse": 18110.167646,
+          "upper_ms": 115.02945700000055,
+          "lower_ms": 105.4422360000026,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 114.943359375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 371,
+            "precommit_epoch_ms": 1796823394708.976
+          },
+          "calibrationBefore": {
+            "before": 17994.421463,
+            "after": 17995.132378,
+            "dbms": 1796823394707.173,
+            "offsetLow": 1796823376711.0408,
+            "offsetHigh": 1796823376713.7517
+          },
+          "calibrationAfter": {
+            "before": 18111.318151,
+            "after": 18111.75086,
+            "dbms": 1796823394823.929,
+            "offsetLow": 1796823376711.178,
+            "offsetHigh": 1796823376713.6108
+          },
+          "clockStable": true
+        },
+        {
+          "index": 9,
+          "user_id": 349,
+          "expected_seconds": 9,
+          "leaderboard_size": 19,
+          "t_request": 18996.466529,
+          "t_notify": 19006.275018,
+          "t_sse": 19110.90053,
+          "upper_ms": 114.4340009999978,
+          "lower_ms": 104.62551199999871,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 114.55712890625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 372,
+            "precommit_epoch_ms": 1796823395710.015
+          },
+          "calibrationBefore": {
+            "before": 18995.918653,
+            "after": 18996.463473,
+            "dbms": 1796823395708.59,
+            "offsetLow": 1796823376711.1267,
+            "offsetHigh": 1796823376713.6714
+          },
+          "calibrationAfter": {
+            "before": 19110.966214,
+            "after": 19111.349969,
+            "dbms": 1796823395823.536,
+            "offsetLow": 1796823376711.186,
+            "offsetHigh": 1796823376713.5696
+          },
+          "clockStable": true
+        },
+        {
+          "index": 10,
+          "user_id": 350,
+          "expected_seconds": 10,
+          "leaderboard_size": 20,
+          "t_request": 19997.750366,
+          "t_notify": 20007.322938,
+          "t_sse": 20112.333979,
+          "upper_ms": 114.58361299999888,
+          "lower_ms": 105.01104099999793,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 114.283935546875,
+          "marker": {
+            "quiz": 87,
+            "attempt": 373,
+            "precommit_epoch_ms": 1796823396711.789
+          },
+          "calibrationBefore": {
+            "before": 19997.065861,
+            "after": 19997.746769,
+            "dbms": 1796823396709.805,
+            "offsetLow": 1796823376711.058,
+            "offsetHigh": 1796823376713.739
+          },
+          "calibrationAfter": {
+            "before": 20113.459668,
+            "after": 20113.844395,
+            "dbms": 1796823396826.038,
+            "offsetLow": 1796823376711.1936,
+            "offsetHigh": 1796823376713.5784
+          },
+          "clockStable": true
+        },
+        {
+          "index": 11,
+          "user_id": 351,
+          "expected_seconds": 11,
+          "leaderboard_size": 21,
+          "t_request": 20997.603667,
+          "t_notify": 21007.283462,
+          "t_sse": 21112.056112,
+          "upper_ms": 114.45244499999899,
+          "lower_ms": 104.77264999999898,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 114.700927734375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 374,
+            "precommit_epoch_ms": 1796823397711.015
+          },
+          "calibrationBefore": {
+            "before": 20997.06637,
+            "after": 20997.600891,
+            "dbms": 1796823397709.726,
+            "offsetLow": 1796823376711.1252,
+            "offsetHigh": 1796823376713.6597
+          },
+          "calibrationAfter": {
+            "before": 21113.172213,
+            "after": 21113.56219,
+            "dbms": 1796823397825.724,
+            "offsetLow": 1796823376711.1619,
+            "offsetHigh": 1796823376713.552
+          },
+          "clockStable": true
+        },
+        {
+          "index": 12,
+          "user_id": 352,
+          "expected_seconds": 12,
+          "leaderboard_size": 22,
+          "t_request": 21998.919974,
+          "t_notify": 22008.530339,
+          "t_sse": 22113.277901,
+          "upper_ms": 114.35792700000093,
+          "lower_ms": 104.74756200000047,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 114.359130859375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 375,
+            "precommit_epoch_ms": 1796823398712.707
+          },
+          "calibrationBefore": {
+            "before": 21998.194512,
+            "after": 21998.91745,
+            "dbms": 1796823398710.983,
+            "offsetLow": 1796823376711.0654,
+            "offsetHigh": 1796823376713.7883
+          },
+          "calibrationAfter": {
+            "before": 22115.405434,
+            "after": 22115.832332,
+            "dbms": 1796823398828.005,
+            "offsetLow": 1796823376711.1726,
+            "offsetHigh": 1796823376713.5994
+          },
+          "clockStable": true
+        },
+        {
+          "index": 13,
+          "user_id": 353,
+          "expected_seconds": 13,
+          "leaderboard_size": 23,
+          "t_request": 23000.670904,
+          "t_notify": 23009.98035,
+          "t_sse": 23115.458904,
+          "upper_ms": 114.78800000000047,
+          "lower_ms": 105.47855399999753,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 114.715576171875,
+          "marker": {
+            "quiz": 87,
+            "attempt": 376,
+            "precommit_epoch_ms": 1796823399714.572
+          },
+          "calibrationBefore": {
+            "before": 22999.73827,
+            "after": 23000.666997,
+            "dbms": 1796823399712.567,
+            "offsetLow": 1796823376710.9,
+            "offsetHigh": 1796823376713.8286
+          },
+          "calibrationAfter": {
+            "before": 23115.524919,
+            "after": 23115.957708,
+            "dbms": 1796823399828.13,
+            "offsetLow": 1796823376711.172,
+            "offsetHigh": 1796823376713.605
+          },
+          "clockStable": true
+        },
+        {
+          "index": 14,
+          "user_id": 354,
+          "expected_seconds": 14,
+          "leaderboard_size": 24,
+          "t_request": 24001.470736,
+          "t_notify": 24011.18677,
+          "t_sse": 24118.02729,
+          "upper_ms": 116.5565540000025,
+          "lower_ms": 106.84052000000156,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 116.384033203125,
+          "marker": {
+            "quiz": 87,
+            "attempt": 377,
+            "precommit_epoch_ms": 1796823400715.437
+          },
+          "calibrationBefore": {
+            "before": 24000.68519,
+            "after": 24001.46796,
+            "dbms": 1796823400713.479,
+            "offsetLow": 1796823376711.011,
+            "offsetHigh": 1796823376713.7937
+          },
+          "calibrationAfter": {
+            "before": 24120.26891,
+            "after": 24120.752203,
+            "dbms": 1796823400832.909,
+            "offsetLow": 1796823376711.1567,
+            "offsetHigh": 1796823376713.6401
+          },
+          "clockStable": true
+        },
+        {
+          "index": 15,
+          "user_id": 355,
+          "expected_seconds": 15,
+          "leaderboard_size": 25,
+          "t_request": 25002.223538,
+          "t_notify": 25011.915737,
+          "t_sse": 25117.385525,
+          "upper_ms": 115.16198700000314,
+          "lower_ms": 105.46978800000215,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 115.053466796875,
+          "marker": {
+            "quiz": 87,
+            "attempt": 378,
+            "precommit_epoch_ms": 1796823401716.094
+          },
+          "calibrationBefore": {
+            "before": 25001.496092,
+            "after": 25002.220653,
+            "dbms": 1796823401714.258,
+            "offsetLow": 1796823376711.0374,
+            "offsetHigh": 1796823376713.762
+          },
+          "calibrationAfter": {
+            "before": 25118.502457,
+            "after": 25118.937861,
+            "dbms": 1796823401831.11,
+            "offsetLow": 1796823376711.1724,
+            "offsetHigh": 1796823376713.6077
+          },
+          "clockStable": true
+        },
+        {
+          "index": 16,
+          "user_id": 356,
+          "expected_seconds": 16,
+          "leaderboard_size": 26,
+          "t_request": 26003.47313,
+          "t_notify": 26013.064318,
+          "t_sse": 26118.588158,
+          "upper_ms": 115.11502800000017,
+          "lower_ms": 105.52383999999802,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 115.268310546875,
+          "marker": {
+            "quiz": 87,
+            "attempt": 379,
+            "precommit_epoch_ms": 1796823402717.045
+          },
+          "calibrationBefore": {
+            "before": 26002.774038,
+            "after": 26003.468992,
+            "dbms": 1796823402715.499,
+            "offsetLow": 1796823376711.03,
+            "offsetHigh": 1796823376713.725
+          },
+          "calibrationAfter": {
+            "before": 26119.753733,
+            "after": 26120.301519,
+            "dbms": 1796823402832.374,
+            "offsetLow": 1796823376711.0725,
+            "offsetHigh": 1796823376713.6204
+          },
+          "clockStable": true
+        },
+        {
+          "index": 17,
+          "user_id": 357,
+          "expected_seconds": 17,
+          "leaderboard_size": 27,
+          "t_request": 27004.79005,
+          "t_notify": 27014.183875,
+          "t_sse": 27121.815842,
+          "upper_ms": 117.02579200000037,
+          "lower_ms": 107.63196700000117,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 116.915771484375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 380,
+            "precommit_epoch_ms": 1796823403718.645
+          },
+          "calibrationBefore": {
+            "before": 27004.033128,
+            "after": 27004.78526,
+            "dbms": 1796823403716.778,
+            "offsetLow": 1796823376710.993,
+            "offsetHigh": 1796823376713.7449
+          },
+          "calibrationAfter": {
+            "before": 27123.932655,
+            "after": 27124.304718,
+            "dbms": 1796823403836.502,
+            "offsetLow": 1796823376711.1973,
+            "offsetHigh": 1796823376713.5693
+          },
+          "clockStable": true
+        },
+        {
+          "index": 18,
+          "user_id": 358,
+          "expected_seconds": 18,
+          "leaderboard_size": 28,
+          "t_request": 28005.53124,
+          "t_notify": 28015.07547,
+          "t_sse": 28122.842182,
+          "upper_ms": 117.31094200000007,
+          "lower_ms": 107.76671200000055,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 117.3056640625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 381,
+            "precommit_epoch_ms": 1796823404719.329
+          },
+          "calibrationBefore": {
+            "before": 28004.719405,
+            "after": 28005.528174,
+            "dbms": 1796823404717.512,
+            "offsetLow": 1796823376710.984,
+            "offsetHigh": 1796823376713.7925
+          },
+          "calibrationAfter": {
+            "before": 28124.960187,
+            "after": 28125.341127,
+            "dbms": 1796823404837.523,
+            "offsetLow": 1796823376711.182,
+            "offsetHigh": 1796823376713.5627
+          },
+          "clockStable": true
+        },
+        {
+          "index": 19,
+          "user_id": 359,
+          "expected_seconds": 19,
+          "leaderboard_size": 29,
+          "t_request": 29006.244739,
+          "t_notify": 29015.8799,
+          "t_sse": 29121.85297,
+          "upper_ms": 115.60823099999834,
+          "lower_ms": 105.97307,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 115.752197265625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 382,
+            "precommit_epoch_ms": 1796823405719.753
+          },
+          "calibrationBefore": {
+            "before": 29005.703946,
+            "after": 29006.241643,
+            "dbms": 1796823405718.356,
+            "offsetLow": 1796823376711.1143,
+            "offsetHigh": 1796823376713.652
+          },
+          "calibrationAfter": {
+            "before": 29122.96869,
+            "after": 29123.333741,
+            "dbms": 1796823405835.528,
+            "offsetLow": 1796823376711.1943,
+            "offsetHigh": 1796823376713.5593
+          },
+          "clockStable": true
+        },
+        {
+          "index": 20,
+          "user_id": 360,
+          "expected_seconds": 20,
+          "leaderboard_size": 30,
+          "t_request": 30006.861915,
+          "t_notify": 30016.382119,
+          "t_sse": 30122.43512,
+          "upper_ms": 115.57320499999696,
+          "lower_ms": 106.05300099999658,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 115.419921875,
+          "marker": {
+            "quiz": 87,
+            "attempt": 383,
+            "precommit_epoch_ms": 1796823406720.812
+          },
+          "calibrationBefore": {
+            "before": 30005.993223,
+            "after": 30006.858018,
+            "dbms": 1796823406718.79,
+            "offsetLow": 1796823376710.9321,
+            "offsetHigh": 1796823376713.7969
+          },
+          "calibrationAfter": {
+            "before": 30123.562122,
+            "after": 30124.009438,
+            "dbms": 1796823406836.165,
+            "offsetLow": 1796823376711.1555,
+            "offsetHigh": 1796823376713.603
+          },
+          "clockStable": true
+        },
+        {
+          "index": 21,
+          "user_id": 361,
+          "expected_seconds": 21,
+          "leaderboard_size": 31,
+          "t_request": 31007.386477,
+          "t_notify": 31017.164328,
+          "t_sse": 31123.670526,
+          "upper_ms": 116.28404900000169,
+          "lower_ms": 106.50619800000277,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 116.105712890625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 384,
+            "precommit_epoch_ms": 1796823407721.32
+          },
+          "calibrationBefore": {
+            "before": 31006.657629,
+            "after": 31007.383882,
+            "dbms": 1796823407719.413,
+            "offsetLow": 1796823376711.0293,
+            "offsetHigh": 1796823376713.7554
+          },
+          "calibrationAfter": {
+            "before": 31124.789062,
+            "after": 31125.182776,
+            "dbms": 1796823407837.359,
+            "offsetLow": 1796823376711.176,
+            "offsetHigh": 1796823376713.5698
+          },
+          "clockStable": true
+        },
+        {
+          "index": 22,
+          "user_id": 362,
+          "expected_seconds": 22,
+          "leaderboard_size": 32,
+          "t_request": 32008.376058,
+          "t_notify": 32010.483703,
+          "t_sse": 32116.278176,
+          "upper_ms": 107.90211799999815,
+          "lower_ms": 105.7944729999981,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 108.083740234375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 385,
+            "precommit_epoch_ms": 1796823408721.855
+          },
+          "calibrationBefore": {
+            "before": 32007.844242,
+            "after": 32008.373413,
+            "dbms": 1796823408720.505,
+            "offsetLow": 1796823376711.1316,
+            "offsetHigh": 1796823376713.6606
+          },
+          "calibrationAfter": {
+            "before": 32118.431698,
+            "after": 32118.85043,
+            "dbms": 1796823408831.022,
+            "offsetLow": 1796823376711.1716,
+            "offsetHigh": 1796823376713.5903
+          },
+          "clockStable": true
+        },
+        {
+          "index": 23,
+          "user_id": 363,
+          "expected_seconds": 23,
+          "leaderboard_size": 33,
+          "t_request": 33009.252034,
+          "t_notify": 33018.836319,
+          "t_sse": 33124.861738,
+          "upper_ms": 115.60970400000224,
+          "lower_ms": 106.02541899999778,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 115.43115234375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 386,
+            "precommit_epoch_ms": 1796823409723.2
+          },
+          "calibrationBefore": {
+            "before": 33008.514559,
+            "after": 33009.249108,
+            "dbms": 1796823409721.284,
+            "offsetLow": 1796823376711.035,
+            "offsetHigh": 1796823376713.7693
+          },
+          "calibrationAfter": {
+            "before": 33127.009429,
+            "after": 33127.446606,
+            "dbms": 1796823409839.619,
+            "offsetLow": 1796823376711.1724,
+            "offsetHigh": 1796823376713.6094
+          },
+          "clockStable": true
+        },
+        {
+          "index": 24,
+          "user_id": 364,
+          "expected_seconds": 24,
+          "leaderboard_size": 34,
+          "t_request": 34009.699009,
+          "t_notify": 34019.14882,
+          "t_sse": 34124.646741,
+          "upper_ms": 114.94773199999327,
+          "lower_ms": 105.49792099999468,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 114.831787109375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 387,
+            "precommit_epoch_ms": 1796823410723.592
+          },
+          "calibrationBefore": {
+            "before": 34008.841818,
+            "after": 34009.69435,
+            "dbms": 1796823410721.619,
+            "offsetLow": 1796823376710.9246,
+            "offsetHigh": 1796823376713.777
+          },
+          "calibrationAfter": {
+            "before": 34125.792127,
+            "after": 34126.206621,
+            "dbms": 1796823410838.38,
+            "offsetLow": 1796823376711.1733,
+            "offsetHigh": 1796823376713.5876
+          },
+          "clockStable": true
+        },
+        {
+          "index": 25,
+          "user_id": 365,
+          "expected_seconds": 25,
+          "leaderboard_size": 35,
+          "t_request": 35010.321446,
+          "t_notify": 35020.254821,
+          "t_sse": 35127.192796,
+          "upper_ms": 116.87135000000126,
+          "lower_ms": 106.93797500000073,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 116.892578125,
+          "marker": {
+            "quiz": 87,
+            "attempt": 388,
+            "precommit_epoch_ms": 1796823411723.962
+          },
+          "calibrationBefore": {
+            "before": 35009.760435,
+            "after": 35010.3185,
+            "dbms": 1796823411722.422,
+            "offsetLow": 1796823376711.1035,
+            "offsetHigh": 1796823376713.6616
+          },
+          "calibrationAfter": {
+            "before": 35129.32062,
+            "after": 35129.736657,
+            "dbms": 1796823411841.913,
+            "offsetLow": 1796823376711.1765,
+            "offsetHigh": 1796823376713.5925
+          },
+          "clockStable": true
+        },
+        {
+          "index": 26,
+          "user_id": 366,
+          "expected_seconds": 26,
+          "leaderboard_size": 36,
+          "t_request": 36011.341264,
+          "t_notify": 36020.964383,
+          "t_sse": 36126.820131,
+          "upper_ms": 115.47886699999799,
+          "lower_ms": 105.85574800000177,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 115.478515625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 389,
+            "precommit_epoch_ms": 1796823412724.995
+          },
+          "calibrationBefore": {
+            "before": 36010.779582,
+            "after": 36011.338349,
+            "dbms": 1796823412723.433,
+            "offsetLow": 1796823376711.0947,
+            "offsetHigh": 1796823376713.6536
+          },
+          "calibrationAfter": {
+            "before": 36128.944669,
+            "after": 36129.343363,
+            "dbms": 1796823412841.527,
+            "offsetLow": 1796823376711.1838,
+            "offsetHigh": 1796823376713.5825
+          },
+          "clockStable": true
+        },
+        {
+          "index": 27,
+          "user_id": 367,
+          "expected_seconds": 27,
+          "leaderboard_size": 37,
+          "t_request": 37011.6669,
+          "t_notify": 37014.420577,
+          "t_sse": 37120.761032,
+          "upper_ms": 109.09413200000563,
+          "lower_ms": 106.34045500000502,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 108.90673828125,
+          "marker": {
+            "quiz": 87,
+            "attempt": 390,
+            "precommit_epoch_ms": 1796823413725.682
+          },
+          "calibrationBefore": {
+            "before": 37010.837381,
+            "after": 37011.663844,
+            "dbms": 1796823413723.665,
+            "offsetLow": 1796823376711.0012,
+            "offsetHigh": 1796823376713.8276
+          },
+          "calibrationAfter": {
+            "before": 37121.958447,
+            "after": 37122.380144,
+            "dbms": 1796823413834.538,
+            "offsetLow": 1796823376711.158,
+            "offsetHigh": 1796823376713.5796
+          },
+          "clockStable": true
+        },
+        {
+          "index": 28,
+          "user_id": 368,
+          "expected_seconds": 28,
+          "leaderboard_size": 38,
+          "t_request": 38012.165834,
+          "t_notify": 38021.827545,
+          "t_sse": 38129.493927,
+          "upper_ms": 117.32809300000372,
+          "lower_ms": 107.66638200000307,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 117.634033203125,
+          "marker": {
+            "quiz": 87,
+            "attempt": 391,
+            "precommit_epoch_ms": 1796823414725.524
+          },
+          "calibrationBefore": {
+            "before": 38011.648956,
+            "after": 38012.162758,
+            "dbms": 1796823414724.313,
+            "offsetLow": 1796823376711.1501,
+            "offsetHigh": 1796823376713.664
+          },
+          "calibrationAfter": {
+            "before": 38129.575622,
+            "after": 38130.031714,
+            "dbms": 1796823414842.157,
+            "offsetLow": 1796823376711.1252,
+            "offsetHigh": 1796823376713.5813
+          },
+          "clockStable": true
+        },
+        {
+          "index": 29,
+          "user_id": 369,
+          "expected_seconds": 28,
+          "leaderboard_size": 39,
+          "t_request": 39013.492412,
+          "t_notify": 39022.955959,
+          "t_sse": 39130.640285,
+          "upper_ms": 117.14787300000171,
+          "lower_ms": 107.68432600000233,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 117.254150390625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 392,
+            "precommit_epoch_ms": 1796823415727.149
+          },
+          "calibrationBefore": {
+            "before": 39012.768393,
+            "after": 39013.489747,
+            "dbms": 1796823415725.531,
+            "offsetLow": 1796823376711.0413,
+            "offsetHigh": 1796823376713.7627
+          },
+          "calibrationAfter": {
+            "before": 39131.807573,
+            "after": 39132.312497,
+            "dbms": 1796823415844.387,
+            "offsetLow": 1796823376711.0745,
+            "offsetHigh": 1796823376713.5793
+          },
+          "clockStable": true
+        },
+        {
+          "index": 30,
+          "user_id": 370,
+          "expected_seconds": 29,
+          "leaderboard_size": 40,
+          "t_request": 40014.391242,
+          "t_notify": 40024.041542,
+          "t_sse": 40130.024541,
+          "upper_ms": 115.63329900000099,
+          "lower_ms": 105.98299899999984,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 115.68994140625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 393,
+            "precommit_epoch_ms": 1796823416728.062
+          },
+          "calibrationBefore": {
+            "before": 40013.782631,
+            "after": 40014.388417,
+            "dbms": 1796823416726.51,
+            "offsetLow": 1796823376711.1216,
+            "offsetHigh": 1796823376713.7273
+          },
+          "calibrationAfter": {
+            "before": 40132.153788,
+            "after": 40132.537203,
+            "dbms": 1796823416844.715,
+            "offsetLow": 1796823376711.178,
+            "offsetHigh": 1796823376713.5613
+          },
+          "clockStable": true
+        },
+        {
+          "index": 31,
+          "user_id": 371,
+          "expected_seconds": 30,
+          "leaderboard_size": 41,
+          "t_request": 41016.174505,
+          "t_notify": 41025.707934,
+          "t_sse": 41132.279846,
+          "upper_ms": 116.10534099999495,
+          "lower_ms": 106.57191199999943,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 115.618896484375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 394,
+            "precommit_epoch_ms": 1796823417730.455
+          },
+          "calibrationBefore": {
+            "before": 41015.344786,
+            "after": 41016.170026,
+            "dbms": 1796823417728.139,
+            "offsetLow": 1796823376710.969,
+            "offsetHigh": 1796823376713.7942
+          },
+          "calibrationAfter": {
+            "before": 41133.448266,
+            "after": 41133.87876,
+            "dbms": 1796823417846.046,
+            "offsetLow": 1796823376711.1672,
+            "offsetHigh": 1796823376713.5977
+          },
+          "clockStable": true
+        },
+        {
+          "index": 32,
+          "user_id": 372,
+          "expected_seconds": 31,
+          "leaderboard_size": 42,
+          "t_request": 42017.249348,
+          "t_notify": 42026.940676,
+          "t_sse": 42133.800743,
+          "upper_ms": 116.55139500000223,
+          "lower_ms": 106.86006700000144,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 116.158203125,
+          "marker": {
+            "quiz": 87,
+            "attempt": 395,
+            "precommit_epoch_ms": 1796823418731.316
+          },
+          "calibrationBefore": {
+            "before": 42016.697785,
+            "after": 42017.246112,
+            "dbms": 1796823418729.371,
+            "offsetLow": 1796823376711.125,
+            "offsetHigh": 1796823376713.6733
+          },
+          "calibrationAfter": {
+            "before": 42134.929698,
+            "after": 42135.302473,
+            "dbms": 1796823418847.49,
+            "offsetLow": 1796823376711.1875,
+            "offsetHigh": 1796823376713.5603
+          },
+          "clockStable": true
+        },
+        {
+          "index": 33,
+          "user_id": 373,
+          "expected_seconds": 32,
+          "leaderboard_size": 43,
+          "t_request": 43017.903345,
+          "t_notify": 43020.719902,
+          "t_sse": 43128.285744,
+          "upper_ms": 110.3823990000019,
+          "lower_ms": 107.56584200000361,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 110.285400390625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 396,
+            "precommit_epoch_ms": 1796823419731.839
+          },
+          "calibrationBefore": {
+            "before": 43016.915086,
+            "after": 43017.899288,
+            "dbms": 1796823419729.754,
+            "offsetLow": 1796823376710.8547,
+            "offsetHigh": 1796823376713.8389
+          },
+          "calibrationAfter": {
+            "before": 43129.413397,
+            "after": 43129.794016,
+            "dbms": 1796823419841.991,
+            "offsetLow": 1796823376711.197,
+            "offsetHigh": 1796823376713.5776
+          },
+          "clockStable": true
+        },
+        {
+          "index": 34,
+          "user_id": 374,
+          "expected_seconds": 33,
+          "leaderboard_size": 44,
+          "t_request": 44019.144323,
+          "t_notify": 44028.90953,
+          "t_sse": 44137.708855,
+          "upper_ms": 118.56453199999669,
+          "lower_ms": 108.79932499999995,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.481201171875,
+          "marker": {
+            "quiz": 87,
+            "attempt": 397,
+            "precommit_epoch_ms": 1796823420732.877
+          },
+          "calibrationBefore": {
+            "before": 44018.622656,
+            "after": 44019.141377,
+            "dbms": 1796823420731.272,
+            "offsetLow": 1796823376711.1306,
+            "offsetHigh": 1796823376713.6494
+          },
+          "calibrationAfter": {
+            "before": 44138.842168,
+            "after": 44139.243497,
+            "dbms": 1796823420851.418,
+            "offsetLow": 1796823376711.1746,
+            "offsetHigh": 1796823376713.5757
+          },
+          "clockStable": true
+        },
+        {
+          "index": 35,
+          "user_id": 375,
+          "expected_seconds": 34,
+          "leaderboard_size": 45,
+          "t_request": 45020.063131,
+          "t_notify": 45029.578396,
+          "t_sse": 45138.076661,
+          "upper_ms": 118.01352999999654,
+          "lower_ms": 108.498265000002,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 117.945556640625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 398,
+            "precommit_epoch_ms": 1796823421733.938
+          },
+          "calibrationBefore": {
+            "before": 45019.297162,
+            "after": 45020.059153,
+            "dbms": 1796823421732.104,
+            "offsetLow": 1796823376711.045,
+            "offsetHigh": 1796823376713.807
+          },
+          "calibrationAfter": {
+            "before": 45139.221526,
+            "after": 45139.632604,
+            "dbms": 1796823421851.803,
+            "offsetLow": 1796823376711.1704,
+            "offsetHigh": 1796823376713.5815
+          },
+          "clockStable": true
+        },
+        {
+          "index": 36,
+          "user_id": 376,
+          "expected_seconds": 35,
+          "leaderboard_size": 46,
+          "t_request": 46020.947935,
+          "t_notify": 46030.829853,
+          "t_sse": 46137.591785,
+          "upper_ms": 116.64385000000038,
+          "lower_ms": 106.76193199999398,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 116.81640625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 399,
+            "precommit_epoch_ms": 1796823422734.453
+          },
+          "calibrationBefore": {
+            "before": 46020.407413,
+            "after": 46020.94518,
+            "dbms": 1796823422733.085,
+            "offsetLow": 1796823376711.14,
+            "offsetHigh": 1796823376713.6775
+          },
+          "calibrationAfter": {
+            "before": 46137.664002,
+            "after": 46138.012,
+            "dbms": 1796823422850.213,
+            "offsetLow": 1796823376711.201,
+            "offsetHigh": 1796823376713.5488
+          },
+          "clockStable": true
+        },
+        {
+          "index": 37,
+          "user_id": 377,
+          "expected_seconds": 36,
+          "leaderboard_size": 47,
+          "t_request": 47021.755603,
+          "t_notify": 47031.486916,
+          "t_sse": 47140.891246,
+          "upper_ms": 119.13564300000144,
+          "lower_ms": 109.40432999999757,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.08349609375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 400,
+            "precommit_epoch_ms": 1796823423735.497
+          },
+          "calibrationBefore": {
+            "before": 47021.161931,
+            "after": 47021.751746,
+            "dbms": 1796823423733.851,
+            "offsetLow": 1796823376711.0994,
+            "offsetHigh": 1796823376713.6892
+          },
+          "calibrationAfter": {
+            "before": 47143.067882,
+            "after": 47143.467938,
+            "dbms": 1796823423855.647,
+            "offsetLow": 1796823376711.179,
+            "offsetHigh": 1796823376713.579
+          },
+          "clockStable": true
+        },
+        {
+          "index": 38,
+          "user_id": 378,
+          "expected_seconds": 37,
+          "leaderboard_size": 48,
+          "t_request": 48021.756616,
+          "t_notify": 48031.565767,
+          "t_sse": 48139.903388,
+          "upper_ms": 118.14677200000006,
+          "lower_ms": 108.33762099999876,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.310791015625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 401,
+            "precommit_epoch_ms": 1796823424735.251
+          },
+          "calibrationBefore": {
+            "before": 48021.243646,
+            "after": 48021.75352,
+            "dbms": 1796823424733.902,
+            "offsetLow": 1796823376711.1487,
+            "offsetHigh": 1796823376713.6584
+          },
+          "calibrationAfter": {
+            "before": 48141.038104,
+            "after": 48141.449592,
+            "dbms": 1796823424853.617,
+            "offsetLow": 1796823376711.1672,
+            "offsetHigh": 1796823376713.5789
+          },
+          "clockStable": true
+        },
+        {
+          "index": 39,
+          "user_id": 379,
+          "expected_seconds": 38,
+          "leaderboard_size": 49,
+          "t_request": 49021.9381,
+          "t_notify": 49031.909568,
+          "t_sse": 49140.890115,
+          "upper_ms": 118.95201500000258,
+          "lower_ms": 108.9805469999992,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.882080078125,
+          "marker": {
+            "quiz": 87,
+            "attempt": 402,
+            "precommit_epoch_ms": 1796823425735.752
+          },
+          "calibrationBefore": {
+            "before": 49021.204092,
+            "after": 49021.935045,
+            "dbms": 1796823425733.948,
+            "offsetLow": 1796823376711.013,
+            "offsetHigh": 1796823376713.744
+          },
+          "calibrationAfter": {
+            "before": 49142.023919,
+            "after": 49142.382668,
+            "dbms": 1796823425854.584,
+            "offsetLow": 1796823376711.2014,
+            "offsetHigh": 1796823376713.56
+          },
+          "clockStable": true
+        },
+        {
+          "index": 40,
+          "user_id": 380,
+          "expected_seconds": 39,
+          "leaderboard_size": 50,
+          "t_request": 50022.176131,
+          "t_notify": 50031.735199,
+          "t_sse": 50139.298907,
+          "upper_ms": 117.12277599999652,
+          "lower_ms": 107.56370799999422,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 117.544921875,
+          "marker": {
+            "quiz": 87,
+            "attempt": 403,
+            "precommit_epoch_ms": 1796823426735.513
+          },
+          "calibrationBefore": {
+            "before": 50021.525,
+            "after": 50022.172905,
+            "dbms": 1796823426734.284,
+            "offsetLow": 1796823376711.111,
+            "offsetHigh": 1796823376713.759
+          },
+          "calibrationAfter": {
+            "before": 50140.565272,
+            "after": 50141.137875,
+            "dbms": 1796823426853.217,
+            "offsetLow": 1796823376711.079,
+            "offsetHigh": 1796823376713.6519
+          },
+          "clockStable": true
+        },
+        {
+          "index": 41,
+          "user_id": 381,
+          "expected_seconds": 40,
+          "leaderboard_size": 51,
+          "t_request": 51023.874444,
+          "t_notify": 51033.527009,
+          "t_sse": 51141.95956,
+          "upper_ms": 118.08511600000202,
+          "lower_ms": 108.43255100000533,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.04931640625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 404,
+            "precommit_epoch_ms": 1796823427737.616
+          },
+          "calibrationBefore": {
+            "before": 51023.266094,
+            "after": 51023.871228,
+            "dbms": 1796823427735.972,
+            "offsetLow": 1796823376711.1006,
+            "offsetHigh": 1796823376713.7058
+          },
+          "calibrationAfter": {
+            "before": 51144.09057,
+            "after": 51144.469697,
+            "dbms": 1796823427856.649,
+            "offsetLow": 1796823376711.1792,
+            "offsetHigh": 1796823376713.5583
+          },
+          "clockStable": true
+        },
+        {
+          "index": 42,
+          "user_id": 382,
+          "expected_seconds": 41,
+          "leaderboard_size": 52,
+          "t_request": 52023.82357,
+          "t_notify": 52033.693936,
+          "t_sse": 52142.296359,
+          "upper_ms": 118.47278899999947,
+          "lower_ms": 108.60242299999663,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.455322265625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 405,
+            "precommit_epoch_ms": 1796823428737.493
+          },
+          "calibrationBefore": {
+            "before": 52023.235968,
+            "after": 52023.820704,
+            "dbms": 1796823428735.888,
+            "offsetLow": 1796823376711.0671,
+            "offsetHigh": 1796823376713.6519
+          },
+          "calibrationAfter": {
+            "before": 52144.431957,
+            "after": 52144.811034,
+            "dbms": 1796823428856.997,
+            "offsetLow": 1796823376711.186,
+            "offsetHigh": 1796823376713.5652
+          },
+          "clockStable": true
+        },
+        {
+          "index": 43,
+          "user_id": 383,
+          "expected_seconds": 42,
+          "leaderboard_size": 53,
+          "t_request": 53024.170648,
+          "t_notify": 53033.75902,
+          "t_sse": 53141.462342,
+          "upper_ms": 117.29169399999955,
+          "lower_ms": 107.70332200000121,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 117.396728515625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 406,
+            "precommit_epoch_ms": 1796823429737.799
+          },
+          "calibrationBefore": {
+            "before": 53023.559662,
+            "after": 53024.167542,
+            "dbms": 1796823429736.293,
+            "offsetLow": 1796823376711.1255,
+            "offsetHigh": 1796823376713.7334
+          },
+          "calibrationAfter": {
+            "before": 53142.57133,
+            "after": 53142.944325,
+            "dbms": 1796823429855.133,
+            "offsetLow": 1796823376711.1887,
+            "offsetHigh": 1796823376713.5618
+          },
+          "clockStable": true
+        },
+        {
+          "index": 44,
+          "user_id": 384,
+          "expected_seconds": 43,
+          "leaderboard_size": 54,
+          "t_request": 54025.315754,
+          "t_notify": 54034.856678,
+          "t_sse": 54143.075445,
+          "upper_ms": 117.7596909999993,
+          "lower_ms": 108.21876700000576,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 117.62451171875,
+          "marker": {
+            "quiz": 87,
+            "attempt": 407,
+            "precommit_epoch_ms": 1796823430739.237
+          },
+          "calibrationBefore": {
+            "before": 54024.551769,
+            "after": 54025.31346,
+            "dbms": 1796823430737.338,
+            "offsetLow": 1796823376711.0244,
+            "offsetHigh": 1796823376713.7861
+          },
+          "calibrationAfter": {
+            "before": 54144.213817,
+            "after": 54144.601971,
+            "dbms": 1796823430856.785,
+            "offsetLow": 1796823376711.1829,
+            "offsetHigh": 1796823376713.571
+          },
+          "clockStable": true
+        },
+        {
+          "index": 45,
+          "user_id": 385,
+          "expected_seconds": 44,
+          "leaderboard_size": 55,
+          "t_request": 55026.728237,
+          "t_notify": 55036.121852,
+          "t_sse": 55145.410522,
+          "upper_ms": 118.68228499999532,
+          "lower_ms": 109.28867000000173,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.673583984375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 408,
+            "precommit_epoch_ms": 1796823431740.541
+          },
+          "calibrationBefore": {
+            "before": 55025.866748,
+            "after": 55026.724059,
+            "dbms": 1796823431738.671,
+            "offsetLow": 1796823376710.9468,
+            "offsetHigh": 1796823376713.8042
+          },
+          "calibrationAfter": {
+            "before": 55146.591365,
+            "after": 55146.977846,
+            "dbms": 1796823431859.166,
+            "offsetLow": 1796823376711.1882,
+            "offsetHigh": 1796823376713.5747
+          },
+          "clockStable": true
+        },
+        {
+          "index": 46,
+          "user_id": 386,
+          "expected_seconds": 45,
+          "leaderboard_size": 56,
+          "t_request": 56027.045178,
+          "t_notify": 56036.785378,
+          "t_sse": 56145.389083,
+          "upper_ms": 118.34390500000154,
+          "lower_ms": 108.60370500000136,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.164794921875,
+          "marker": {
+            "quiz": 87,
+            "attempt": 409,
+            "precommit_epoch_ms": 1796823432740.903
+          },
+          "calibrationBefore": {
+            "before": 56026.504505,
+            "after": 56027.042252,
+            "dbms": 1796823432739.183,
+            "offsetLow": 1796823376711.1409,
+            "offsetHigh": 1796823376713.6787
+          },
+          "calibrationAfter": {
+            "before": 56147.530022,
+            "after": 56147.926181,
+            "dbms": 1796823432860.113,
+            "offsetLow": 1796823376711.1868,
+            "offsetHigh": 1796823376713.583
+          },
+          "clockStable": true
+        },
+        {
+          "index": 47,
+          "user_id": 387,
+          "expected_seconds": 46,
+          "leaderboard_size": 57,
+          "t_request": 57028.617553,
+          "t_notify": 57038.221045,
+          "t_sse": 57148.370262,
+          "upper_ms": 119.75270900000032,
+          "lower_ms": 110.14921699999832,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.002197265625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 410,
+            "precommit_epoch_ms": 1796823433743.147
+          },
+          "calibrationBefore": {
+            "before": 57027.903032,
+            "after": 57028.614748,
+            "dbms": 1796823433740.682,
+            "offsetLow": 1796823376711.0671,
+            "offsetHigh": 1796823376713.7788
+          },
+          "calibrationAfter": {
+            "before": 57150.509859,
+            "after": 57150.919393,
+            "dbms": 1796823433863.087,
+            "offsetLow": 1796823376711.1675,
+            "offsetHigh": 1796823376713.5771
+          },
+          "clockStable": true
+        },
+        {
+          "index": 48,
+          "user_id": 388,
+          "expected_seconds": 47,
+          "leaderboard_size": 58,
+          "t_request": 58028.994047,
+          "t_notify": 58041.068522,
+          "t_sse": 58149.890109,
+          "upper_ms": 120.8960619999998,
+          "lower_ms": 108.82158699999854,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.706787109375,
+          "marker": {
+            "quiz": 87,
+            "attempt": 411,
+            "precommit_epoch_ms": 1796823434742.861
+          },
+          "calibrationBefore": {
+            "before": 58028.45111,
+            "after": 58028.991101,
+            "dbms": 1796823434741.129,
+            "offsetLow": 1796823376711.1377,
+            "offsetHigh": 1796823376713.6777
+          },
+          "calibrationAfter": {
+            "before": 58151.098635,
+            "after": 58151.551832,
+            "dbms": 1796823434863.711,
+            "offsetLow": 1796823376711.1592,
+            "offsetHigh": 1796823376713.6123
+          },
+          "clockStable": true
+        },
+        {
+          "index": 49,
+          "user_id": 389,
+          "expected_seconds": 48,
+          "leaderboard_size": 59,
+          "t_request": 59030.102646,
+          "t_notify": 59039.857974,
+          "t_sse": 59148.124572,
+          "upper_ms": 118.02192600000126,
+          "lower_ms": 108.26659800000198,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.14453125,
+          "marker": {
+            "quiz": 87,
+            "attempt": 412,
+            "precommit_epoch_ms": 1796823435743.661
+          },
+          "calibrationBefore": {
+            "before": 59029.507059,
+            "after": 59030.095502,
+            "dbms": 1796823435742.188,
+            "offsetLow": 1796823376711.0925,
+            "offsetHigh": 1796823376713.681
+          },
+          "calibrationAfter": {
+            "before": 59150.256353,
+            "after": 59150.715822,
+            "dbms": 1796823435862.85,
+            "offsetLow": 1796823376711.1343,
+            "offsetHigh": 1796823376713.5938
+          },
+          "clockStable": true
+        },
+        {
+          "index": 50,
+          "user_id": 390,
+          "expected_seconds": 49,
+          "leaderboard_size": 60,
+          "t_request": 60031.307757,
+          "t_notify": 60040.876913,
+          "t_sse": 60150.48054,
+          "upper_ms": 119.17278299999452,
+          "lower_ms": 109.60362699999678,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.2265625,
+          "marker": {
+            "quiz": 87,
+            "attempt": 413,
+            "precommit_epoch_ms": 1796823436744.951
+          },
+          "calibrationBefore": {
+            "before": 60030.736056,
+            "after": 60031.304751,
+            "dbms": 1796823436743.433,
+            "offsetLow": 1796823376711.1284,
+            "offsetHigh": 1796823376713.697
+          },
+          "calibrationAfter": {
+            "before": 60150.611046,
+            "after": 60151.038765,
+            "dbms": 1796823436863.193,
+            "offsetLow": 1796823376711.1543,
+            "offsetHigh": 1796823376713.582
+          },
+          "clockStable": true
+        }
+      ],
+      "disconnected": false,
+      "initial_event_excluded": true,
+      "update_events": 50,
+      "duplicate_events": 0,
+      "coalesced_events": 0,
+      "upper": {
+        "n": 50,
+        "median": 116.26404100000036,
+        "p95": 119.17278299999452,
+        "max": 120.8960619999998,
+        "min": 107.90211799999815
+      },
+      "lower": {
+        "n": 50,
+        "median": 106.57191199999943,
+        "p95": 109.40432999999757,
+        "max": 110.14921699999832,
+        "min": 103.64180099999976
+      },
+      "status": "PASS"
+    },
+    {
+      "initial": 50,
+      "quiz_id": 88,
+      "samples": [
+        {
+          "index": 1,
+          "user_id": 441,
+          "expected_seconds": 1,
+          "leaderboard_size": 51,
+          "t_request": 62395.604247,
+          "t_notify": 62407.413981,
+          "t_sse": 62515.625324,
+          "upper_ms": 120.0210769999976,
+          "lower_ms": 108.21134300000267,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.840087890625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 464,
+            "precommit_epoch_ms": 1796823439109.339
+          },
+          "calibrationBefore": {
+            "before": 62395.222996,
+            "after": 62395.602243,
+            "dbms": 1796823439107.776,
+            "offsetLow": 1796823376711.1736,
+            "offsetHigh": 1796823376713.553
+          },
+          "calibrationAfter": {
+            "before": 62516.792061,
+            "after": 62517.142884,
+            "dbms": 1796823439229.346,
+            "offsetLow": 1796823376711.2031,
+            "offsetHigh": 1796823376713.554
+          },
+          "clockStable": true
+        },
+        {
+          "index": 2,
+          "user_id": 442,
+          "expected_seconds": 2,
+          "leaderboard_size": 52,
+          "t_request": 63396.478022,
+          "t_notify": 63406.252497,
+          "t_sse": 63514.588275,
+          "upper_ms": 118.11025299999892,
+          "lower_ms": 108.33577800000057,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.1689453125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 465,
+            "precommit_epoch_ms": 1796823440110.057
+          },
+          "calibrationBefore": {
+            "before": 63395.991401,
+            "after": 63396.475497,
+            "dbms": 1796823440108.629,
+            "offsetLow": 1796823376711.1533,
+            "offsetHigh": 1796823376713.6375
+          },
+          "calibrationAfter": {
+            "before": 63514.660582,
+            "after": 63515.052263,
+            "dbms": 1796823440227.226,
+            "offsetLow": 1796823376711.1738,
+            "offsetHigh": 1796823376713.5654
+          },
+          "clockStable": true
+        },
+        {
+          "index": 3,
+          "user_id": 443,
+          "expected_seconds": 3,
+          "leaderboard_size": 53,
+          "t_request": 64397.752024,
+          "t_notify": 64407.269001,
+          "t_sse": 64517.098675,
+          "upper_ms": 119.34665099999984,
+          "lower_ms": 109.82967400000052,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.35400390625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 466,
+            "precommit_epoch_ms": 1796823441111.45
+          },
+          "calibrationBefore": {
+            "before": 64397.1315,
+            "after": 64397.748136,
+            "dbms": 1796823441109.837,
+            "offsetLow": 1796823376711.0889,
+            "offsetHigh": 1796823376713.7053
+          },
+          "calibrationAfter": {
+            "before": 64518.225346,
+            "after": 64518.585056,
+            "dbms": 1796823441230.78,
+            "offsetLow": 1796823376711.195,
+            "offsetHigh": 1796823376713.5547
+          },
+          "clockStable": true
+        },
+        {
+          "index": 4,
+          "user_id": 444,
+          "expected_seconds": 4,
+          "leaderboard_size": 54,
+          "t_request": 65398.940123,
+          "t_notify": 65408.53606,
+          "t_sse": 65517.201402,
+          "upper_ms": 118.26127899999847,
+          "lower_ms": 108.66534200000024,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.179443359375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 467,
+            "precommit_epoch_ms": 1796823442112.787
+          },
+          "calibrationBefore": {
+            "before": 65398.320852,
+            "after": 65398.937498,
+            "dbms": 1796823442111.086,
+            "offsetLow": 1796823376711.1484,
+            "offsetHigh": 1796823376713.7651
+          },
+          "calibrationAfter": {
+            "before": 65518.327201,
+            "after": 65518.684767,
+            "dbms": 1796823442230.873,
+            "offsetLow": 1796823376711.1882,
+            "offsetHigh": 1796823376713.546
+          },
+          "clockStable": true
+        },
+        {
+          "index": 5,
+          "user_id": 445,
+          "expected_seconds": 5,
+          "leaderboard_size": 55,
+          "t_request": 66400.817947,
+          "t_notify": 66410.014438,
+          "t_sse": 66517.867123,
+          "upper_ms": 117.04917600000044,
+          "lower_ms": 107.8526850000053,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 117.0517578125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 468,
+            "precommit_epoch_ms": 1796823443114.689
+          },
+          "calibrationBefore": {
+            "before": 66399.847461,
+            "after": 66400.813989,
+            "dbms": 1796823443112.721,
+            "offsetLow": 1796823376710.907,
+            "offsetHigh": 1796823376713.8735
+          },
+          "calibrationAfter": {
+            "before": 66518.995998,
+            "after": 66519.327094,
+            "dbms": 1796823443231.536,
+            "offsetLow": 1796823376711.2087,
+            "offsetHigh": 1796823376713.5398
+          },
+          "clockStable": true
+        },
+        {
+          "index": 6,
+          "user_id": 446,
+          "expected_seconds": 6,
+          "leaderboard_size": 56,
+          "t_request": 67402.098691,
+          "t_notify": 67411.481385,
+          "t_sse": 67522.00972,
+          "upper_ms": 119.91102899999532,
+          "lower_ms": 110.52833499999542,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.884765625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 469,
+            "precommit_epoch_ms": 1796823444115.971
+          },
+          "calibrationBefore": {
+            "before": 67401.238154,
+            "after": 67402.095295,
+            "dbms": 1796823444114.084,
+            "offsetLow": 1796823376710.9888,
+            "offsetHigh": 1796823376713.846
+          },
+          "calibrationAfter": {
+            "before": 67523.136982,
+            "after": 67523.486152,
+            "dbms": 1796823444235.695,
+            "offsetLow": 1796823376711.209,
+            "offsetHigh": 1796823376713.558
+          },
+          "clockStable": true
+        },
+        {
+          "index": 7,
+          "user_id": 447,
+          "expected_seconds": 7,
+          "leaderboard_size": 57,
+          "t_request": 68402.972997,
+          "t_notify": 68412.526324,
+          "t_sse": 68522.265707,
+          "upper_ms": 119.29270999999426,
+          "lower_ms": 109.73938299999281,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.195068359375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 470,
+            "precommit_epoch_ms": 1796823445116.849
+          },
+          "calibrationBefore": {
+            "before": 68402.174197,
+            "after": 68402.969511,
+            "dbms": 1796823445114.953,
+            "offsetLow": 1796823376710.9834,
+            "offsetHigh": 1796823376713.7786
+          },
+          "calibrationAfter": {
+            "before": 68524.385055,
+            "after": 68524.740687,
+            "dbms": 1796823445236.952,
+            "offsetLow": 1796823376711.2112,
+            "offsetHigh": 1796823376713.567
+          },
+          "clockStable": true
+        },
+        {
+          "index": 8,
+          "user_id": 448,
+          "expected_seconds": 8,
+          "leaderboard_size": 58,
+          "t_request": 69403.918839,
+          "t_notify": 69413.61218,
+          "t_sse": 69524.075502,
+          "upper_ms": 120.15666300000157,
+          "lower_ms": 110.46332200001052,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.0458984375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 471,
+            "precommit_epoch_ms": 1796823446117.775
+          },
+          "calibrationBefore": {
+            "before": 69403.212583,
+            "after": 69403.916374,
+            "dbms": 1796823446115.958,
+            "offsetLow": 1796823376711.0417,
+            "offsetHigh": 1796823376713.7454
+          },
+          "calibrationAfter": {
+            "before": 69525.197244,
+            "after": 69525.520886,
+            "dbms": 1796823446237.739,
+            "offsetLow": 1796823376711.218,
+            "offsetHigh": 1796823376713.5417
+          },
+          "clockStable": true
+        },
+        {
+          "index": 9,
+          "user_id": 449,
+          "expected_seconds": 9,
+          "leaderboard_size": 59,
+          "t_request": 70405.064158,
+          "t_notify": 70414.58887,
+          "t_sse": 70524.586211,
+          "upper_ms": 119.52205300000787,
+          "lower_ms": 109.99734099999478,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.293212890625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 472,
+            "precommit_epoch_ms": 1796823447119.082
+          },
+          "calibrationBefore": {
+            "before": 70404.358032,
+            "after": 70405.060992,
+            "dbms": 1796823447117.147,
+            "offsetLow": 1796823376711.086,
+            "offsetHigh": 1796823376713.789
+          },
+          "calibrationAfter": {
+            "before": 70524.647798,
+            "after": 70524.982751,
+            "dbms": 1796823447237.197,
+            "offsetLow": 1796823376711.2144,
+            "offsetHigh": 1796823376713.5493
+          },
+          "clockStable": true
+        },
+        {
+          "index": 10,
+          "user_id": 450,
+          "expected_seconds": 10,
+          "leaderboard_size": 60,
+          "t_request": 71407.054966,
+          "t_notify": 71416.561774,
+          "t_sse": 71525.393591,
+          "upper_ms": 118.33862500000396,
+          "lower_ms": 108.83181699999841,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.708740234375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 473,
+            "precommit_epoch_ms": 1796823448120.424
+          },
+          "calibrationBefore": {
+            "before": 71406.411689,
+            "after": 71407.052701,
+            "dbms": 1796823448119.151,
+            "offsetLow": 1796823376711.0981,
+            "offsetHigh": 1796823376713.7393
+          },
+          "calibrationAfter": {
+            "before": 71525.460087,
+            "after": 71525.786594,
+            "dbms": 1796823448238.005,
+            "offsetLow": 1796823376711.2183,
+            "offsetHigh": 1796823376713.5447
+          },
+          "clockStable": true
+        },
+        {
+          "index": 11,
+          "user_id": 451,
+          "expected_seconds": 11,
+          "leaderboard_size": 61,
+          "t_request": 72408.564934,
+          "t_notify": 72418.082884,
+          "t_sse": 72529.442,
+          "upper_ms": 120.87706600000092,
+          "lower_ms": 111.35911599999235,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.69775390625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 474,
+            "precommit_epoch_ms": 1796823449122.478
+          },
+          "calibrationBefore": {
+            "before": 72407.845133,
+            "after": 72408.562259,
+            "dbms": 1796823449120.579,
+            "offsetLow": 1796823376711.0168,
+            "offsetHigh": 1796823376713.734
+          },
+          "calibrationAfter": {
+            "before": 72531.564584,
+            "after": 72531.907152,
+            "dbms": 1796823449244.119,
+            "offsetLow": 1796823376711.2117,
+            "offsetHigh": 1796823376713.5542
+          },
+          "clockStable": true
+        },
+        {
+          "index": 12,
+          "user_id": 452,
+          "expected_seconds": 12,
+          "leaderboard_size": 62,
+          "t_request": 73409.124525,
+          "t_notify": 73418.858223,
+          "t_sse": 73527.969729,
+          "upper_ms": 118.84520399999747,
+          "lower_ms": 109.1115060000011,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.80322265625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 475,
+            "precommit_epoch_ms": 1796823450122.803
+          },
+          "calibrationBefore": {
+            "before": 73408.599492,
+            "after": 73409.121009,
+            "dbms": 1796823450121.236,
+            "offsetLow": 1796823376711.115,
+            "offsetHigh": 1796823376713.6365
+          },
+          "calibrationAfter": {
+            "before": 73530.092503,
+            "after": 73530.449709,
+            "dbms": 1796823450242.651,
+            "offsetLow": 1796823376711.2012,
+            "offsetHigh": 1796823376713.5583
+          },
+          "clockStable": true
+        },
+        {
+          "index": 13,
+          "user_id": 453,
+          "expected_seconds": 13,
+          "leaderboard_size": 63,
+          "t_request": 74410.243795,
+          "t_notify": 74419.631188,
+          "t_sse": 74530.088158,
+          "upper_ms": 119.84436299999652,
+          "lower_ms": 110.45696999999927,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.702880859375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 476,
+            "precommit_epoch_ms": 1796823451124.158
+          },
+          "calibrationBefore": {
+            "before": 74409.45822,
+            "after": 74410.239948,
+            "dbms": 1796823451122.231,
+            "offsetLow": 1796823376710.991,
+            "offsetHigh": 1796823376713.7727
+          },
+          "calibrationAfter": {
+            "before": 74531.244305,
+            "after": 74531.589507,
+            "dbms": 1796823451243.801,
+            "offsetLow": 1796823376711.2114,
+            "offsetHigh": 1796823376713.5566
+          },
+          "clockStable": true
+        },
+        {
+          "index": 14,
+          "user_id": 454,
+          "expected_seconds": 14,
+          "leaderboard_size": 64,
+          "t_request": 75421.230085,
+          "t_notify": 75423.382125,
+          "t_sse": 75534.986225,
+          "upper_ms": 113.75613999999769,
+          "lower_ms": 111.60409999999683,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 113.71044921875,
+          "marker": {
+            "quiz": 88,
+            "attempt": 477,
+            "precommit_epoch_ms": 1796823452135.049
+          },
+          "calibrationBefore": {
+            "before": 75420.457664,
+            "after": 75421.221689,
+            "dbms": 1796823452133.231,
+            "offsetLow": 1796823376711.0093,
+            "offsetHigh": 1796823376713.7732
+          },
+          "calibrationAfter": {
+            "before": 75535.056507,
+            "after": 75535.394527,
+            "dbms": 1796823452247.604,
+            "offsetLow": 1796823376711.2095,
+            "offsetHigh": 1796823376713.5476
+          },
+          "clockStable": true
+        },
+        {
+          "index": 15,
+          "user_id": 455,
+          "expected_seconds": 15,
+          "leaderboard_size": 65,
+          "t_request": 76421.599477,
+          "t_notify": 76431.280766,
+          "t_sse": 76540.765327,
+          "upper_ms": 119.16585000000487,
+          "lower_ms": 109.48456100000476,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.458740234375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 478,
+            "precommit_epoch_ms": 1796823453134.945
+          },
+          "calibrationBefore": {
+            "before": 76421.106605,
+            "after": 76421.597413,
+            "dbms": 1796823453133.745,
+            "offsetLow": 1796823376711.1477,
+            "offsetHigh": 1796823376713.6384
+          },
+          "calibrationAfter": {
+            "before": 76541.896466,
+            "after": 76542.223755,
+            "dbms": 1796823453254.437,
+            "offsetLow": 1796823376711.2131,
+            "offsetHigh": 1796823376713.5405
+          },
+          "clockStable": true
+        },
+        {
+          "index": 16,
+          "user_id": 456,
+          "expected_seconds": 16,
+          "leaderboard_size": 66,
+          "t_request": 77422.685444,
+          "t_notify": 77432.344721,
+          "t_sse": 77541.93354,
+          "upper_ms": 119.24809599999571,
+          "lower_ms": 109.58881899999687,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.227783203125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 479,
+            "precommit_epoch_ms": 1796823454136.404
+          },
+          "calibrationBefore": {
+            "before": 77422.074759,
+            "after": 77422.68336,
+            "dbms": 1796823454134.773,
+            "offsetLow": 1796823376711.0896,
+            "offsetHigh": 1796823376713.6982
+          },
+          "calibrationAfter": {
+            "before": 77544.065441,
+            "after": 77544.396858,
+            "dbms": 1796823454256.613,
+            "offsetLow": 1796823376711.216,
+            "offsetHigh": 1796823376713.5476
+          },
+          "clockStable": true
+        },
+        {
+          "index": 17,
+          "user_id": 457,
+          "expected_seconds": 17,
+          "leaderboard_size": 67,
+          "t_request": 78423.610537,
+          "t_notify": 78433.207997,
+          "t_sse": 78544.237781,
+          "upper_ms": 120.62724400000297,
+          "lower_ms": 111.02978399999847,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.886962890625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 480,
+            "precommit_epoch_ms": 1796823455137.008
+          },
+          "calibrationBefore": {
+            "before": 78423.054756,
+            "after": 78423.608163,
+            "dbms": 1796823455135.712,
+            "offsetLow": 1796823376711.1038,
+            "offsetHigh": 1796823376713.6572
+          },
+          "calibrationAfter": {
+            "before": 78545.366686,
+            "after": 78545.774497,
+            "dbms": 1796823455257.964,
+            "offsetLow": 1796823376711.1897,
+            "offsetHigh": 1796823376713.5974
+          },
+          "clockStable": true
+        },
+        {
+          "index": 18,
+          "user_id": 458,
+          "expected_seconds": 18,
+          "leaderboard_size": 68,
+          "t_request": 79424.343838,
+          "t_notify": 79426.878541,
+          "t_sse": 79536.787535,
+          "upper_ms": 112.44369699999515,
+          "lower_ms": 109.90899399999762,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 112.409423828125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 481,
+            "precommit_epoch_ms": 1796823456138.185
+          },
+          "calibrationBefore": {
+            "before": 79423.459275,
+            "after": 79424.33982,
+            "dbms": 1796823456136.266,
+            "offsetLow": 1796823376710.9263,
+            "offsetHigh": 1796823376713.807
+          },
+          "calibrationAfter": {
+            "before": 79538.914046,
+            "after": 79539.355331,
+            "dbms": 1796823456251.515,
+            "offsetLow": 1796823376711.1597,
+            "offsetHigh": 1796823376713.6008
+          },
+          "clockStable": true
+        },
+        {
+          "index": 19,
+          "user_id": 459,
+          "expected_seconds": 19,
+          "leaderboard_size": 69,
+          "t_request": 80424.589937,
+          "t_notify": 80433.931313,
+          "t_sse": 80543.117099,
+          "upper_ms": 118.5271619999985,
+          "lower_ms": 109.18578600000183,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.69287109375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 482,
+            "precommit_epoch_ms": 1796823457138.218
+          },
+          "calibrationBefore": {
+            "before": 80423.791336,
+            "after": 80424.58654,
+            "dbms": 1796823457136.585,
+            "offsetLow": 1796823376710.9985,
+            "offsetHigh": 1796823376713.7937
+          },
+          "calibrationAfter": {
+            "before": 80544.242878,
+            "after": 80544.579134,
+            "dbms": 1796823457256.786,
+            "offsetLow": 1796823376711.2068,
+            "offsetHigh": 1796823376713.543
+          },
+          "clockStable": true
+        },
+        {
+          "index": 20,
+          "user_id": 460,
+          "expected_seconds": 20,
+          "leaderboard_size": 70,
+          "t_request": 81426.524329,
+          "t_notify": 81470.275559,
+          "t_sse": 81581.189563,
+          "upper_ms": 154.66523400000005,
+          "lower_ms": 110.91400400000566,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 154.94677734375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 483,
+            "precommit_epoch_ms": 1796823458139.949
+          },
+          "calibrationBefore": {
+            "before": 81425.920707,
+            "after": 81426.521393,
+            "dbms": 1796823458138.627,
+            "offsetLow": 1796823376711.1055,
+            "offsetHigh": 1796823376713.7063
+          },
+          "calibrationAfter": {
+            "before": 81582.326403,
+            "after": 81582.812933,
+            "dbms": 1796823458294.963,
+            "offsetLow": 1796823376711.15,
+            "offsetHigh": 1796823376713.6365
+          },
+          "clockStable": true
+        },
+        {
+          "index": 21,
+          "user_id": 461,
+          "expected_seconds": 21,
+          "leaderboard_size": 71,
+          "t_request": 82427.271786,
+          "t_notify": 82436.863756,
+          "t_sse": 82546.41844,
+          "upper_ms": 119.14665399999649,
+          "lower_ms": 109.5546839999879,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.32861328125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 484,
+            "precommit_epoch_ms": 1796823459140.818
+          },
+          "calibrationBefore": {
+            "before": 82426.60774,
+            "after": 82427.269812,
+            "dbms": 1796823459139.336,
+            "offsetLow": 1796823376711.0662,
+            "offsetHigh": 1796823376713.7283
+          },
+          "calibrationAfter": {
+            "before": 82548.556153,
+            "after": 82548.887149,
+            "dbms": 1796823459261.101,
+            "offsetLow": 1796823376711.2139,
+            "offsetHigh": 1796823376713.545
+          },
+          "clockStable": true
+        },
+        {
+          "index": 22,
+          "user_id": 462,
+          "expected_seconds": 22,
+          "leaderboard_size": 72,
+          "t_request": 83428.227517,
+          "t_notify": 83437.941749,
+          "t_sse": 83547.65397,
+          "upper_ms": 119.42645299999276,
+          "lower_ms": 109.71222099999432,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.498291015625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 485,
+            "precommit_epoch_ms": 1796823460141.89
+          },
+          "calibrationBefore": {
+            "before": 83427.557841,
+            "after": 83428.225183,
+            "dbms": 1796823460140.292,
+            "offsetLow": 1796823376711.067,
+            "offsetHigh": 1796823376713.7341
+          },
+          "calibrationAfter": {
+            "before": 83549.781454,
+            "after": 83550.116107,
+            "dbms": 1796823460262.333,
+            "offsetLow": 1796823376711.2168,
+            "offsetHigh": 1796823376713.5515
+          },
+          "clockStable": true
+        },
+        {
+          "index": 23,
+          "user_id": 463,
+          "expected_seconds": 23,
+          "leaderboard_size": 73,
+          "t_request": 84439.010704,
+          "t_notify": 84440.634866,
+          "t_sse": 84551.747606,
+          "upper_ms": 112.73690200000419,
+          "lower_ms": 111.1127400000114,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 113.042236328125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 486,
+            "precommit_epoch_ms": 1796823461152.481
+          },
+          "calibrationBefore": {
+            "before": 84438.313486,
+            "after": 84439.007779,
+            "dbms": 1796823461151.089,
+            "offsetLow": 1796823376711.0813,
+            "offsetHigh": 1796823376713.7756
+          },
+          "calibrationAfter": {
+            "before": 84553.904134,
+            "after": 84554.27234,
+            "dbms": 1796823461266.474,
+            "offsetLow": 1796823376711.2017,
+            "offsetHigh": 1796823376713.57
+          },
+          "clockStable": true
+        },
+        {
+          "index": 24,
+          "user_id": 464,
+          "expected_seconds": 24,
+          "leaderboard_size": 74,
+          "t_request": 85439.588661,
+          "t_notify": 85449.238841,
+          "t_sse": 85559.125953,
+          "upper_ms": 119.53729199999361,
+          "lower_ms": 109.8871119999967,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.524169921875,
+          "marker": {
+            "quiz": 88,
+            "attempt": 487,
+            "precommit_epoch_ms": 1796823462153.25
+          },
+          "calibrationBefore": {
+            "before": 85439.072736,
+            "after": 85439.586106,
+            "dbms": 1796823462151.721,
+            "offsetLow": 1796823376711.1348,
+            "offsetHigh": 1796823376713.6482
+          },
+          "calibrationAfter": {
+            "before": 85560.264987,
+            "after": 85560.654103,
+            "dbms": 1796823462272.822,
+            "offsetLow": 1796823376711.168,
+            "offsetHigh": 1796823376713.5571
+          },
+          "clockStable": true
+        },
+        {
+          "index": 25,
+          "user_id": 465,
+          "expected_seconds": 25,
+          "leaderboard_size": 75,
+          "t_request": 86440.105603,
+          "t_notify": 86449.921857,
+          "t_sse": 86559.646773,
+          "upper_ms": 119.54116999999678,
+          "lower_ms": 109.72491600000649,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.8115234375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 488,
+            "precommit_epoch_ms": 1796823463153.489
+          },
+          "calibrationBefore": {
+            "before": 86439.582193,
+            "after": 86440.102748,
+            "dbms": 1796823463152.236,
+            "offsetLow": 1796823376711.1333,
+            "offsetHigh": 1796823376713.6538
+          },
+          "calibrationAfter": {
+            "before": 86561.780488,
+            "after": 86562.121122,
+            "dbms": 1796823463274.332,
+            "offsetLow": 1796823376711.211,
+            "offsetHigh": 1796823376713.5515
+          },
+          "clockStable": true
+        },
+        {
+          "index": 26,
+          "user_id": 466,
+          "expected_seconds": 26,
+          "leaderboard_size": 76,
+          "t_request": 87440.193323,
+          "t_notify": 87449.991543,
+          "t_sse": 87561.248686,
+          "upper_ms": 121.05536300000676,
+          "lower_ms": 111.25714300000982,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 121.36083984375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 489,
+            "precommit_epoch_ms": 1796823464153.546
+          },
+          "calibrationBefore": {
+            "before": 87439.688038,
+            "after": 87440.190548,
+            "dbms": 1796823464152.346,
+            "offsetLow": 1796823376711.1555,
+            "offsetHigh": 1796823376713.658
+          },
+          "calibrationAfter": {
+            "before": 87561.33529,
+            "after": 87561.731319,
+            "dbms": 1796823464273.912,
+            "offsetLow": 1796823376711.181,
+            "offsetHigh": 1796823376713.577
+          },
+          "clockStable": true
+        },
+        {
+          "index": 27,
+          "user_id": 467,
+          "expected_seconds": 27,
+          "leaderboard_size": 77,
+          "t_request": 88441.132804,
+          "t_notify": 88450.871001,
+          "t_sse": 88561.922225,
+          "upper_ms": 120.78942100000859,
+          "lower_ms": 111.05122399999527,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.9931640625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 490,
+            "precommit_epoch_ms": 1796823465154.569
+          },
+          "calibrationBefore": {
+            "before": 88440.600728,
+            "after": 88441.13029,
+            "dbms": 1796823465153.241,
+            "offsetLow": 1796823376711.1106,
+            "offsetHigh": 1796823376713.6401
+          },
+          "calibrationAfter": {
+            "before": 88564.083021,
+            "after": 88564.490642,
+            "dbms": 1796823465276.672,
+            "offsetLow": 1796823376711.1814,
+            "offsetHigh": 1796823376713.589
+          },
+          "clockStable": true
+        },
+        {
+          "index": 28,
+          "user_id": 468,
+          "expected_seconds": 28,
+          "leaderboard_size": 78,
+          "t_request": 89443.662282,
+          "t_notify": 89451.897426,
+          "t_sse": 89562.104604,
+          "upper_ms": 118.44232199998805,
+          "lower_ms": 110.20717799999693,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.2783203125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 491,
+            "precommit_epoch_ms": 1796823466157.573
+          },
+          "calibrationBefore": {
+            "before": 89441.557171,
+            "after": 89443.656852,
+            "dbms": 1796823466154.304,
+            "offsetLow": 1796823376709.6472,
+            "offsetHigh": 1796823376713.7468
+          },
+          "calibrationAfter": {
+            "before": 89563.235623,
+            "after": 89563.571177,
+            "dbms": 1796823466275.779,
+            "offsetLow": 1796823376711.2078,
+            "offsetHigh": 1796823376713.5435
+          },
+          "clockStable": true
+        },
+        {
+          "index": 29,
+          "user_id": 469,
+          "expected_seconds": 29,
+          "leaderboard_size": 79,
+          "t_request": 90445.233889,
+          "t_notify": 90454.846187,
+          "t_sse": 90565.659852,
+          "upper_ms": 120.4259630000015,
+          "lower_ms": 110.81366499999422,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.3603515625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 492,
+            "precommit_epoch_ms": 1796823467159.02
+          },
+          "calibrationBefore": {
+            "before": 90444.57869,
+            "after": 90445.232286,
+            "dbms": 1796823467157.299,
+            "offsetLow": 1796823376711.067,
+            "offsetHigh": 1796823376713.7205
+          },
+          "calibrationAfter": {
+            "before": 90566.794548,
+            "after": 90567.259156,
+            "dbms": 1796823467279.378,
+            "offsetLow": 1796823376711.1187,
+            "offsetHigh": 1796823376713.5835
+          },
+          "clockStable": true
+        },
+        {
+          "index": 30,
+          "user_id": 470,
+          "expected_seconds": 30,
+          "leaderboard_size": 80,
+          "t_request": 91445.807749,
+          "t_notify": 91455.608774,
+          "t_sse": 91566.60802,
+          "upper_ms": 120.80027100000007,
+          "lower_ms": 110.99924600000668,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 121.131103515625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 493,
+            "precommit_epoch_ms": 1796823468159.21
+          },
+          "calibrationBefore": {
+            "before": 91445.182005,
+            "after": 91445.805515,
+            "dbms": 1796823468157.915,
+            "offsetLow": 1796823376711.1096,
+            "offsetHigh": 1796823376713.7332
+          },
+          "calibrationAfter": {
+            "before": 91567.74479,
+            "after": 91568.148072,
+            "dbms": 1796823468280.326,
+            "offsetLow": 1796823376711.1777,
+            "offsetHigh": 1796823376713.581
+          },
+          "clockStable": true
+        },
+        {
+          "index": 31,
+          "user_id": 471,
+          "expected_seconds": 31,
+          "leaderboard_size": 81,
+          "t_request": 92446.659454,
+          "t_notify": 92456.288103,
+          "t_sse": 92568.410984,
+          "upper_ms": 121.75153000000864,
+          "lower_ms": 112.12288100000296,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 121.989501953125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 494,
+            "precommit_epoch_ms": 1796823469160.132
+          },
+          "calibrationBefore": {
+            "before": 92446.051314,
+            "after": 92446.65702,
+            "dbms": 1796823469158.762,
+            "offsetLow": 1796823376711.105,
+            "offsetHigh": 1796823376713.7107
+          },
+          "calibrationAfter": {
+            "before": 92570.57144,
+            "after": 92570.988088,
+            "dbms": 1796823469283.142,
+            "offsetLow": 1796823376711.154,
+            "offsetHigh": 1796823376713.5706
+          },
+          "clockStable": true
+        },
+        {
+          "index": 32,
+          "user_id": 472,
+          "expected_seconds": 32,
+          "leaderboard_size": 82,
+          "t_request": 93447.684307,
+          "t_notify": 93457.456688,
+          "t_sse": 93568.880527,
+          "upper_ms": 121.196219999998,
+          "lower_ms": 111.4238389999955,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 121.138916015625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 495,
+            "precommit_epoch_ms": 1796823470161.466
+          },
+          "calibrationBefore": {
+            "before": 93447.033787,
+            "after": 93447.682173,
+            "dbms": 1796823470159.758,
+            "offsetLow": 1796823376711.076,
+            "offsetHigh": 1796823376713.7244
+          },
+          "calibrationAfter": {
+            "before": 93570.032876,
+            "after": 93570.412324,
+            "dbms": 1796823470282.606,
+            "offsetLow": 1796823376711.1936,
+            "offsetHigh": 1796823376713.573
+          },
+          "clockStable": true
+        },
+        {
+          "index": 33,
+          "user_id": 473,
+          "expected_seconds": 33,
+          "leaderboard_size": 83,
+          "t_request": 94448.686537,
+          "t_notify": 94458.339633,
+          "t_sse": 94568.880882,
+          "upper_ms": 120.19434499999625,
+          "lower_ms": 110.5412490000017,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.385498046875,
+          "marker": {
+            "quiz": 88,
+            "attempt": 496,
+            "precommit_epoch_ms": 1796823471162.153
+          },
+          "calibrationBefore": {
+            "before": 94448.110257,
+            "after": 94448.683151,
+            "dbms": 1796823471160.768,
+            "offsetLow": 1796823376711.085,
+            "offsetHigh": 1796823376713.6577
+          },
+          "calibrationAfter": {
+            "before": 94571.019767,
+            "after": 94571.356033,
+            "dbms": 1796823471283.571,
+            "offsetLow": 1796823376711.215,
+            "offsetHigh": 1796823376713.5513
+          },
+          "clockStable": true
+        },
+        {
+          "index": 34,
+          "user_id": 474,
+          "expected_seconds": 34,
+          "leaderboard_size": 84,
+          "t_request": 95449.161601,
+          "t_notify": 95458.969619,
+          "t_sse": 95569.245176,
+          "upper_ms": 120.08357499999693,
+          "lower_ms": 110.27555700000084,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.338623046875,
+          "marker": {
+            "quiz": 88,
+            "attempt": 497,
+            "precommit_epoch_ms": 1796823472162.588
+          },
+          "calibrationBefore": {
+            "before": 95448.57947,
+            "after": 95449.158164,
+            "dbms": 1796823472161.261,
+            "offsetLow": 1796823376711.1028,
+            "offsetHigh": 1796823376713.6814
+          },
+          "calibrationAfter": {
+            "before": 95570.396694,
+            "after": 95570.774859,
+            "dbms": 1796823472282.977,
+            "offsetLow": 1796823376711.2021,
+            "offsetHigh": 1796823376713.5803
+          },
+          "clockStable": true
+        },
+        {
+          "index": 35,
+          "user_id": 475,
+          "expected_seconds": 35,
+          "leaderboard_size": 85,
+          "t_request": 96450.454922,
+          "t_notify": 96460.17321,
+          "t_sse": 96570.858923,
+          "upper_ms": 120.40400100000261,
+          "lower_ms": 110.6857130000135,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.655029296875,
+          "marker": {
+            "quiz": 88,
+            "attempt": 498,
+            "precommit_epoch_ms": 1796823473163.853
+          },
+          "calibrationBefore": {
+            "before": 96449.964845,
+            "after": 96450.452327,
+            "dbms": 1796823473162.614,
+            "offsetLow": 1796823376711.1616,
+            "offsetHigh": 1796823376713.6492
+          },
+          "calibrationAfter": {
+            "before": 96572.998439,
+            "after": 96573.370172,
+            "dbms": 1796823473285.572,
+            "offsetLow": 1796823376711.202,
+            "offsetHigh": 1796823376713.5735
+          },
+          "clockStable": true
+        },
+        {
+          "index": 36,
+          "user_id": 476,
+          "expected_seconds": 36,
+          "leaderboard_size": 86,
+          "t_request": 97452.703339,
+          "t_notify": 97461.997986,
+          "t_sse": 97572.569964,
+          "upper_ms": 119.86662499999511,
+          "lower_ms": 110.57197799999267,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.009033203125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 499,
+            "precommit_epoch_ms": 1796823474166.412
+          },
+          "calibrationBefore": {
+            "before": 97451.790983,
+            "after": 97452.698359,
+            "dbms": 1796823474164.642,
+            "offsetLow": 1796823376710.9438,
+            "offsetHigh": 1796823376713.851
+          },
+          "calibrationAfter": {
+            "before": 97572.661327,
+            "after": 97572.987243,
+            "dbms": 1796823474285.2,
+            "offsetLow": 1796823376711.2126,
+            "offsetHigh": 1796823376713.5386
+          },
+          "clockStable": true
+        },
+        {
+          "index": 37,
+          "user_id": 477,
+          "expected_seconds": 37,
+          "leaderboard_size": 87,
+          "t_request": 98453.369554,
+          "t_notify": 98463.06532,
+          "t_sse": 98575.708535,
+          "upper_ms": 122.33898099999351,
+          "lower_ms": 112.64321500000369,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 122.198486328125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 500,
+            "precommit_epoch_ms": 1796823475167.296
+          },
+          "calibrationBefore": {
+            "before": 98452.60622,
+            "after": 98453.36734,
+            "dbms": 1796823475165.392,
+            "offsetLow": 1796823376711.0247,
+            "offsetHigh": 1796823376713.786
+          },
+          "calibrationAfter": {
+            "before": 98576.858469,
+            "after": 98577.235092,
+            "dbms": 1796823475289.414,
+            "offsetLow": 1796823376711.179,
+            "offsetHigh": 1796823376713.5557
+          },
+          "clockStable": true
+        },
+        {
+          "index": 38,
+          "user_id": 478,
+          "expected_seconds": 38,
+          "leaderboard_size": 88,
+          "t_request": 99454.970697,
+          "t_notify": 99464.497193,
+          "t_sse": 99575.404084,
+          "upper_ms": 120.43338699999731,
+          "lower_ms": 110.90689099999145,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.637939453125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 501,
+            "precommit_epoch_ms": 1796823476168.524
+          },
+          "calibrationBefore": {
+            "before": 99454.248361,
+            "after": 99454.967461,
+            "dbms": 1796823476167.006,
+            "offsetLow": 1796823376711.0386,
+            "offsetHigh": 1796823376713.7578
+          },
+          "calibrationAfter": {
+            "before": 99576.57588,
+            "after": 99576.939538,
+            "dbms": 1796823476289.137,
+            "offsetLow": 1796823376711.1975,
+            "offsetHigh": 1796823376713.561
+          },
+          "clockStable": true
+        },
+        {
+          "index": 39,
+          "user_id": 479,
+          "expected_seconds": 39,
+          "leaderboard_size": 89,
+          "t_request": 100456.757151,
+          "t_notify": 100466.531966,
+          "t_sse": 100579.261745,
+          "upper_ms": 122.50459399999818,
+          "lower_ms": 112.72977900000114,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 122.530517578125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 502,
+            "precommit_epoch_ms": 1796823477170.362
+          },
+          "calibrationBefore": {
+            "before": 100456.210146,
+            "after": 100456.754265,
+            "dbms": 1796823477168.841,
+            "offsetLow": 1796823376711.087,
+            "offsetHigh": 1796823376713.6309
+          },
+          "calibrationAfter": {
+            "before": 100581.418113,
+            "after": 100581.7973,
+            "dbms": 1796823477293.993,
+            "offsetLow": 1796823376711.1956,
+            "offsetHigh": 1796823376713.5747
+          },
+          "clockStable": true
+        },
+        {
+          "index": 40,
+          "user_id": 480,
+          "expected_seconds": 40,
+          "leaderboard_size": 90,
+          "t_request": 101457.505502,
+          "t_notify": 101467.060161,
+          "t_sse": 101579.913523,
+          "upper_ms": 122.40802099999564,
+          "lower_ms": 112.85336199999438,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 122.240966796875,
+          "marker": {
+            "quiz": 88,
+            "attempt": 503,
+            "precommit_epoch_ms": 1796823478171.391
+          },
+          "calibrationBefore": {
+            "before": 101456.756666,
+            "after": 101457.503638,
+            "dbms": 1796823478169.475,
+            "offsetLow": 1796823376710.9714,
+            "offsetHigh": 1796823376713.7185
+          },
+          "calibrationAfter": {
+            "before": 101582.062978,
+            "after": 101582.419392,
+            "dbms": 1796823478294.628,
+            "offsetLow": 1796823376711.2085,
+            "offsetHigh": 1796823376713.565
+          },
+          "clockStable": true
+        },
+        {
+          "index": 41,
+          "user_id": 481,
+          "expected_seconds": 41,
+          "leaderboard_size": 91,
+          "t_request": 102458.694986,
+          "t_notify": 102468.478749,
+          "t_sse": 102579.432048,
+          "upper_ms": 120.73706200000015,
+          "lower_ms": 110.9532990000007,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.977783203125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 504,
+            "precommit_epoch_ms": 1796823479172.095
+          },
+          "calibrationBefore": {
+            "before": 102458.196193,
+            "after": 102458.692442,
+            "dbms": 1796823479170.837,
+            "offsetLow": 1796823376711.1445,
+            "offsetHigh": 1796823376713.6406
+          },
+          "calibrationAfter": {
+            "before": 102580.574028,
+            "after": 102580.93508,
+            "dbms": 1796823479293.141,
+            "offsetLow": 1796823376711.206,
+            "offsetHigh": 1796823376713.5671
+          },
+          "clockStable": true
+        },
+        {
+          "index": 42,
+          "user_id": 482,
+          "expected_seconds": 42,
+          "leaderboard_size": 92,
+          "t_request": 103459.707427,
+          "t_notify": 103469.183157,
+          "t_sse": 103583.058191,
+          "upper_ms": 123.35076400000253,
+          "lower_ms": 113.87503399999696,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 123.49853515625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 505,
+            "precommit_epoch_ms": 1796823480173.342
+          },
+          "calibrationBefore": {
+            "before": 103458.882667,
+            "after": 103459.704862,
+            "dbms": 1796823480171.665,
+            "offsetLow": 1796823376710.9602,
+            "offsetHigh": 1796823376713.7825
+          },
+          "calibrationAfter": {
+            "before": 103585.198158,
+            "after": 103585.518153,
+            "dbms": 1796823480297.737,
+            "offsetLow": 1796823376711.219,
+            "offsetHigh": 1796823376713.5388
+          },
+          "clockStable": true
+        },
+        {
+          "index": 43,
+          "user_id": 483,
+          "expected_seconds": 43,
+          "leaderboard_size": 93,
+          "t_request": 104461.60965,
+          "t_notify": 104463.703079,
+          "t_sse": 104578.050707,
+          "upper_ms": 116.44105700000364,
+          "lower_ms": 114.34762800000317,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 116.469970703125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 506,
+            "precommit_epoch_ms": 1796823481175.368
+          },
+          "calibrationBefore": {
+            "before": 104460.769842,
+            "after": 104461.601474,
+            "dbms": 1796823481173.557,
+            "offsetLow": 1796823376710.9553,
+            "offsetHigh": 1796823376713.787
+          },
+          "calibrationAfter": {
+            "before": 104579.193769,
+            "after": 104579.519364,
+            "dbms": 1796823481291.739,
+            "offsetLow": 1796823376711.2197,
+            "offsetHigh": 1796823376713.5452
+          },
+          "clockStable": true
+        },
+        {
+          "index": 44,
+          "user_id": 484,
+          "expected_seconds": 44,
+          "leaderboard_size": 94,
+          "t_request": 105463.408127,
+          "t_notify": 105472.861605,
+          "t_sse": 105586.331643,
+          "upper_ms": 122.92351599999529,
+          "lower_ms": 113.47003799999948,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 122.870361328125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 507,
+            "precommit_epoch_ms": 1796823482177.24
+          },
+          "calibrationBefore": {
+            "before": 105462.615227,
+            "after": 105463.4046,
+            "dbms": 1796823482175.394,
+            "offsetLow": 1796823376710.9895,
+            "offsetHigh": 1796823376713.7788
+          },
+          "calibrationAfter": {
+            "before": 105588.512046,
+            "after": 105588.886394,
+            "dbms": 1796823482301.085,
+            "offsetLow": 1796823376711.1985,
+            "offsetHigh": 1796823376713.573
+          },
+          "clockStable": true
+        },
+        {
+          "index": 45,
+          "user_id": 485,
+          "expected_seconds": 45,
+          "leaderboard_size": 95,
+          "t_request": 106465.058013,
+          "t_notify": 106474.691351,
+          "t_sse": 106586.61237,
+          "upper_ms": 121.55435700000089,
+          "lower_ms": 111.92101900000125,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 121.529541015625,
+          "marker": {
+            "quiz": 88,
+            "attempt": 508,
+            "precommit_epoch_ms": 1796823483178.838
+          },
+          "calibrationBefore": {
+            "before": 106464.335827,
+            "after": 106465.054276,
+            "dbms": 1796823483177.091,
+            "offsetLow": 1796823376711.0369,
+            "offsetHigh": 1796823376713.7551
+          },
+          "calibrationAfter": {
+            "before": 106587.752807,
+            "after": 106588.103109,
+            "dbms": 1796823483300.304,
+            "offsetLow": 1796823376711.201,
+            "offsetHigh": 1796823376713.5513
+          },
+          "clockStable": true
+        },
+        {
+          "index": 46,
+          "user_id": 486,
+          "expected_seconds": 46,
+          "leaderboard_size": 96,
+          "t_request": 107465.742513,
+          "t_notify": 107475.411859,
+          "t_sse": 107587.88901,
+          "upper_ms": 122.14649699999427,
+          "lower_ms": 112.47715099999914,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 122.2802734375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 509,
+            "precommit_epoch_ms": 1796823484179.321
+          },
+          "calibrationBefore": {
+            "before": 107465.114415,
+            "after": 107465.74064,
+            "dbms": 1796823484177.827,
+            "offsetLow": 1796823376711.0862,
+            "offsetHigh": 1796823376713.7124
+          },
+          "calibrationAfter": {
+            "before": 107589.030609,
+            "after": 107589.373878,
+            "dbms": 1796823484301.582,
+            "offsetLow": 1796823376711.2083,
+            "offsetHigh": 1796823376713.5515
+          },
+          "clockStable": true
+        },
+        {
+          "index": 47,
+          "user_id": 487,
+          "expected_seconds": 46,
+          "leaderboard_size": 97,
+          "t_request": 108466.044861,
+          "t_notify": 108468.118803,
+          "t_sse": 108580.290296,
+          "upper_ms": 114.24543500000436,
+          "lower_ms": 112.17149300000165,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 114.50439453125,
+          "marker": {
+            "quiz": 88,
+            "attempt": 510,
+            "precommit_epoch_ms": 1796823485179.443
+          },
+          "calibrationBefore": {
+            "before": 108465.458823,
+            "after": 108466.042787,
+            "dbms": 1796823485178.116,
+            "offsetLow": 1796823376711.0732,
+            "offsetHigh": 1796823376713.6572
+          },
+          "calibrationAfter": {
+            "before": 108581.562592,
+            "after": 108582.04824,
+            "dbms": 1796823485294.166,
+            "offsetLow": 1796823376711.1177,
+            "offsetHigh": 1796823376713.6035
+          },
+          "clockStable": true
+        },
+        {
+          "index": 48,
+          "user_id": 488,
+          "expected_seconds": 47,
+          "leaderboard_size": 98,
+          "t_request": 109467.600208,
+          "t_notify": 109477.098731,
+          "t_sse": 109588.59661,
+          "upper_ms": 120.99640199998976,
+          "lower_ms": 111.49787899998773,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.90234375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 511,
+            "precommit_epoch_ms": 1796823486181.475
+          },
+          "calibrationBefore": {
+            "before": 109466.775108,
+            "after": 109467.596722,
+            "dbms": 1796823486179.556,
+            "offsetLow": 1796823376710.9592,
+            "offsetHigh": 1796823376713.7808
+          },
+          "calibrationAfter": {
+            "before": 109589.737067,
+            "after": 109590.073994,
+            "dbms": 1796823486302.282,
+            "offsetLow": 1796823376711.208,
+            "offsetHigh": 1796823376713.545
+          },
+          "clockStable": true
+        },
+        {
+          "index": 49,
+          "user_id": 489,
+          "expected_seconds": 48,
+          "leaderboard_size": 99,
+          "t_request": 110470.045769,
+          "t_notify": 110479.652738,
+          "t_sse": 110593.274042,
+          "upper_ms": 123.22827300000063,
+          "lower_ms": 113.62130400000024,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 123.103271484375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 512,
+            "precommit_epoch_ms": 1796823487184.002
+          },
+          "calibrationBefore": {
+            "before": 110469.264602,
+            "after": 110470.042704,
+            "dbms": 1796823487182.096,
+            "offsetLow": 1796823376711.0532,
+            "offsetHigh": 1796823376713.8313
+          },
+          "calibrationAfter": {
+            "before": 110595.42524,
+            "after": 110595.760825,
+            "dbms": 1796823487307.971,
+            "offsetLow": 1796823376711.2102,
+            "offsetHigh": 1796823376713.5457
+          },
+          "clockStable": true
+        },
+        {
+          "index": 50,
+          "user_id": 490,
+          "expected_seconds": 49,
+          "leaderboard_size": 100,
+          "t_request": 111472.35882,
+          "t_notify": 111481.913199,
+          "t_sse": 111594.919009,
+          "upper_ms": 122.56018900001072,
+          "lower_ms": 113.00581000000238,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 122.7109375,
+          "marker": {
+            "quiz": 88,
+            "attempt": 513,
+            "precommit_epoch_ms": 1796823488185.97
+          },
+          "calibrationBefore": {
+            "before": 111471.591038,
+            "after": 111472.355003,
+            "dbms": 1796823488184.353,
+            "offsetLow": 1796823376710.998,
+            "offsetHigh": 1796823376713.762
+          },
+          "calibrationAfter": {
+            "before": 111597.06133,
+            "after": 111597.399881,
+            "dbms": 1796823488309.619,
+            "offsetLow": 1796823376711.219,
+            "offsetHigh": 1796823376713.5576
+          },
+          "clockStable": true
+        }
+      ],
+      "disconnected": false,
+      "initial_event_excluded": true,
+      "update_events": 50,
+      "duplicate_events": 0,
+      "coalesced_events": 0,
+      "upper": {
+        "n": 50,
+        "median": 120.0210769999976,
+        "p95": 123.22827300000063,
+        "max": 154.66523400000005,
+        "min": 112.44369699999515
+      },
+      "lower": {
+        "n": 50,
+        "median": 110.6857130000135,
+        "p95": 113.62130400000024,
+        "max": 114.34762800000317,
+        "min": 107.8526850000053
+      },
+      "status": "PASS"
+    },
+    {
+      "initial": 100,
+      "quiz_id": 89,
+      "samples": [
+        {
+          "index": 1,
+          "user_id": 591,
+          "expected_seconds": 1,
+          "leaderboard_size": 101,
+          "t_request": 114092.83306,
+          "t_notify": 114104.088185,
+          "t_sse": 114217.877367,
+          "upper_ms": 125.0443069999892,
+          "lower_ms": 113.78918199999316,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 125.436767578125,
+          "marker": {
+            "quiz": 89,
+            "attempt": 614,
+            "precommit_epoch_ms": 1796823490806.022
+          },
+          "calibrationBefore": {
+            "before": 114092.474512,
+            "after": 114092.830455,
+            "dbms": 1796823490805.03,
+            "offsetLow": 1796823376711.1995,
+            "offsetHigh": 1796823376713.5554
+          },
+          "calibrationAfter": {
+            "before": 114221.083731,
+            "after": 114221.450214,
+            "dbms": 1796823490933.665,
+            "offsetLow": 1796823376711.2148,
+            "offsetHigh": 1796823376713.5813
+          },
+          "clockStable": true
+        },
+        {
+          "index": 2,
+          "user_id": 592,
+          "expected_seconds": 2,
+          "leaderboard_size": 102,
+          "t_request": 115094.731417,
+          "t_notify": 115103.588086,
+          "t_sse": 115216.990477,
+          "upper_ms": 122.25905999999668,
+          "lower_ms": 113.40239099999599,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 122.059326171875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 615,
+            "precommit_epoch_ms": 1796823491808.575
+          },
+          "calibrationBefore": {
+            "before": 115093.377146,
+            "after": 115094.729173,
+            "dbms": 1796823491806.021,
+            "offsetLow": 1796823376710.2917,
+            "offsetHigh": 1796823376713.6438
+          },
+          "calibrationAfter": {
+            "before": 115219.146945,
+            "after": 115219.549336,
+            "dbms": 1796823491931.747,
+            "offsetLow": 1796823376711.1978,
+            "offsetHigh": 1796823376713.6
+          },
+          "clockStable": true
+        },
+        {
+          "index": 3,
+          "user_id": 593,
+          "expected_seconds": 3,
+          "leaderboard_size": 103,
+          "t_request": 116096.205722,
+          "t_notify": 116105.652116,
+          "t_sse": 116220.270165,
+          "upper_ms": 124.06444299999566,
+          "lower_ms": 114.61804899999697,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 123.807373046875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 616,
+            "precommit_epoch_ms": 1796823492810.247
+          },
+          "calibrationBefore": {
+            "before": 116095.456785,
+            "after": 116096.203568,
+            "dbms": 1796823492808.241,
+            "offsetLow": 1796823376711.0374,
+            "offsetHigh": 1796823376713.7842
+          },
+          "calibrationAfter": {
+            "before": 116221.410963,
+            "after": 116221.759432,
+            "dbms": 1796823492933.973,
+            "offsetLow": 1796823376711.2134,
+            "offsetHigh": 1796823376713.562
+          },
+          "clockStable": true
+        },
+        {
+          "index": 4,
+          "user_id": 594,
+          "expected_seconds": 4,
+          "leaderboard_size": 104,
+          "t_request": 117098.081916,
+          "t_notify": 117107.568597,
+          "t_sse": 117223.05582,
+          "upper_ms": 124.97390399999858,
+          "lower_ms": 115.48722299998917,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 123.788818359375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 617,
+            "precommit_epoch_ms": 1796823493813.124
+          },
+          "calibrationBefore": {
+            "before": 117097.269089,
+            "after": 117098.079351,
+            "dbms": 1796823493810.126,
+            "offsetLow": 1796823376711.0466,
+            "offsetHigh": 1796823376713.857
+          },
+          "calibrationAfter": {
+            "before": 117224.226184,
+            "after": 117224.613406,
+            "dbms": 1796823493936.774,
+            "offsetLow": 1796823376711.1604,
+            "offsetHigh": 1796823376713.5479
+          },
+          "clockStable": true
+        },
+        {
+          "index": 5,
+          "user_id": 595,
+          "expected_seconds": 5,
+          "leaderboard_size": 105,
+          "t_request": 118099.417339,
+          "t_notify": 118108.915891,
+          "t_sse": 118222.154662,
+          "upper_ms": 122.73732299999392,
+          "lower_ms": 113.23877100000391,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 123.035888671875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 618,
+            "precommit_epoch_ms": 1796823494812.863
+          },
+          "calibrationBefore": {
+            "before": 118098.745689,
+            "after": 118099.413962,
+            "dbms": 1796823494811.49,
+            "offsetLow": 1796823376711.076,
+            "offsetHigh": 1796823376713.7444
+          },
+          "calibrationAfter": {
+            "before": 118224.4374,
+            "after": 118224.78622,
+            "dbms": 1796823494937.002,
+            "offsetLow": 1796823376711.2158,
+            "offsetHigh": 1796823376713.5645
+          },
+          "clockStable": true
+        },
+        {
+          "index": 6,
+          "user_id": 596,
+          "expected_seconds": 6,
+          "leaderboard_size": 106,
+          "t_request": 119100.272633,
+          "t_notify": 119101.866788,
+          "t_sse": 119215.023113,
+          "upper_ms": 114.75048000000243,
+          "lower_ms": 113.15632500000356,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 115.037353515625,
+          "marker": {
+            "quiz": 89,
+            "attempt": 619,
+            "precommit_epoch_ms": 1796823495813.654
+          },
+          "calibrationBefore": {
+            "before": 119099.753822,
+            "after": 119100.269808,
+            "dbms": 1796823495812.422,
+            "offsetLow": 1796823376711.1523,
+            "offsetHigh": 1796823376713.6682
+          },
+          "calibrationAfter": {
+            "before": 119215.118303,
+            "after": 119215.507299,
+            "dbms": 1796823495927.704,
+            "offsetLow": 1796823376711.1968,
+            "offsetHigh": 1796823376713.5857
+          },
+          "clockStable": true
+        },
+        {
+          "index": 7,
+          "user_id": 597,
+          "expected_seconds": 7,
+          "leaderboard_size": 107,
+          "t_request": 120100.882433,
+          "t_notify": 120110.693768,
+          "t_sse": 120227.293905,
+          "upper_ms": 126.4114719999925,
+          "lower_ms": 116.60013700000127,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 126.43798828125,
+          "marker": {
+            "quiz": 89,
+            "attempt": 620,
+            "precommit_epoch_ms": 1796823496814.57
+          },
+          "calibrationBefore": {
+            "before": 120100.307816,
+            "after": 120100.880158,
+            "dbms": 1796823496813.022,
+            "offsetLow": 1796823376711.1418,
+            "offsetHigh": 1796823376713.714
+          },
+          "calibrationAfter": {
+            "before": 120229.463138,
+            "after": 120229.80297,
+            "dbms": 1796823496942.017,
+            "offsetLow": 1796823376711.214,
+            "offsetHigh": 1796823376713.554
+          },
+          "clockStable": true
+        },
+        {
+          "index": 8,
+          "user_id": 598,
+          "expected_seconds": 8,
+          "leaderboard_size": 108,
+          "t_request": 121102.115722,
+          "t_notify": 121111.774378,
+          "t_sse": 121225.860442,
+          "upper_ms": 123.74472000000242,
+          "lower_ms": 114.0860640000028,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 123.77294921875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 621,
+            "precommit_epoch_ms": 1796823497815.799
+          },
+          "calibrationBefore": {
+            "before": 121101.468368,
+            "after": 121102.113037,
+            "dbms": 1796823497814.18,
+            "offsetLow": 1796823376711.067,
+            "offsetHigh": 1796823376713.7117
+          },
+          "calibrationAfter": {
+            "before": 121228.009957,
+            "after": 121228.530401,
+            "dbms": 1796823497940.641,
+            "offsetLow": 1796823376711.1106,
+            "offsetHigh": 1796823376713.631
+          },
+          "clockStable": true
+        },
+        {
+          "index": 9,
+          "user_id": 599,
+          "expected_seconds": 9,
+          "leaderboard_size": 109,
+          "t_request": 122103.424454,
+          "t_notify": 122105.566625,
+          "t_sse": 122222.098434,
+          "upper_ms": 118.6739799999923,
+          "lower_ms": 116.53180899999279,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.8876953125,
+          "marker": {
+            "quiz": 89,
+            "attempt": 622,
+            "precommit_epoch_ms": 1796823498816.879
+          },
+          "calibrationBefore": {
+            "before": 122102.642846,
+            "after": 122103.41694,
+            "dbms": 1796823498815.311,
+            "offsetLow": 1796823376710.894,
+            "offsetHigh": 1796823376713.6682
+          },
+          "calibrationAfter": {
+            "before": 122223.244111,
+            "after": 122223.598421,
+            "dbms": 1796823498935.806,
+            "offsetLow": 1796823376711.2075,
+            "offsetHigh": 1796823376713.5618
+          },
+          "clockStable": true
+        },
+        {
+          "index": 10,
+          "user_id": 600,
+          "expected_seconds": 10,
+          "leaderboard_size": 110,
+          "t_request": 123104.881466,
+          "t_notify": 123114.466995,
+          "t_sse": 123228.717129,
+          "upper_ms": 123.83566299999075,
+          "lower_ms": 114.25013400000171,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 124.1552734375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 623,
+            "precommit_epoch_ms": 1796823499818.237
+          },
+          "calibrationBefore": {
+            "before": 123104.367595,
+            "after": 123104.878751,
+            "dbms": 1796823499817.043,
+            "offsetLow": 1796823376711.1643,
+            "offsetHigh": 1796823376713.6753
+          },
+          "calibrationAfter": {
+            "before": 123228.813862,
+            "after": 123229.135961,
+            "dbms": 1796823499941.365,
+            "offsetLow": 1796823376711.229,
+            "offsetHigh": 1796823376713.551
+          },
+          "clockStable": true
+        },
+        {
+          "index": 11,
+          "user_id": 601,
+          "expected_seconds": 11,
+          "leaderboard_size": 111,
+          "t_request": 124116.874304,
+          "t_notify": 124118.589768,
+          "t_sse": 124233.173192,
+          "upper_ms": 116.29888800000481,
+          "lower_ms": 114.58342399999674,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 116.538818359375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 624,
+            "precommit_epoch_ms": 1796823500830.364
+          },
+          "calibrationBefore": {
+            "before": 124116.252118,
+            "after": 124116.870246,
+            "dbms": 1796823500828.982,
+            "offsetLow": 1796823376711.1116,
+            "offsetHigh": 1796823376713.7297
+          },
+          "calibrationAfter": {
+            "before": 124235.342966,
+            "after": 124235.713787,
+            "dbms": 1796823500947.915,
+            "offsetLow": 1796823376711.2012,
+            "offsetHigh": 1796823376713.572
+          },
+          "clockStable": true
+        },
+        {
+          "index": 12,
+          "user_id": 602,
+          "expected_seconds": 12,
+          "leaderboard_size": 112,
+          "t_request": 125118.28029,
+          "t_notify": 125128.011573,
+          "t_sse": 125243.846975,
+          "upper_ms": 125.56668499999796,
+          "lower_ms": 115.83540199999698,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 125.480224609375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 625,
+            "precommit_epoch_ms": 1796823501831.987
+          },
+          "calibrationBefore": {
+            "before": 125117.819469,
+            "after": 125118.277274,
+            "dbms": 1796823501830.44,
+            "offsetLow": 1796823376711.1626,
+            "offsetHigh": 1796823376713.6204
+          },
+          "calibrationAfter": {
+            "before": 125246.010076,
+            "after": 125246.365178,
+            "dbms": 1796823501958.572,
+            "offsetLow": 1796823376711.2068,
+            "offsetHigh": 1796823376713.562
+          },
+          "clockStable": true
+        },
+        {
+          "index": 13,
+          "user_id": 603,
+          "expected_seconds": 13,
+          "leaderboard_size": 113,
+          "t_request": 126118.063968,
+          "t_notify": 126127.805371,
+          "t_sse": 126241.798388,
+          "upper_ms": 123.7344199999934,
+          "lower_ms": 113.99301700000069,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 123.9013671875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 626,
+            "precommit_epoch_ms": 1796823502831.522
+          },
+          "calibrationBefore": {
+            "before": 126117.612034,
+            "after": 126118.061474,
+            "dbms": 1796823502830.237,
+            "offsetLow": 1796823376711.1755,
+            "offsetHigh": 1796823376713.625
+          },
+          "calibrationAfter": {
+            "before": 126242.948914,
+            "after": 126243.290771,
+            "dbms": 1796823502955.508,
+            "offsetLow": 1796823376711.2173,
+            "offsetHigh": 1796823376713.559
+          },
+          "clockStable": true
+        },
+        {
+          "index": 14,
+          "user_id": 604,
+          "expected_seconds": 14,
+          "leaderboard_size": 114,
+          "t_request": 127119.676465,
+          "t_notify": 127121.731722,
+          "t_sse": 127235.474466,
+          "upper_ms": 115.79800100000284,
+          "lower_ms": 113.74274400000286,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 115.772705078125,
+          "marker": {
+            "quiz": 89,
+            "attempt": 627,
+            "precommit_epoch_ms": 1796823503833.444
+          },
+          "calibrationBefore": {
+            "before": 127118.947527,
+            "after": 127119.672949,
+            "dbms": 1796823503831.69,
+            "offsetLow": 1796823376711.017,
+            "offsetHigh": 1796823376713.7424
+          },
+          "calibrationAfter": {
+            "before": 127235.58738,
+            "after": 127236.189439,
+            "dbms": 1796823503948.133,
+            "offsetLow": 1796823376710.9436,
+            "offsetHigh": 1796823376713.5457
+          },
+          "clockStable": true
+        },
+        {
+          "index": 15,
+          "user_id": 605,
+          "expected_seconds": 15,
+          "leaderboard_size": 115,
+          "t_request": 128120.867115,
+          "t_notify": 128130.517345,
+          "t_sse": 128243.61017,
+          "upper_ms": 122.743054999999,
+          "lower_ms": 113.09282499999972,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 123.064697265625,
+          "marker": {
+            "quiz": 89,
+            "attempt": 628,
+            "precommit_epoch_ms": 1796823504834.212
+          },
+          "calibrationBefore": {
+            "before": 128120.367329,
+            "after": 128120.86454,
+            "dbms": 1796823504833.034,
+            "offsetLow": 1796823376711.1694,
+            "offsetHigh": 1796823376713.6665
+          },
+          "calibrationAfter": {
+            "before": 128244.784721,
+            "after": 128245.119995,
+            "dbms": 1796823504957.334,
+            "offsetLow": 1796823376711.214,
+            "offsetHigh": 1796823376713.5493
+          },
+          "clockStable": true
+        },
+        {
+          "index": 16,
+          "user_id": 606,
+          "expected_seconds": 16,
+          "leaderboard_size": 116,
+          "t_request": 129121.373149,
+          "t_notify": 129123.0871,
+          "t_sse": 129237.111748,
+          "upper_ms": 115.73859899998934,
+          "lower_ms": 114.02464799999143,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 115.922607421875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 629,
+            "precommit_epoch_ms": 1796823505834.928
+          },
+          "calibrationBefore": {
+            "before": 129120.76024,
+            "after": 129121.370514,
+            "dbms": 1796823505833.499,
+            "offsetLow": 1796823376711.1284,
+            "offsetHigh": 1796823376713.7388
+          },
+          "calibrationAfter": {
+            "before": 129238.267484,
+            "after": 129238.610142,
+            "dbms": 1796823505950.818,
+            "offsetLow": 1796823376711.208,
+            "offsetHigh": 1796823376713.5505
+          },
+          "clockStable": true
+        },
+        {
+          "index": 17,
+          "user_id": 607,
+          "expected_seconds": 17,
+          "leaderboard_size": 117,
+          "t_request": 130122.336388,
+          "t_notify": 130132.037655,
+          "t_sse": 130247.183753,
+          "upper_ms": 124.84736500000872,
+          "lower_ms": 115.14609800001199,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 125.150634765625,
+          "marker": {
+            "quiz": 89,
+            "attempt": 630,
+            "precommit_epoch_ms": 1796823506835.701
+          },
+          "calibrationBefore": {
+            "before": 130121.830371,
+            "after": 130122.333633,
+            "dbms": 1796823506834.498,
+            "offsetLow": 1796823376711.1643,
+            "offsetHigh": 1796823376713.6677
+          },
+          "calibrationAfter": {
+            "before": 130249.353847,
+            "after": 130249.736551,
+            "dbms": 1796823506961.935,
+            "offsetLow": 1796823376711.1985,
+            "offsetHigh": 1796823376713.5813
+          },
+          "clockStable": true
+        },
+        {
+          "index": 18,
+          "user_id": 608,
+          "expected_seconds": 18,
+          "leaderboard_size": 118,
+          "t_request": 131124.394007,
+          "t_notify": 131133.96641,
+          "t_sse": 131252.468525,
+          "upper_ms": 128.07451800000854,
+          "lower_ms": 118.50211500001024,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 128.116943359375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 631,
+            "precommit_epoch_ms": 1796823507838.099
+          },
+          "calibrationBefore": {
+            "before": 131123.736284,
+            "after": 131124.390401,
+            "dbms": 1796823507836.484,
+            "offsetLow": 1796823376711.0935,
+            "offsetHigh": 1796823376713.7476
+          },
+          "calibrationAfter": {
+            "before": 131253.636294,
+            "after": 131254.014328,
+            "dbms": 1796823507966.212,
+            "offsetLow": 1796823376711.1975,
+            "offsetHigh": 1796823376713.5757
+          },
+          "clockStable": true
+        },
+        {
+          "index": 19,
+          "user_id": 609,
+          "expected_seconds": 19,
+          "leaderboard_size": 119,
+          "t_request": 132125.804773,
+          "t_notify": 132135.437269,
+          "t_sse": 132250.241852,
+          "upper_ms": 124.43707899999572,
+          "lower_ms": 114.80458300001919,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 124.4140625,
+          "marker": {
+            "quiz": 89,
+            "attempt": 632,
+            "precommit_epoch_ms": 1796823508839.538
+          },
+          "calibrationBefore": {
+            "before": 132125.117754,
+            "after": 132125.802158,
+            "dbms": 1796823508837.828,
+            "offsetLow": 1796823376711.0256,
+            "offsetHigh": 1796823376713.7102
+          },
+          "calibrationAfter": {
+            "before": 132252.460377,
+            "after": 132252.855454,
+            "dbms": 1796823508965.046,
+            "offsetLow": 1796823376711.1904,
+            "offsetHigh": 1796823376713.5854
+          },
+          "clockStable": true
+        },
+        {
+          "index": 20,
+          "user_id": 610,
+          "expected_seconds": 20,
+          "leaderboard_size": 120,
+          "t_request": 133126.754988,
+          "t_notify": 133129.063524,
+          "t_sse": 133243.155538,
+          "upper_ms": 116.4005499999912,
+          "lower_ms": 114.09201399999438,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 116.427001953125,
+          "marker": {
+            "quiz": 89,
+            "attempt": 633,
+            "precommit_epoch_ms": 1796823509840.384
+          },
+          "calibrationBefore": {
+            "before": 133126.259521,
+            "after": 133126.752603,
+            "dbms": 1796823509838.915,
+            "offsetLow": 1796823376711.1624,
+            "offsetHigh": 1796823376713.6555
+          },
+          "calibrationAfter": {
+            "before": 133245.337415,
+            "after": 133245.789189,
+            "dbms": 1796823509957.932,
+            "offsetLow": 1796823376711.1426,
+            "offsetHigh": 1796823376713.5945
+          },
+          "clockStable": true
+        },
+        {
+          "index": 21,
+          "user_id": 611,
+          "expected_seconds": 21,
+          "leaderboard_size": 121,
+          "t_request": 134127.494614,
+          "t_notify": 134137.265533,
+          "t_sse": 134251.402974,
+          "upper_ms": 123.90836000000127,
+          "lower_ms": 114.13744099999894,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 124.01318359375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 634,
+            "precommit_epoch_ms": 1796823510841.032
+          },
+          "calibrationBefore": {
+            "before": 134127.015789,
+            "after": 134127.491368,
+            "dbms": 1796823510839.658,
+            "offsetLow": 1796823376711.1665,
+            "offsetHigh": 1796823376713.642
+          },
+          "calibrationAfter": {
+            "before": 134253.582565,
+            "after": 134253.91806,
+            "dbms": 1796823510966.134,
+            "offsetLow": 1796823376711.216,
+            "offsetHigh": 1796823376713.5515
+          },
+          "clockStable": true
+        },
+        {
+          "index": 22,
+          "user_id": 612,
+          "expected_seconds": 22,
+          "leaderboard_size": 122,
+          "t_request": 135129.623609,
+          "t_notify": 135139.287976,
+          "t_sse": 135253.80801,
+          "upper_ms": 124.18440100000589,
+          "lower_ms": 114.52003400001558,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 124.388671875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 635,
+            "precommit_epoch_ms": 1796823511843.153
+          },
+          "calibrationBefore": {
+            "before": 135128.987346,
+            "after": 135129.615043,
+            "dbms": 1796823511841.721,
+            "offsetLow": 1796823376711.106,
+            "offsetHigh": 1796823376713.7336
+          },
+          "calibrationAfter": {
+            "before": 135254.985366,
+            "after": 135255.519968,
+            "dbms": 1796823511967.641,
+            "offsetLow": 1796823376711.121,
+            "offsetHigh": 1796823376713.6558
+          },
+          "clockStable": true
+        },
+        {
+          "index": 23,
+          "user_id": 613,
+          "expected_seconds": 23,
+          "leaderboard_size": 123,
+          "t_request": 136132.074472,
+          "t_notify": 136141.769216,
+          "t_sse": 136256.033056,
+          "upper_ms": 123.95858399997815,
+          "lower_ms": 114.26383999999962,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 124.048583984375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 636,
+            "precommit_epoch_ms": 1796823512845.639
+          },
+          "calibrationBefore": {
+            "before": 136131.567323,
+            "after": 136132.072067,
+            "dbms": 1796823512844.222,
+            "offsetLow": 1796823376711.15,
+            "offsetHigh": 1796823376713.6545
+          },
+          "calibrationAfter": {
+            "before": 136257.205403,
+            "after": 136257.530007,
+            "dbms": 1796823512969.751,
+            "offsetLow": 1796823376711.221,
+            "offsetHigh": 1796823376713.5457
+          },
+          "clockStable": true
+        },
+        {
+          "index": 24,
+          "user_id": 614,
+          "expected_seconds": 24,
+          "leaderboard_size": 124,
+          "t_request": 137133.428982,
+          "t_notify": 137143.062971,
+          "t_sse": 137256.939939,
+          "upper_ms": 123.51095699999132,
+          "lower_ms": 113.87696799999685,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 123.565673828125,
+          "marker": {
+            "quiz": 89,
+            "attempt": 637,
+            "precommit_epoch_ms": 1796823513847.067
+          },
+          "calibrationBefore": {
+            "before": 137132.847432,
+            "after": 137133.426437,
+            "dbms": 1796823513845.54,
+            "offsetLow": 1796823376711.1135,
+            "offsetHigh": 1796823376713.6926
+          },
+          "calibrationAfter": {
+            "before": 137258.123898,
+            "after": 137258.433313,
+            "dbms": 1796823513970.66,
+            "offsetLow": 1796823376711.2266,
+            "offsetHigh": 1796823376713.5361
+          },
+          "clockStable": true
+        },
+        {
+          "index": 25,
+          "user_id": 615,
+          "expected_seconds": 25,
+          "leaderboard_size": 125,
+          "t_request": 138134.221979,
+          "t_notify": 138143.70874,
+          "t_sse": 138261.417295,
+          "upper_ms": 127.19531599999755,
+          "lower_ms": 117.70855499999016,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 127.1005859375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 638,
+            "precommit_epoch_ms": 1796823514848.077
+          },
+          "calibrationBefore": {
+            "before": 138133.508831,
+            "after": 138134.217872,
+            "dbms": 1796823514846.269,
+            "offsetLow": 1796823376711.0513,
+            "offsetHigh": 1796823376713.7603
+          },
+          "calibrationAfter": {
+            "before": 138263.591797,
+            "after": 138263.991172,
+            "dbms": 1796823514976.187,
+            "offsetLow": 1796823376711.1958,
+            "offsetHigh": 1796823376713.5952
+          },
+          "clockStable": true
+        },
+        {
+          "index": 26,
+          "user_id": 616,
+          "expected_seconds": 26,
+          "leaderboard_size": 126,
+          "t_request": 139136.48099,
+          "t_notify": 139146.069984,
+          "t_sse": 139259.844749,
+          "upper_ms": 123.36375899999985,
+          "lower_ms": 113.77476500000921,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 123.359375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 639,
+            "precommit_epoch_ms": 1796823515850.225
+          },
+          "calibrationBefore": {
+            "before": 139135.75114,
+            "after": 139136.476922,
+            "dbms": 1796823515848.491,
+            "offsetLow": 1796823376711.0142,
+            "offsetHigh": 1796823376713.7397
+          },
+          "calibrationAfter": {
+            "before": 139262.005064,
+            "after": 139262.37816,
+            "dbms": 1796823515974.573,
+            "offsetLow": 1796823376711.1948,
+            "offsetHigh": 1796823376713.5679
+          },
+          "clockStable": true
+        },
+        {
+          "index": 27,
+          "user_id": 617,
+          "expected_seconds": 27,
+          "leaderboard_size": 127,
+          "t_request": 140138.291252,
+          "t_notify": 140148.025721,
+          "t_sse": 140258.547184,
+          "upper_ms": 120.25593200000003,
+          "lower_ms": 110.52146299998276,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.64111328125,
+          "marker": {
+            "quiz": 89,
+            "attempt": 640,
+            "precommit_epoch_ms": 1796823516851.55
+          },
+          "calibrationBefore": {
+            "before": 140137.824068,
+            "after": 140138.289388,
+            "dbms": 1796823516850.468,
+            "offsetLow": 1796823376711.1787,
+            "offsetHigh": 1796823376713.644
+          },
+          "calibrationAfter": {
+            "before": 140258.620683,
+            "after": 140258.918806,
+            "dbms": 1796823516971.151,
+            "offsetLow": 1796823376711.2322,
+            "offsetHigh": 1796823376713.5303
+          },
+          "clockStable": true
+        },
+        {
+          "index": 28,
+          "user_id": 618,
+          "expected_seconds": 28,
+          "leaderboard_size": 128,
+          "t_request": 141139.547306,
+          "t_notify": 141149.379821,
+          "t_sse": 141260.284317,
+          "upper_ms": 120.73701100001927,
+          "lower_ms": 110.90449600000284,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 121.0498046875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 641,
+            "precommit_epoch_ms": 1796823517852.861
+          },
+          "calibrationBefore": {
+            "before": 141139.111672,
+            "after": 141139.537938,
+            "dbms": 1796823517851.738,
+            "offsetLow": 1796823376711.2002,
+            "offsetHigh": 1796823376713.6265
+          },
+          "calibrationAfter": {
+            "before": 141261.44913,
+            "after": 141261.826844,
+            "dbms": 1796823517974.04,
+            "offsetLow": 1796823376711.2131,
+            "offsetHigh": 1796823376713.5908
+          },
+          "clockStable": true
+        },
+        {
+          "index": 29,
+          "user_id": 619,
+          "expected_seconds": 29,
+          "leaderboard_size": 129,
+          "t_request": 142140.688472,
+          "t_notify": 142150.348781,
+          "t_sse": 142264.031853,
+          "upper_ms": 123.34338099998422,
+          "lower_ms": 113.68307199998526,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 123.52685546875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 642,
+            "precommit_epoch_ms": 1796823518854.176
+          },
+          "calibrationBefore": {
+            "before": 142140.125908,
+            "after": 142140.686088,
+            "dbms": 1796823518852.797,
+            "offsetLow": 1796823376711.111,
+            "offsetHigh": 1796823376713.6711
+          },
+          "calibrationAfter": {
+            "before": 142265.192899,
+            "after": 142265.528343,
+            "dbms": 1796823518977.743,
+            "offsetLow": 1796823376711.2146,
+            "offsetHigh": 1796823376713.55
+          },
+          "clockStable": true
+        },
+        {
+          "index": 30,
+          "user_id": 620,
+          "expected_seconds": 30,
+          "leaderboard_size": 130,
+          "t_request": 143142.666131,
+          "t_notify": 143144.019871,
+          "t_sse": 143258.36233,
+          "upper_ms": 115.69619899999816,
+          "lower_ms": 114.34245900000678,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 116.1337890625,
+          "marker": {
+            "quiz": 89,
+            "attempt": 643,
+            "precommit_epoch_ms": 1796823519855.887
+          },
+          "calibrationBefore": {
+            "before": 143142.163491,
+            "after": 143142.663877,
+            "dbms": 1796823519854.822,
+            "offsetLow": 1796823376711.1582,
+            "offsetHigh": 1796823376713.6584
+          },
+          "calibrationAfter": {
+            "before": 143258.458141,
+            "after": 143258.821007,
+            "dbms": 1796823519971.02,
+            "offsetLow": 1796823376711.199,
+            "offsetHigh": 1796823376713.5618
+          },
+          "clockStable": true
+        },
+        {
+          "index": 31,
+          "user_id": 621,
+          "expected_seconds": 31,
+          "leaderboard_size": 131,
+          "t_request": 144143.285351,
+          "t_notify": 144153.103398,
+          "t_sse": 144268.974507,
+          "upper_ms": 125.68915600000764,
+          "lower_ms": 115.8711089999997,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 125.85693359375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 644,
+            "precommit_epoch_ms": 1796823520856.755
+          },
+          "calibrationBefore": {
+            "before": 144142.796887,
+            "after": 144143.283066,
+            "dbms": 1796823520855.434,
+            "offsetLow": 1796823376711.1511,
+            "offsetHigh": 1796823376713.6372
+          },
+          "calibrationAfter": {
+            "before": 144270.136124,
+            "after": 144270.451831,
+            "dbms": 1796823520982.673,
+            "offsetLow": 1796823376711.2212,
+            "offsetHigh": 1796823376713.5369
+          },
+          "clockStable": true
+        },
+        {
+          "index": 32,
+          "user_id": 622,
+          "expected_seconds": 32,
+          "leaderboard_size": 132,
+          "t_request": 145143.667462,
+          "t_notify": 145153.315949,
+          "t_sse": 145264.087414,
+          "upper_ms": 120.41995199999656,
+          "lower_ms": 110.77146499999799,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 120.61572265625,
+          "marker": {
+            "quiz": 89,
+            "attempt": 645,
+            "precommit_epoch_ms": 1796823521857.171
+          },
+          "calibrationBefore": {
+            "before": 145143.071896,
+            "after": 145143.664977,
+            "dbms": 1796823521855.771,
+            "offsetLow": 1796823376711.106,
+            "offsetHigh": 1796823376713.6992
+          },
+          "calibrationAfter": {
+            "before": 145265.268698,
+            "after": 145265.573374,
+            "dbms": 1796823521977.798,
+            "offsetLow": 1796823376711.2246,
+            "offsetHigh": 1796823376713.5293
+          },
+          "clockStable": true
+        },
+        {
+          "index": 33,
+          "user_id": 623,
+          "expected_seconds": 33,
+          "leaderboard_size": 133,
+          "t_request": 146145.404927,
+          "t_notify": 146155.148814,
+          "t_sse": 146266.476872,
+          "upper_ms": 121.07194500000332,
+          "lower_ms": 111.3280580000137,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 121.3662109375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 646,
+            "precommit_epoch_ms": 1796823522858.747
+          },
+          "calibrationBefore": {
+            "before": 146144.943534,
+            "after": 146145.402232,
+            "dbms": 1796823522857.58,
+            "offsetLow": 1796823376711.1777,
+            "offsetHigh": 1796823376713.6365
+          },
+          "calibrationAfter": {
+            "before": 146266.564347,
+            "after": 146266.844828,
+            "dbms": 1796823522979.089,
+            "offsetLow": 1796823376711.2444,
+            "offsetHigh": 1796823376713.5247
+          },
+          "clockStable": true
+        },
+        {
+          "index": 34,
+          "user_id": 624,
+          "expected_seconds": 34,
+          "leaderboard_size": 134,
+          "t_request": 147146.600126,
+          "t_notify": 147156.419596,
+          "t_sse": 147272.380094,
+          "upper_ms": 125.779967999988,
+          "lower_ms": 115.96049800000037,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 125.811279296875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 647,
+            "precommit_epoch_ms": 1796823523860.225
+          },
+          "calibrationBefore": {
+            "before": 147146.098637,
+            "after": 147146.597441,
+            "dbms": 1796823523858.755,
+            "offsetLow": 1796823376711.1575,
+            "offsetHigh": 1796823376713.6562
+          },
+          "calibrationAfter": {
+            "before": 147274.55602,
+            "after": 147274.892967,
+            "dbms": 1796823523987.107,
+            "offsetLow": 1796823376711.2139,
+            "offsetHigh": 1796823376713.551
+          },
+          "clockStable": true
+        },
+        {
+          "index": 35,
+          "user_id": 625,
+          "expected_seconds": 35,
+          "leaderboard_size": 135,
+          "t_request": 148148.085334,
+          "t_notify": 148156.318594,
+          "t_sse": 148272.200324,
+          "upper_ms": 124.11499000000185,
+          "lower_ms": 115.8817299999937,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 124.35546875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 648,
+            "precommit_epoch_ms": 1796823524861.506
+          },
+          "calibrationBefore": {
+            "before": 148147.567885,
+            "after": 148148.081396,
+            "dbms": 1796823524860.229,
+            "offsetLow": 1796823376711.1477,
+            "offsetHigh": 1796823376713.6611
+          },
+          "calibrationAfter": {
+            "before": 148274.399473,
+            "after": 148274.787456,
+            "dbms": 1796823524986.993,
+            "offsetLow": 1796823376711.2056,
+            "offsetHigh": 1796823376713.5935
+          },
+          "clockStable": true
+        },
+        {
+          "index": 36,
+          "user_id": 626,
+          "expected_seconds": 36,
+          "leaderboard_size": 136,
+          "t_request": 149149.67583,
+          "t_notify": 149151.10891,
+          "t_sse": 149267.079218,
+          "upper_ms": 117.40338800000609,
+          "lower_ms": 115.97030799998902,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 117.78857421875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 649,
+            "precommit_epoch_ms": 1796823525862.956
+          },
+          "calibrationBefore": {
+            "before": 149149.143484,
+            "after": 149149.672805,
+            "dbms": 1796823525861.809,
+            "offsetLow": 1796823376711.1362,
+            "offsetHigh": 1796823376713.6655
+          },
+          "calibrationAfter": {
+            "before": 149267.715421,
+            "after": 149268.118604,
+            "dbms": 1796823525980.312,
+            "offsetLow": 1796823376711.1934,
+            "offsetHigh": 1796823376713.5967
+          },
+          "clockStable": true
+        },
+        {
+          "index": 37,
+          "user_id": 627,
+          "expected_seconds": 37,
+          "leaderboard_size": 137,
+          "t_request": 150150.644271,
+          "t_notify": 150160.497906,
+          "t_sse": 150276.251844,
+          "upper_ms": 125.60757300001569,
+          "lower_ms": 115.75393800000893,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 125.759521484375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 650,
+            "precommit_epoch_ms": 1796823526864.127
+          },
+          "calibrationBefore": {
+            "before": 150150.172399,
+            "after": 150150.641436,
+            "dbms": 1796823526862.807,
+            "offsetLow": 1796823376711.1655,
+            "offsetHigh": 1796823376713.6345
+          },
+          "calibrationAfter": {
+            "before": 150278.41775,
+            "after": 150278.763994,
+            "dbms": 1796823526990.976,
+            "offsetLow": 1796823376711.2122,
+            "offsetHigh": 1796823376713.5583
+          },
+          "clockStable": true
+        },
+        {
+          "index": 38,
+          "user_id": 628,
+          "expected_seconds": 38,
+          "leaderboard_size": 138,
+          "t_request": 151151.674038,
+          "t_notify": 151161.360516,
+          "t_sse": 151277.733786,
+          "upper_ms": 126.05974799999967,
+          "lower_ms": 116.37327000001096,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 126.241455078125,
+          "marker": {
+            "quiz": 89,
+            "attempt": 651,
+            "precommit_epoch_ms": 1796823527865.169
+          },
+          "calibrationBefore": {
+            "before": 151151.132594,
+            "after": 151151.671814,
+            "dbms": 1796823527863.809,
+            "offsetLow": 1796823376711.1372,
+            "offsetHigh": 1796823376713.6765
+          },
+          "calibrationAfter": {
+            "before": 151278.901233,
+            "after": 151279.213824,
+            "dbms": 1796823527991.433,
+            "offsetLow": 1796823376711.2192,
+            "offsetHigh": 1796823376713.532
+          },
+          "clockStable": true
+        },
+        {
+          "index": 39,
+          "user_id": 629,
+          "expected_seconds": 39,
+          "leaderboard_size": 139,
+          "t_request": 152153.353483,
+          "t_notify": 152154.807884,
+          "t_sse": 152272.117043,
+          "upper_ms": 118.76355999999214,
+          "lower_ms": 117.30915899999673,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 119.161865234375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 652,
+            "precommit_epoch_ms": 1796823528866.68
+          },
+          "calibrationBefore": {
+            "before": 152152.73308,
+            "after": 152153.349496,
+            "dbms": 1796823528865.458,
+            "offsetLow": 1796823376711.1084,
+            "offsetHigh": 1796823376713.7249
+          },
+          "calibrationAfter": {
+            "before": 152273.932035,
+            "after": 152274.332312,
+            "dbms": 1796823528986.516,
+            "offsetLow": 1796823376711.1838,
+            "offsetHigh": 1796823376713.584
+          },
+          "clockStable": true
+        },
+        {
+          "index": 40,
+          "user_id": 630,
+          "expected_seconds": 40,
+          "leaderboard_size": 140,
+          "t_request": 153155.485054,
+          "t_notify": 153165.256333,
+          "t_sse": 153280.376582,
+          "upper_ms": 124.89152800000738,
+          "lower_ms": 115.1202489999996,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 125.24658203125,
+          "marker": {
+            "quiz": 89,
+            "attempt": 653,
+            "precommit_epoch_ms": 1796823529868.767
+          },
+          "calibrationBefore": {
+            "before": 153155.020645,
+            "after": 153155.482799,
+            "dbms": 1796823529867.658,
+            "offsetLow": 1796823376711.175,
+            "offsetHigh": 1796823376713.6372
+          },
+          "calibrationAfter": {
+            "before": 153280.493022,
+            "after": 153280.841962,
+            "dbms": 1796823529993.06,
+            "offsetLow": 1796823376711.218,
+            "offsetHigh": 1796823376713.5671
+          },
+          "clockStable": true
+        },
+        {
+          "index": 41,
+          "user_id": 631,
+          "expected_seconds": 41,
+          "leaderboard_size": 141,
+          "t_request": 154156.562831,
+          "t_notify": 154166.33915,
+          "t_sse": 154277.757448,
+          "upper_ms": 121.19461700000102,
+          "lower_ms": 111.41829799997504,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 121.614501953125,
+          "marker": {
+            "quiz": 89,
+            "attempt": 654,
+            "precommit_epoch_ms": 1796823530869.766
+          },
+          "calibrationBefore": {
+            "before": 154156.11803,
+            "after": 154156.560286,
+            "dbms": 1796823530868.741,
+            "offsetLow": 1796823376711.1807,
+            "offsetHigh": 1796823376713.623
+          },
+          "calibrationAfter": {
+            "before": 154278.896272,
+            "after": 154279.137087,
+            "dbms": 1796823530991.395,
+            "offsetLow": 1796823376711.2578,
+            "offsetHigh": 1796823376713.4988
+          },
+          "clockStable": true
+        },
+        {
+          "index": 42,
+          "user_id": 632,
+          "expected_seconds": 42,
+          "leaderboard_size": 142,
+          "t_request": 155158.308572,
+          "t_notify": 155167.922674,
+          "t_sse": 155285.19324,
+          "upper_ms": 126.88466799998423,
+          "lower_ms": 117.27056599999196,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 127.142822265625,
+          "marker": {
+            "quiz": 89,
+            "attempt": 655,
+            "precommit_epoch_ms": 1796823531871.784
+          },
+          "calibrationBefore": {
+            "before": 155157.644536,
+            "after": 155158.305987,
+            "dbms": 1796823531870.378,
+            "offsetLow": 1796823376711.072,
+            "offsetHigh": 1796823376713.7334
+          },
+          "calibrationAfter": {
+            "before": 155286.910507,
+            "after": 155287.274285,
+            "dbms": 1796823531999.482,
+            "offsetLow": 1796823376711.2078,
+            "offsetHigh": 1796823376713.5715
+          },
+          "clockStable": true
+        },
+        {
+          "index": 43,
+          "user_id": 633,
+          "expected_seconds": 43,
+          "leaderboard_size": 143,
+          "t_request": 156161.678785,
+          "t_notify": 156171.359724,
+          "t_sse": 156289.681528,
+          "upper_ms": 128.00274299999,
+          "lower_ms": 118.32180399997742,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 128.363037109375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 656,
+            "precommit_epoch_ms": 1796823532875.089
+          },
+          "calibrationBefore": {
+            "before": 156160.98333,
+            "after": 156161.674658,
+            "dbms": 1796823532873.754,
+            "offsetLow": 1796823376711.0793,
+            "offsetHigh": 1796823376713.7705
+          },
+          "calibrationAfter": {
+            "before": 156291.850449,
+            "after": 156292.215049,
+            "dbms": 1796823533004.409,
+            "offsetLow": 1796823376711.1938,
+            "offsetHigh": 1796823376713.5586
+          },
+          "clockStable": true
+        },
+        {
+          "index": 44,
+          "user_id": 634,
+          "expected_seconds": 44,
+          "leaderboard_size": 144,
+          "t_request": 157163.290022,
+          "t_notify": 157164.897472,
+          "t_sse": 157281.350442,
+          "upper_ms": 118.06041999999434,
+          "lower_ms": 116.4529699999839,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 118.32763671875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 657,
+            "precommit_epoch_ms": 1796823533876.719
+          },
+          "calibrationBefore": {
+            "before": 157162.720635,
+            "after": 157163.287577,
+            "dbms": 1796823533875.417,
+            "offsetLow": 1796823376711.1294,
+            "offsetHigh": 1796823376713.6963
+          },
+          "calibrationAfter": {
+            "before": 157283.526186,
+            "after": 157283.842665,
+            "dbms": 1796823533996.072,
+            "offsetLow": 1796823376711.2292,
+            "offsetHigh": 1796823376713.546
+          },
+          "clockStable": true
+        },
+        {
+          "index": 45,
+          "user_id": 635,
+          "expected_seconds": 45,
+          "leaderboard_size": 145,
+          "t_request": 158165.809567,
+          "t_notify": 158175.454326,
+          "t_sse": 158294.397195,
+          "upper_ms": 128.5876280000084,
+          "lower_ms": 118.94286899999133,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 128.615966796875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 658,
+            "precommit_epoch_ms": 1796823534879.488
+          },
+          "calibrationBefore": {
+            "before": 158165.164386,
+            "after": 158165.805108,
+            "dbms": 1796823534877.871,
+            "offsetLow": 1796823376711.066,
+            "offsetHigh": 1796823376713.7068
+          },
+          "calibrationAfter": {
+            "before": 158295.079295,
+            "after": 158295.396505,
+            "dbms": 1796823535007.622,
+            "offsetLow": 1796823376711.2256,
+            "offsetHigh": 1796823376713.5427
+          },
+          "clockStable": true
+        },
+        {
+          "index": 46,
+          "user_id": 636,
+          "expected_seconds": 46,
+          "leaderboard_size": 146,
+          "t_request": 159167.344279,
+          "t_notify": 159176.886996,
+          "t_sse": 159294.149897,
+          "upper_ms": 126.80561799998395,
+          "lower_ms": 117.26290100000915,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 127.189453125,
+          "marker": {
+            "quiz": 89,
+            "attempt": 659,
+            "precommit_epoch_ms": 1796823535880.675
+          },
+          "calibrationBefore": {
+            "before": 159166.712474,
+            "after": 159167.341494,
+            "dbms": 1796823535879.427,
+            "offsetLow": 1796823376711.0854,
+            "offsetHigh": 1796823376713.7146
+          },
+          "calibrationAfter": {
+            "before": 159294.273962,
+            "after": 159294.599437,
+            "dbms": 1796823536006.815,
+            "offsetLow": 1796823376711.2156,
+            "offsetHigh": 1796823376713.541
+          },
+          "clockStable": true
+        },
+        {
+          "index": 47,
+          "user_id": 637,
+          "expected_seconds": 47,
+          "leaderboard_size": 147,
+          "t_request": 160169.721284,
+          "t_notify": 160179.500167,
+          "t_sse": 160296.986271,
+          "upper_ms": 127.2649870000023,
+          "lower_ms": 117.48610400001053,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 127.167724609375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 660,
+            "precommit_epoch_ms": 1796823536883.51
+          },
+          "calibrationBefore": {
+            "before": 160169.144503,
+            "after": 160169.717457,
+            "dbms": 1796823536881.836,
+            "offsetLow": 1796823376711.1184,
+            "offsetHigh": 1796823376713.6914
+          },
+          "calibrationAfter": {
+            "before": 160298.155773,
+            "after": 160298.49294,
+            "dbms": 1796823537010.71,
+            "offsetLow": 1796823376711.217,
+            "offsetHigh": 1796823376713.5542
+          },
+          "clockStable": true
+        },
+        {
+          "index": 48,
+          "user_id": 638,
+          "expected_seconds": 47,
+          "leaderboard_size": 148,
+          "t_request": 161170.433771,
+          "t_notify": 161180.211372,
+          "t_sse": 161298.95269,
+          "upper_ms": 128.51891899999464,
+          "lower_ms": 118.74131800001487,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 128.670654296875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 661,
+            "precommit_epoch_ms": 1796823537883.94
+          },
+          "calibrationBefore": {
+            "before": 161169.939947,
+            "after": 161170.431547,
+            "dbms": 1796823537882.598,
+            "offsetLow": 1796823376711.1663,
+            "offsetHigh": 1796823376713.658
+          },
+          "calibrationAfter": {
+            "before": 161299.746621,
+            "after": 161300.123724,
+            "dbms": 1796823538012.321,
+            "offsetLow": 1796823376711.1973,
+            "offsetHigh": 1796823376713.5745
+          },
+          "clockStable": true
+        },
+        {
+          "index": 49,
+          "user_id": 639,
+          "expected_seconds": 48,
+          "leaderboard_size": 149,
+          "t_request": 162171.901316,
+          "t_notify": 162181.629965,
+          "t_sse": 162297.883938,
+          "upper_ms": 125.98262200001045,
+          "lower_ms": 116.2539730000135,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 126.25537109375,
+          "marker": {
+            "quiz": 89,
+            "attempt": 662,
+            "precommit_epoch_ms": 1796823538885.318
+          },
+          "calibrationBefore": {
+            "before": 162171.349573,
+            "after": 162171.897409,
+            "dbms": 1796823538884.039,
+            "offsetLow": 1796823376711.1416,
+            "offsetHigh": 1796823376713.6895
+          },
+          "calibrationAfter": {
+            "before": 162300.070364,
+            "after": 162300.423081,
+            "dbms": 1796823539012.631,
+            "offsetLow": 1796823376711.208,
+            "offsetHigh": 1796823376713.5608
+          },
+          "clockStable": true
+        },
+        {
+          "index": 50,
+          "user_id": 640,
+          "expected_seconds": 49,
+          "leaderboard_size": 150,
+          "t_request": 163173.793665,
+          "t_notify": 163183.404581,
+          "t_sse": 163300.789133,
+          "upper_ms": 126.99546800000826,
+          "lower_ms": 117.38455200000317,
+          "status": "PASS",
+          "missing": false,
+          "refined_upper_ms": 127.184326171875,
+          "marker": {
+            "quiz": 89,
+            "attempt": 663,
+            "precommit_epoch_ms": 1796823539887.318
+          },
+          "calibrationBefore": {
+            "before": 163173.14065,
+            "after": 163173.79106,
+            "dbms": 1796823539885.854,
+            "offsetLow": 1796823376711.063,
+            "offsetHigh": 1796823376713.7134
+          },
+          "calibrationAfter": {
+            "before": 163302.962383,
+            "after": 163303.302646,
+            "dbms": 1796823540015.513,
+            "offsetLow": 1796823376711.2102,
+            "offsetHigh": 1796823376713.5505
+          },
+          "clockStable": true
+        }
+      ],
+      "disconnected": false,
+      "initial_event_excluded": true,
+      "update_events": 50,
+      "duplicate_events": 0,
+      "coalesced_events": 0,
+      "upper": {
+        "n": 50,
+        "median": 123.90836000000127,
+        "p95": 128.07451800000854,
+        "max": 128.5876280000084,
+        "min": 114.75048000000243
+      },
+      "lower": {
+        "n": 50,
+        "median": 114.61804899999697,
+        "p95": 118.50211500001024,
+        "max": 118.94286899999133,
+        "min": 110.52146299998276
+      },
+      "status": "PASS"
+    }
+  ]
+}

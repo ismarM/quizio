@@ -1,0 +1,128 @@
+{
+  "run": "N7-Ismar-2026-12-09T12-44-56-133Z",
+  "source": "real non-loopback local interface; no forwarding headers",
+  "target": "http://192.168.0.43:18081",
+  "negativePassed": 10,
+  "negativeTotal": 10,
+  "positivePassed": 3,
+  "status": "PASS",
+  "tests": [
+    {
+      "name": "missing-signature",
+      "negative": true,
+      "http_status": 401,
+      "unchanged": true,
+      "before_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "after_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "pass": true
+    },
+    {
+      "name": "missing-timestamp",
+      "negative": true,
+      "http_status": 401,
+      "unchanged": true,
+      "before_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "after_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "pass": true
+    },
+    {
+      "name": "nonnumeric-timestamp",
+      "negative": true,
+      "http_status": 401,
+      "unchanged": true,
+      "before_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "after_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "pass": true
+    },
+    {
+      "name": "nonhex-signature",
+      "negative": true,
+      "http_status": 401,
+      "unchanged": true,
+      "before_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "after_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "pass": true
+    },
+    {
+      "name": "wrong-secret",
+      "negative": true,
+      "http_status": 401,
+      "unchanged": true,
+      "before_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "after_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "pass": true
+    },
+    {
+      "name": "changed-body",
+      "negative": true,
+      "http_status": 401,
+      "unchanged": true,
+      "before_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "after_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "pass": true
+    },
+    {
+      "name": "changed-query",
+      "negative": true,
+      "http_status": 401,
+      "unchanged": true,
+      "before_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "after_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "pass": true
+    },
+    {
+      "name": "changed-identity",
+      "negative": true,
+      "http_status": 401,
+      "unchanged": true,
+      "before_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "after_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "pass": true
+    },
+    {
+      "name": "past-12s",
+      "negative": true,
+      "http_status": 401,
+      "unchanged": true,
+      "before_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "after_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "pass": true
+    },
+    {
+      "name": "future-12s",
+      "negative": true,
+      "http_status": 401,
+      "unchanged": true,
+      "before_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "after_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "pass": true
+    },
+    {
+      "name": "valid",
+      "negative": false,
+      "http_status": 200,
+      "unchanged": false,
+      "before_hash": "46eb35e5e6d279c29af298c81b8318bd484b0ab772706064b41cdd055fa34b54",
+      "after_hash": "817e06a2451e873c8f89d7c58c1bfde909c8ffb33c219d3043f61b761c1459a4",
+      "pass": true
+    },
+    {
+      "name": "past-8s",
+      "negative": false,
+      "http_status": 200,
+      "unchanged": false,
+      "before_hash": "817e06a2451e873c8f89d7c58c1bfde909c8ffb33c219d3043f61b761c1459a4",
+      "after_hash": "0ad67364f6ecbe3a981f1b14acc96cc864175d7ca99af8064452a5e4ba5df987",
+      "pass": true
+    },
+    {
+      "name": "future-8s",
+      "negative": false,
+      "http_status": 200,
+      "unchanged": false,
+      "before_hash": "0ad67364f6ecbe3a981f1b14acc96cc864175d7ca99af8064452a5e4ba5df987",
+      "after_hash": "bdc67c0e1cd2c650f9d978055beba4a26558941739dedc017ad59f18f7ebfe2a",
+      "pass": true
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "run": "N7-Ismar-2026-12-09T13-36-17-220Z",
+  "status": "INVALID",
+  "reason": "ENOENT: no such file or directory, open '/home/ismarm/.t3/worktrees/quizio/t3-a78d3eac/ZK_NALOGE/ZK_naloga8/ismar/dokazila/TB2-2-summary.json'"
+}
