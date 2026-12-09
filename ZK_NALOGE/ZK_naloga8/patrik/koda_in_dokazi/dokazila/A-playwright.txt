@@ -1,0 +1,30 @@
+
+Running 9 tests using 1 worker
+
+REZULTAT F01/F05/F07 | kviz 2 v bazi: time_limit=300 s, vprasanji z vrednostma 2 in 3, pravilna odgovora shranjena
+REZULTAT U1/F04 | osnutek ni viden igralcu; po objavi (UI) igralec kviz vidi in ga lahko zacne
+REZULTAT F04 | UI: gumbov Unpublish=0, Locked onemogocen=true; API unpublish -> 200, publish_date=null, viden igralcu=0
+  ok 1 A-funkcionalnost.spec.ts:27:5 › U1 / F01 F04 F05 F07 – admin ustvari in objavi kviz (39.4s)
+REZULTAT F02 | naslov, casovna omejitev (420 s) in odgovor shranjeni za kviz 4
+  ok 2 A-funkcionalnost.spec.ts:78:5 › F02 – urejanje obstojecega kviza (13.9s)
+REZULTAT F06 | vprasanje z dvema slikovnima odgovoroma se igralcu prikaze kot 2 sliki (role=img)
+  ok 3 A-funkcionalnost.spec.ts:106:5 › F06 – slikovno primerjalno vprasanje (23.0s)
+AI odziv 200 {"questions":[{"title":"Koliko je 5 + 7?","points":2,"answers":[{"text":"10","isCorrect":false},{"text":"12","isCorrect":true},{"text":"13","isCorrect":false},{"text":"15","isCorrect":false}]},{"title":"Koliko je 3 * 8?","points":3,"answers":[{"text":"21","isCorrect":false},{"text":"24","isCorrect":true},{"text":"25","isCorrect":false},{"text":"32","isCorrect":false}]}]}
+REZULTAT F08 | BFF vrne 2 generirani vprasanji, vsako s 4 odgovori in 1 pravilnim
+  ok 4 A-funkcionalnost.spec.ts:135:5 › F08 – AI generiranje vprasanj (6.0s)
+REZULTAT U2/F14/F15/F17/F19 | zacetek iz podrobnosti, casovnik 300 s, sprotno shranjevanje (1 -> 2 odgovora), rocna oddaja 200
+REZULTAT U3 | rezultat 2/5 (40 %) in vrstica na lestvici
+  ok 5 A-funkcionalnost.spec.ts:155:5 › U2 U3 / F13 F14 F15 F17 F19 – resevanje in rocna oddaja (12.6s)
+REZULTAT F16 | r1=300 s, po 22.1 s r2=278 s (odstopanje 0.1 s), odgovor ohranjen
+  ok 6 A-funkcionalnost.spec.ts:187:5 › F16 – casovnik tece na strezniku po zaprtju zavihka (47.4s)
+REZULTAT F18 | po 60 s samodejna oddaja, rezultat 2/5, time_taken=60 s, pozni odgovor zavrnjen (409)
+  ok 7 A-funkcionalnost.spec.ts:217:5 › F18 – samodejna oddaja ob izteku casa (1.4m)
+REZULTAT F23/F25 | vrstica 5/5 prikazana brez osvezitve (SSE, text/event-stream), ~1336 ms po oddaji
+vrstni red ["functional_tests 5/5 pts 100% correct 0:01","2 N8 Pocasni 5/5 pts 100% correct 10:00","3 N8 Slabsi 2/5 pts 40% correct 0:01"]
+REZULTAT F24 | vrstni red: functional_tests 5/5 pts 100% correct 0:01 / 2 N8 Pocasni 5/5 pts 100% correct 10:00 / 3 N8 Slabsi 2/5 pts 40% correct 0:01 - tocke padajoce, cas kot drugi kljuc
+  ok 8 A-funkcionalnost.spec.ts:245:5 › F10 F23 F24 F25 – lestvica v zivo prek SSE in vrstni red (32.1s)
+REZULTAT U4/F20 | nadzorna plosca prikazuje oddani poskus kviza U1
+REZULTAT U6/F21/F22 | ime, temna tema in slovenscina shranjeni; lestvica kaze ime, ne e-poste
+  ok 9 A-funkcionalnost.spec.ts:304:5 › U4 U6 / F20 F21 F22 – zgodovina, tema, jezik in uporabnisko ime (8.6s)
+
+  9 passed (4.5m)

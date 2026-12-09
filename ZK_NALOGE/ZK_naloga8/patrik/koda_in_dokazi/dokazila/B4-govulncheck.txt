@@ -1,0 +1,58 @@
+=== Symbol Results ===
+
+Vulnerability #1: GO-2026-6629
+    Panic parsing crafted input in x/text/secure/precis in golang.org/x/text
+  More info: https://pkg.go.dev/vuln/GO-2026-6629
+  Module: golang.org/x/text
+    Found in: golang.org/x/text@v0.31.0
+    Fixed in: golang.org/x/text@v0.41.0
+    Example traces found:
+      #1: internal/db/db.go:15:27: db.Open calls sql.Open, which eventually calls precis.Profile.String
+
+Vulnerability #2: GO-2026-5970
+    Infinite loop on invalid input in golang.org/x/text
+  More info: https://pkg.go.dev/vuln/GO-2026-5970
+  Module: golang.org/x/text
+    Found in: golang.org/x/text@v0.31.0
+    Fixed in: golang.org/x/text@v0.39.0
+    Example traces found:
+      #1: internal/db/db.go:15:27: db.Open calls sql.Open, which eventually calls norm.Form.Properties
+      #2: internal/db/db.go:15:27: db.Open calls sql.Open, which eventually calls norm.Form.Span
+      #3: internal/db/db.go:15:27: db.Open calls sql.Open, which eventually calls norm.Form.Transform
+
+Vulnerability #3: GO-2026-5777
+    Chi's RealIP Middleware allows IP spoofing via unvalidated X-Forwarded-For
+    header in github.com/go-chi/chi
+  More info: https://pkg.go.dev/vuln/GO-2026-5777
+  Module: github.com/go-chi/chi/v5
+    Found in: github.com/go-chi/chi/v5@v5.2.5
+    Fixed in: github.com/go-chi/chi/v5@v5.3.0
+    Example traces found:
+      #1: internal/httpapi/router.go:46:9: httpapi.NewRouter calls chi.Mux.Group, which eventually calls middleware.RealIP
+
+Vulnerability #4: GO-2026-5775
+    Chi Middleware vulnerable to IP spoofing via X-Forwarded-For header in
+    github.com/go-chi/chi
+  More info: https://pkg.go.dev/vuln/GO-2026-5775
+  Module: github.com/go-chi/chi/v5
+    Found in: github.com/go-chi/chi/v5@v5.2.5
+    Fixed in: github.com/go-chi/chi/v5@v5.3.0
+    Example traces found:
+      #1: internal/httpapi/router.go:46:9: httpapi.NewRouter calls chi.Mux.Group, which eventually calls middleware.RealIP
+
+Vulnerability #5: GO-2026-5774
+    Chi has an IP spoofing vulnerability in middleware.RealIP in
+    github.com/go-chi/chi
+  More info: https://pkg.go.dev/vuln/GO-2026-5774
+  Module: github.com/go-chi/chi/v5
+    Found in: github.com/go-chi/chi/v5@v5.2.5
+    Fixed in: github.com/go-chi/chi/v5@v5.3.0
+    Example traces found:
+      #1: internal/httpapi/router.go:46:9: httpapi.NewRouter calls chi.Mux.Group, which eventually calls middleware.RealIP
+
+Your code is affected by 5 vulnerabilities from 2 modules.
+This scan also found 0 vulnerabilities in packages you import and 2
+vulnerabilities in modules you require, but your code doesn't appear to call
+these vulnerabilities.
+Use '-show verbose' for more details.
+exit=3

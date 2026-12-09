@@ -1,0 +1,10 @@
+- link "N8-Patrik-unpublish-d1333ee0 Published General Naloga 8 - meritev. 2 questions 5 min Published Dec 9, 2026, 03:13 PM Published Published Results Locked Archive":
+  - heading "N8-Patrik-unpublish-d1333ee0" [level=3]
+  - text: Published General
+  - paragraph: Naloga 8 - meritev.
+  - text: 2 questions 5 min Published Dec 9, 2026, 03:13 PM Published
+  - button "Published" [disabled]
+  - link "Results":
+    - /url: /admin/quizzes/3/results
+  - button "Locked" [disabled]
+  - button "Archive"

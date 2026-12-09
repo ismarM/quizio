@@ -1,0 +1,21 @@
+=== RUN   TestB3Control
+--- PASS: TestB3Control (0.00s)
+=== RUN   TestB3InauthenticRequests
+    integrity_b3_test.go:117: B3 | 01 brez podpisa                               | status 401 | zavrnjena=true
+    integrity_b3_test.go:117: B3 | 02 brez casovnega ziga                        | status 401 | zavrnjena=true
+    integrity_b3_test.go:117: B3 | 03 napacen kljuc                              | status 401 | zavrnjena=true
+    integrity_b3_test.go:117: B3 | 04 neveljaven podpis (hex)                    | status 401 | zavrnjena=true
+    integrity_b3_test.go:117: B3 | 05 neveljaven podpis (ni hex)                 | status 401 | zavrnjena=true
+    integrity_b3_test.go:117: B3 | 06 casovni zig -11 s                          | status 401 | zavrnjena=true
+    integrity_b3_test.go:117: B3 | 07 casovni zig +11 s                          | status 401 | zavrnjena=true
+    integrity_b3_test.go:117: B3 | 08 spremenjena pot                            | status 401 | zavrnjena=true
+    integrity_b3_test.go:117: B3 | 09 spremenjeno telo                           | status 401 | zavrnjena=true
+    integrity_b3_test.go:117: B3 | 10 spremenjena glava X-User-Id                | status 401 | zavrnjena=true
+    integrity_b3_test.go:117: B3 | 11 spremenjena glava X-User-Email             | status 401 | zavrnjena=true
+    integrity_b3_test.go:117: B3 | 12 spremenjena glava X-User-IsAdmin           | status 401 | zavrnjena=true
+    integrity_b3_test.go:117: B3 | 13 spremenjena HTTP metoda (PUT -> DELETE)    | status 200 | zavrnjena=false
+    integrity_b3_test.go:119: B3 REZULTAT: zavrnjenih 12 od 13 (92.3 %)
+B3 REZULTAT: 12/13
+--- PASS: TestB3InauthenticRequests (0.00s)
+PASS
+ok  	github.com/ismarM/quizio/private/tests/naloga8	0.006s

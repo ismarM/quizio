@@ -1,0 +1,21 @@
+E3 – mesta v BFF (next/src/app/api), ki sama ustvarijo odgovor 5xx
+(posredovani statusi Go API v proxy/[...path]:87 in leaderboard/stream:36 niso šteti – to so mesta Go)
+
+#  datoteka:vrstica                                  status  dnevnik (vzrok)                               request_id
+1  app/api/admin/users/role/route.ts:171             502     ne                                            ne
+2  app/api/ai/generate-questions/route.ts:73         503     da – console.error("GEMINI_API_KEY is not set")  ne
+3  app/api/ai/generate-questions/route.ts:137        502     da – console.error("Gemini API error:", ...)    ne
+4  app/api/ai/generate-questions/route.ts:148        502     ne                                            ne
+5  app/api/ai/generate-questions/route.ts:165        502     da – console.error("Failed to parse ...")      ne
+6  app/api/ai/generate-questions/route.ts:185        502     da – console.error("AI generation error:", e)  ne
+7  app/api/proxy/quizzes/[id]/leaderboard/stream/route.ts:52  502  da – console.error("Leaderboard stream proxy error", e)  ne
+8  app/api/proxy/[...path]/route.ts:94               502     da – console.error("Proxy error", e)          ne
+9  app/api/session/route.ts:81                       500     ne                                            ne
+10 app/api/session/route.ts:98                       502     ne                                            ne
+11 app/api/upload/route.ts:30                        500     ne                                            ne
+
+BFF: z vzrokom 6/11, z request_id 0/11 (BFF ne ustvarja in ne posreduje request_id; grep "request.id|requestId|x-request-id" v next/src: 0 zadetkov).
+Go (dokazila/E3-go-5xx-mesta.txt): 71 mest WriteError 5xx; nobeno ne kliče log.*. Edina klica log.Printf v handlerjih
+(leaderboard_hub.go:169, stream_leaderboard.go:62) nista povezana z odgovorom 5xx. middleware.RequestID ustvari ID,
+middleware.Logger pa v router.go ni vključen, zato se ID nikjer ne zapiše.
+Skupaj: 0/82 mest izpolnjuje pogoj (dnevnik + request_id + vzrok) = 0 %.

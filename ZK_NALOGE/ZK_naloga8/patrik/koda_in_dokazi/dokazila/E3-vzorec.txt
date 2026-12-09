@@ -1,0 +1,19 @@
+== 1) Go: ustavljen postgres, podpisan GET /api/quizzes/1
+HTTP 500 X-Request-Id: (ni) {"error":"get_quiz_failed","message":"failed to load quiz"}
+
+-- docker compose logs backend od 2026-12-09T14:41:28Z:
+-- (konec dnevnika)
+== 2) BFF: ustavljen backend, GET /api/proxy/categories s sejo
+{"error":"Upstream request failed"}
+HTTP 502
+-- docker compose logs next od 2026-12-09T14:41:35Z:
+Proxy error [TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND backend
+      at ignore-listed frames {
+    errno: -3008,
+    code: 'ENOTFOUND',
+    syscall: 'getaddrinfo',
+    hostname: 'backend'
+  }
+}
+-- (konec dnevnika)

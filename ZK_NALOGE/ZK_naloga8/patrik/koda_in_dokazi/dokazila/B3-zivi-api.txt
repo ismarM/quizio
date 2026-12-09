@@ -1,0 +1,19 @@
+Zagon: 2026-12-09T14:07:51.595Z  API: https://localhost:8080
+kontrola: pristna GET /api/quizzes/999999 -> 404 {"error":"not_found","message":"quiz not found"}
+
+B3 | 01 brez podpisa                              | 401 | zavrnjena=true | {"error":"unauthorized","message":"missing X-Signature header"} 
+B3 | 02 brez casovnega ziga                       | 401 | zavrnjena=true | {"error":"unauthorized","message":"missing X-Timestamp header"} 
+B3 | 03 napacen kljuc                             | 401 | zavrnjena=true | {"error":"unauthorized","message":"invalid X-Signature header"} 
+B3 | 04 neveljaven podpis                         | 401 | zavrnjena=true | {"error":"unauthorized","message":"invalid X-Signature header"} 
+B3 | 05 casovni zig -11 s                         | 401 | zavrnjena=true | {"error":"unauthorized","message":"stale X-Timestamp header"} 
+B3 | 06 casovni zig +11 s                         | 401 | zavrnjena=true | {"error":"unauthorized","message":"stale X-Timestamp header"} 
+B3 | 07 spremenjena pot                           | 401 | zavrnjena=true | {"error":"unauthorized","message":"invalid X-Signature header"} 
+B3 | 08 spremenjeno telo                          | 401 | zavrnjena=true | {"error":"unauthorized","message":"invalid X-Signature header"} 
+B3 | 09 spremenjena glava X-User-Id               | 401 | zavrnjena=true | {"error":"unauthorized","message":"invalid X-Signature header"} 
+B3 | 10 spremenjena glava X-User-Email            | 401 | zavrnjena=true | {"error":"unauthorized","message":"invalid X-Signature header"} 
+B3 | 11 spremenjena glava X-User-IsAdmin          | 401 | zavrnjena=true | {"error":"unauthorized","message":"invalid X-Signature header"} 
+B3 | 12 spremenjena HTTP metoda (GET -> DELETE)   | 204 | zavrnjena=false | 
+B3 REZULTAT (zivi API): 11/12 = 91.7 %
+DODATNO brez podpisa, brez X-Real-IP          -> 401
+DODATNO brez podpisa, X-Real-IP: 127.0.0.1     -> 200 {"quizzes":[{"id":7,"title":"FT Seed Quiz","description":"Seeded quiz for functional tests","created_at":"2026-12-09T14:07:52.511204Z","publish_date":"2026-12-0
+DODATNO brez podpisa, X-Forwarded-For: 127.0.0.1 -> 200 {"quizzes":[{"id":7,"title":"FT Seed Quiz","description":"Seeded quiz for functional tests","created_at":"2026-12-09T14:07:52.511204Z","publish_date":"2026-12-0

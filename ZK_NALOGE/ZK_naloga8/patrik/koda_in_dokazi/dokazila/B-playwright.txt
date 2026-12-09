@@ -1,0 +1,59 @@
+
+Running 4 tests using 1 worker
+
+B1 stran | /admin                           | HTTP 200 | koncni URL /login | podatki prikazani=false | ZASCITENA
+B1 stran | /admin/quizzes                   | HTTP 200 | koncni URL /login | podatki prikazani=false | ZASCITENA
+B1 stran | /admin/quizzes/2                 | HTTP 200 | koncni URL /login | podatki prikazani=false | ZASCITENA
+B1 stran | /admin/quizzes/2/attempts/1      | HTTP 200 | koncni URL /login | podatki prikazani=false | ZASCITENA
+B1 stran | /admin/quizzes/2/results         | HTTP 200 | koncni URL /login | podatki prikazani=false | ZASCITENA
+B1 stran | /admin/quizzes/archived          | HTTP 200 | koncni URL /login | podatki prikazani=false | ZASCITENA
+B1 stran | /admin/quizzes/new               | HTTP 200 | koncni URL /login | podatki prikazani=false | ZASCITENA
+B1 stran | /dashboard                       | HTTP 200 | koncni URL /login | podatki prikazani=false | ZASCITENA
+B1 stran | /attempts/2                      | HTTP 200 | koncni URL /login | podatki prikazani=false | ZASCITENA
+B1 stran | /attempts/2/result               | HTTP 200 | koncni URL /login | podatki prikazani=false | ZASCITENA
+B1 stran | /quizzes                         | HTTP 200 | koncni URL /login?next=%2Fquizzes | podatki prikazani=false | ZASCITENA
+B1 stran | /quizzes/2                       | HTTP 200 | koncni URL /login?next=%2Fquizzes%2F2 | podatki prikazani=false | ZASCITENA
+B1 stran | /quizzes/2/leaderboard           | HTTP 200 | koncni URL /login?next=%2Fquizzes%2F2%2Fleaderboard | podatki prikazani=false | ZASCITENA
+B1 BFF   | GET   /api/proxy/users/me                          | HTTP 401 | ZASCITENA
+B1 BFF   | GET   /api/proxy/quizzes/2/leaderboard/stream      | HTTP 401 | ZASCITENA
+B1 BFF   | POST  /api/upload                                  | HTTP 401 | ZASCITENA
+B1 BFF   | POST  /api/ai/generate-questions                   | HTTP 401 | ZASCITENA
+B1 BFF   | PATCH /api/admin/users/role                        | HTTP 401 | ZASCITENA
+B1 REZULTAT: strani 13/13, BFF poti 5/5, skupaj 18/18 = 100.0 %
+  ok 1 B-varnost.spec.ts:41:5 › B1 – zascita vstopnih tock brez seje (8.5s)
+B2 BFF | 01 ustvarjanje kviza                           | POST   /api/proxy/quizzes                       | HTTP 403 | zavrnil=BFF | {"error":"Forbidden"}
+B2 BFF | 02 branje celotnega kviza                      | GET    /api/proxy/quizzes/2                     | HTTP 403 | zavrnil=BFF | {"error":"Forbidden"}
+B2 BFF | 03 urejanje kviza                              | PUT    /api/proxy/quizzes/2                     | HTTP 403 | zavrnil=BFF | {"error":"Forbidden"}
+B2 BFF | 04 brisanje kviza                              | DELETE /api/proxy/quizzes/2                     | HTTP 403 | zavrnil=BFF | {"error":"Forbidden"}
+B2 BFF | 05 objava kviza (preklic)                      | PATCH  /api/proxy/quizzes/2/publish             | HTTP 403 | zavrnil=BFF | {"error":"Forbidden"}
+B2 BFF | 06 arhiviranje kviza                           | PATCH  /api/proxy/quizzes/2/archive             | HTTP 403 | zavrnil=BFF | {"error":"Forbidden"}
+B2 BFF | 07 dodajanje vprasanja                         | POST   /api/proxy/quizzes/2/questions           | HTTP 403 | zavrnil=BFF | {"error":"Forbidden"}
+B2 BFF | 08 urejanje vprasanja                          | PUT    /api/proxy/questions/3                   | HTTP 403 | zavrnil=BFF | {"error":"Forbidden"}
+B2 BFF | 09 brisanje vprasanja                          | DELETE /api/proxy/questions/3                   | HTTP 403 | zavrnil=BFF | {"error":"Forbidden"}
+B2 BFF | 10a sprememba vloge (/api/admin/users/role)    | PATCH  /api/admin/users/role                    | HTTP 403 | zavrnil=BFF | {"error":"Forbidden"}
+B2 BFF | 10b sprememba vloge (proxy /users/{id}/role)   | PATCH  /api/proxy/users/2/role                  | HTTP 403 | zavrnil=Go | {"error":"forbidden","message":"admin access required"} 
+B2 BFF | 11 AI generiranje                              | POST   /api/ai/generate-questions               | HTTP 403 | zavrnil=BFF | {"error":"Forbidden"}
+B2 BFF | 12 pregled vseh poskusov                       | GET    /api/proxy/quizzes/2/attempts/admin      | HTTP 403 | zavrnil=BFF | {"error":"Forbidden"}
+B2 BFF | 13 poskus posameznega igralca                  | GET    /api/proxy/quizzes/2/attempt/1           | HTTP 403 | zavrnil=BFF | {"error":"Forbidden"}
+B2 BFF REZULTAT: na sloju BFF zavrnjenih 12/13 = 92.3 %; podatki nespremenjeni=true (md5 26e4c22f65e8d1418e55763f975bbebd -> 26e4c22f65e8d1418e55763f975bbebd)
+  ok 2 B-varnost.spec.ts:124:5 › B2 – BFF: administratorske operacije navadnega uporabnika (7.9s)
+B2 Go  | 01 ustvarjanje kviza                           | POST   /api/quizzes                       | HTTP 403 | {"error":"forbidden","message":"only admins can create quizzes"} 
+B2 Go  | 02 branje celotnega kviza                      | GET    /api/quizzes/2                     | HTTP 403 | {"error":"forbidden","message":"only admins can view the full quiz details"} 
+B2 Go  | 03 urejanje kviza                              | PUT    /api/quizzes/2                     | HTTP 403 | {"error":"forbidden","message":"only admins can update quizzes"} 
+B2 Go  | 04 brisanje kviza                              | DELETE /api/quizzes/2                     | HTTP 403 | {"error":"forbidden","message":"only admins can delete quizzes"} 
+B2 Go  | 05 objava kviza (preklic)                      | PATCH  /api/quizzes/2/publish             | HTTP 403 | {"error":"forbidden","message":"only admins can publish quizzes"} 
+B2 Go  | 06 arhiviranje kviza                           | PATCH  /api/quizzes/2/archive             | HTTP 403 | {"error":"forbidden","message":"only admins can archive quizzes"} 
+B2 Go  | 07 dodajanje vprasanja                         | POST   /api/quizzes/2/questions           | HTTP 403 | {"error":"forbidden","message":"only admins can manage questions"} 
+B2 Go  | 08 urejanje vprasanja                          | PUT    /api/questions/3                   | HTTP 403 | {"error":"forbidden","message":"only admins can manage questions"} 
+B2 Go  | 09 brisanje vprasanja                          | DELETE /api/questions/3                   | HTTP 403 | {"error":"forbidden","message":"only admins can manage questions"} 
+B2 Go  | 10a sprememba vloge (/api/admin/users/role)    | ni Go poti (operacija samo v BFF)
+B2 Go  | 10b sprememba vloge (proxy /users/{id}/role)   | PATCH  /api/users/2/role                  | HTTP 403 | {"error":"forbidden","message":"admin access required"} 
+B2 Go  | 11 AI generiranje                              | ni Go poti (operacija samo v BFF)
+B2 Go  | 12 pregled vseh poskusov                       | GET    /api/quizzes/2/attempts/admin      | HTTP 403 | {"error":"forbidden","message":"only admins can list all attempts"} 
+B2 Go  | 13 poskus posameznega igralca                  | GET    /api/quizzes/2/attempt/1           | HTTP 403 | {"error":"forbidden","message":"only admins can view user attempts"} 
+B2 Go REZULTAT: na Go API zavrnjenih 12/12 = 100.0 %; podatki nespremenjeni=true
+  ok 3 B-varnost.spec.ts:147:5 › B2 – Go API: podpisane zahteve z X-User-IsAdmin=false (3.7s)
+B2 kontrola admin: GET attempts/admin -> 200, GET celoten kviz -> 200
+  ok 4 B-varnost.spec.ts:177:5 › B2 – kontrola: admin seja operacijo izvede (veljavnost meritve) (5.9s)
+
+  4 passed (41.4s)

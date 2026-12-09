@@ -1,0 +1,101 @@
+      1 IntegrityMiddleware.go
+      3 attempts/finish_attempt.go
+      2 attempts/get_attempt_for_user.go
+      5 attempts/get_attempt_status.go
+      4 attempts/list_quiz_attempts_admin.go
+      3 attempts/start_attempt.go
+      4 attempts/update_attempt_status.go
+      5 questions/create_question.go
+      3 questions/delete_question.go
+      8 questions/update_question.go
+      1 quizzes/archive_quiz.go
+      5 quizzes/create_quiz.go
+      1 quizzes/delete_quiz.go
+      2 quizzes/get_full_quiz.go
+      1 quizzes/get_quiz_info.go
+      1 quizzes/get_quiz_leaderboard.go
+      1 quizzes/list_categories.go
+      1 quizzes/list_quizzes.go
+      3 quizzes/publish_quiz.go
+      1 quizzes/stream_leaderboard.go
+      2 quizzes/update_quiz.go
+      1 users/create_user.go
+      1 users/delete_user.go
+      2 users/get_open_sessions.go
+      5 users/get_submissions.go
+      1 users/get_user_by_email.go
+      1 users/get_user_info.go
+      1 users/update_display_name.go
+      1 users/update_preferences.go
+      1 users/update_role.go
+backend/internal/httpapi/attempts/finish_attempt.go:37:		writeError(w, http.StatusInternalServerError, "get_attempt_failed", "failed to load attempt")
+backend/internal/httpapi/attempts/finish_attempt.go:57:				writeError(w, http.StatusInternalServerError, "finalize_attempt_failed", "failed to finalize attempt")
+backend/internal/httpapi/attempts/finish_attempt.go:67:		writeError(w, http.StatusInternalServerError, "build_results_failed", "failed to build attempt result")
+backend/internal/httpapi/attempts/get_attempt_for_user.go:57:		writeError(w, http.StatusInternalServerError, "get_attempt_failed", "failed to load attempt")
+backend/internal/httpapi/attempts/get_attempt_for_user.go:71:		writeError(w, http.StatusInternalServerError, "build_results_failed", "failed to build attempt result")
+backend/internal/httpapi/attempts/get_attempt_status.go:44:		writeError(w, http.StatusInternalServerError, "get_attempt_failed", "failed to load attempt")
+backend/internal/httpapi/attempts/get_attempt_status.go:51:			writeError(w, http.StatusInternalServerError, "build_results_failed", "failed to build attempt result")
+backend/internal/httpapi/attempts/get_attempt_status.go:61:			writeError(w, http.StatusInternalServerError, "finalize_attempt_failed", "failed to finalize attempt")
+backend/internal/httpapi/attempts/get_attempt_status.go:70:			writeError(w, http.StatusInternalServerError, "build_results_failed", "failed to build attempt result")
+backend/internal/httpapi/attempts/get_attempt_status.go:80:		writeError(w, http.StatusInternalServerError, "build_results_failed", "failed to build attempt result")
+backend/internal/httpapi/attempts/list_quiz_attempts_admin.go:48:		writeError(w, http.StatusInternalServerError, "get_quiz_failed", "failed to load quiz")
+backend/internal/httpapi/attempts/list_quiz_attempts_admin.go:54:		writeError(w, http.StatusInternalServerError, "load_questions_failed", "failed to load quiz questions")
+backend/internal/httpapi/attempts/list_quiz_attempts_admin.go:69:		writeError(w, http.StatusInternalServerError, "list_attempts_failed", "failed to list attempts")
+backend/internal/httpapi/attempts/list_quiz_attempts_admin.go:77:			writeError(w, http.StatusInternalServerError, "load_responses_failed", "failed to load attempt responses")
+backend/internal/httpapi/attempts/start_attempt.go:42:		writeError(w, http.StatusInternalServerError, "get_quiz_failed", "failed to load quiz")
+backend/internal/httpapi/attempts/start_attempt.go:60:		writeError(w, http.StatusInternalServerError, "create_attempt_failed", "failed to create attempt")
+backend/internal/httpapi/attempts/start_attempt.go:67:		writeError(w, http.StatusInternalServerError, "build_results_failed", "failed to build attempt result")
+backend/internal/httpapi/attempts/update_attempt_status.go:54:		writeError(w, http.StatusInternalServerError, "get_attempt_failed", "failed to load attempt")
+backend/internal/httpapi/attempts/update_attempt_status.go:94:				writeError(w, http.StatusInternalServerError, "load_answers_failed", "failed to load question answers")
+backend/internal/httpapi/attempts/update_attempt_status.go:112:			writeError(w, http.StatusInternalServerError, "update_attempt_failed", "failed to update attempt")
+backend/internal/httpapi/attempts/update_attempt_status.go:120:		writeError(w, http.StatusInternalServerError, "build_results_failed", "failed to build attempt result")
+backend/internal/httpapi/IntegrityMiddleware.go:30:				shared.WriteError(w, http.StatusInternalServerError, "server_error", "missing HMAC secret")
+backend/internal/httpapi/questions/create_question.go:56:		writeError(w, http.StatusInternalServerError, "get_quiz_failed", "failed to load quiz")
+backend/internal/httpapi/questions/create_question.go:76:		writeError(w, http.StatusInternalServerError, "tx_failed", "failed to start transaction")
+backend/internal/httpapi/questions/create_question.go:90:		writeError(w, http.StatusInternalServerError, "create_question_failed", "failed to create question")
+backend/internal/httpapi/questions/create_question.go:106:			writeError(w, http.StatusInternalServerError, "create_answer_failed", "failed to create answer")
+backend/internal/httpapi/questions/create_question.go:117:		writeError(w, http.StatusInternalServerError, "commit_failed", "failed to commit question")
+backend/internal/httpapi/questions/delete_question.go:46:		writeError(w, http.StatusInternalServerError, "get_question_failed", "failed to load question")
+backend/internal/httpapi/questions/delete_question.go:52:		writeError(w, http.StatusInternalServerError, "get_quiz_failed", "failed to load quiz")
+backend/internal/httpapi/questions/delete_question.go:61:		writeError(w, http.StatusInternalServerError, "delete_question_failed", "failed to delete question")
+backend/internal/httpapi/questions/update_question.go:56:		writeError(w, http.StatusInternalServerError, "get_question_failed", "failed to load question")
+backend/internal/httpapi/questions/update_question.go:62:		writeError(w, http.StatusInternalServerError, "get_quiz_failed", "failed to load quiz")
+backend/internal/httpapi/questions/update_question.go:78:		writeError(w, http.StatusInternalServerError, "tx_failed", "failed to start transaction")
+backend/internal/httpapi/questions/update_question.go:92:		writeError(w, http.StatusInternalServerError, "update_question_failed", "failed to update question")
+backend/internal/httpapi/questions/update_question.go:99:			writeError(w, http.StatusInternalServerError, "delete_answers_failed", "failed to update answers")
+backend/internal/httpapi/questions/update_question.go:113:				writeError(w, http.StatusInternalServerError, "create_answer_failed", "failed to create answer")
+backend/internal/httpapi/questions/update_question.go:125:			writeError(w, http.StatusInternalServerError, "load_answers_failed", "failed to load answers")
+backend/internal/httpapi/questions/update_question.go:139:		writeError(w, http.StatusInternalServerError, "commit_failed", "failed to commit question")
+backend/internal/httpapi/quizzes/archive_quiz.go:52:		writeError(w, http.StatusInternalServerError, "archive_quiz_failed", "failed to archive quiz")
+backend/internal/httpapi/quizzes/create_quiz.go:55:		writeError(w, http.StatusInternalServerError, "tx_failed", "failed to start transaction")
+backend/internal/httpapi/quizzes/create_quiz.go:76:		writeError(w, http.StatusInternalServerError, "create_quiz_failed", "failed to create quiz")
+backend/internal/httpapi/quizzes/create_quiz.go:96:			writeError(w, http.StatusInternalServerError, "create_question_failed", "failed to create question")
+backend/internal/httpapi/quizzes/create_quiz.go:112:				writeError(w, http.StatusInternalServerError, "create_answer_failed", "failed to create answer")
+backend/internal/httpapi/quizzes/create_quiz.go:132:		writeError(w, http.StatusInternalServerError, "commit_failed", "failed to commit quiz")
+backend/internal/httpapi/quizzes/delete_quiz.go:38:		writeError(w, http.StatusInternalServerError, "delete_quiz_failed", "failed to delete quiz")
+backend/internal/httpapi/quizzes/get_full_quiz.go:41:		writeError(w, http.StatusInternalServerError, "get_quiz_failed", "failed to load quiz")
+backend/internal/httpapi/quizzes/get_full_quiz.go:52:		writeError(w, http.StatusInternalServerError, "load_questions_failed", "failed to load quiz questions")
+backend/internal/httpapi/quizzes/get_quiz_info.go:34:		writeError(w, http.StatusInternalServerError, "get_quiz_failed", "failed to load quiz")
+backend/internal/httpapi/quizzes/get_quiz_leaderboard.go:45:		writeError(w, http.StatusInternalServerError, "get_leaderboard_failed", "failed to calculate leaderboard")
+backend/internal/httpapi/quizzes/list_categories.go:23:		writeError(w, http.StatusInternalServerError, "list_categories_failed", "failed to fetch categories")
+backend/internal/httpapi/quizzes/list_quizzes.go:81:		writeError(w, http.StatusInternalServerError, "list_quizzes_failed", "failed to list quizzes")
+backend/internal/httpapi/quizzes/publish_quiz.go:57:		writeError(w, http.StatusInternalServerError, "get_quiz_failed", "failed to load quiz")
+backend/internal/httpapi/quizzes/publish_quiz.go:71:			writeError(w, http.StatusInternalServerError, "unpublish_quiz_failed", "failed to unpublish quiz")
+backend/internal/httpapi/quizzes/publish_quiz.go:95:		writeError(w, http.StatusInternalServerError, "publish_quiz_failed", "failed to publish quiz")
+backend/internal/httpapi/quizzes/stream_leaderboard.go:45:		writeError(w, http.StatusInternalServerError, "get_quiz_failed", "failed to load quiz")
+backend/internal/httpapi/quizzes/update_quiz.go:65:		writeError(w, http.StatusInternalServerError, "get_quiz_failed", "failed to load quiz")
+backend/internal/httpapi/quizzes/update_quiz.go:86:		writeError(w, http.StatusInternalServerError, "update_quiz_failed", "failed to update quiz")
+backend/internal/httpapi/users/create_user.go:45:		writeError(w, http.StatusInternalServerError, "create_user_failed", "failed to create user")
+backend/internal/httpapi/users/delete_user.go:23:		writeError(w, http.StatusInternalServerError, "delete_user_failed", "failed to delete user")
+backend/internal/httpapi/users/get_open_sessions.go:23:		writeError(w, http.StatusInternalServerError, "finalize_attempts_failed", "failed to finalize expired attempts")
+backend/internal/httpapi/users/get_open_sessions.go:29:		writeError(w, http.StatusInternalServerError, "list_open_sessions_failed", "failed to list open sessions")
+backend/internal/httpapi/users/get_submissions.go:44:		writeError(w, http.StatusInternalServerError, "finalize_attempts_failed", "failed to finalize expired attempts")
+backend/internal/httpapi/users/get_submissions.go:54:		writeError(w, http.StatusInternalServerError, "list_submissions_failed", "failed to list submissions")
+backend/internal/httpapi/users/get_submissions.go:63:			writeError(w, http.StatusInternalServerError, "get_quiz_failed", "failed to load quiz")
+backend/internal/httpapi/users/get_submissions.go:70:			writeError(w, http.StatusInternalServerError, "load_questions_failed", "failed to load quiz questions")
+backend/internal/httpapi/users/get_submissions.go:77:			writeError(w, http.StatusInternalServerError, "list_responses_failed", "failed to load attempt responses")
+backend/internal/httpapi/users/get_user_by_email.go:33:		writeError(w, http.StatusInternalServerError, "get_user_failed", "failed to load user")
+backend/internal/httpapi/users/get_user_info.go:33:		writeError(w, http.StatusInternalServerError, "get_user_failed", "failed to load user")
+backend/internal/httpapi/users/update_display_name.go:50:		writeError(w, http.StatusInternalServerError, "update_user_failed", "failed to update user")
+backend/internal/httpapi/users/update_preferences.go:40:		writeError(w, http.StatusInternalServerError, "update_preferences_failed", "failed to update preferences")
+backend/internal/httpapi/users/update_role.go:65:		writeError(w, http.StatusInternalServerError, "update_role_failed", "failed to update role")

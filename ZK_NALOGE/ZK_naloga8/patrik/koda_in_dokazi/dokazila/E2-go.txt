@@ -1,0 +1,8 @@
+== go vet
+go: downloading github.com/joho/godotenv v1.5.1
+go: downloading github.com/DATA-DOG/go-sqlmock v1.5.2
+go: downloading github.com/golang-migrate/migrate/v4 v4.19.1
+go: downloading github.com/lib/pq v1.10.9
+exit=0
+== staticcheck
+exit=0

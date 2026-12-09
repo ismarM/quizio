@@ -1,0 +1,1357 @@
+npm notice run quizio-functional-testing@1.0.0 npx
+npm notice run playwright test --reporter=list,json
+
+Running 24 tests using 1 worker
+
+  ok  1 [setup] › tests\auth.setup.ts:8:6 › purge and seed the database, log in (7.0s)
+  ok  2 [chromium] › tests\01-theme-language.spec.ts:35:9 › TC-01 theme and language › without a session › TC-01-07 anonymous access redirects to login (754ms)
+  ok  3 [chromium] › tests\01-theme-language.spec.ts:46:9 › TC-01 theme and language › independent cases › TC-01-01 stored preferences are shown (2.2s)
+  ok  4 [chromium] › tests\01-theme-language.spec.ts:57:9 › TC-01 theme and language › independent cases › TC-01-05 unsaved change is discarded (3.7s)
+  ok  5 [chromium] › tests\01-theme-language.spec.ts:72:9 › TC-01 theme and language › independent cases › TC-01-06 backend error restores the previous values (2.7s)
+  ok  6 [chromium] › tests\01-theme-language.spec.ts:101:9 › TC-01 theme and language › saved preferences › TC-01-02 save the dark theme (4.7s)
+  x   7 [chromium] › tests\01-theme-language.spec.ts:121:9 › TC-01 theme and language › saved preferences › TC-01-03 save the Slovenian language (9.2s)
+  -   8 [chromium] › tests\01-theme-language.spec.ts:135:9 › TC-01 theme and language › saved preferences › TC-01-04 preferences survive a new session
+  ok  9 [chromium] › tests\02-admin-create-quiz.spec.ts:16:9 › TC-02 create a new quiz › without a session › TC-02-10 anonymous access is blocked (1.5s)
+  ok 10 [chromium] › tests\02-admin-create-quiz.spec.ts:30:7 › TC-02 create a new quiz › TC-02-01 the form opens in the draft state (2.0s)
+  ok 11 [chromium] › tests\02-admin-create-quiz.spec.ts:47:7 › TC-02 create a new quiz › TC-02-04 the title is required (2.3s)
+  ok 12 [chromium] › tests\02-admin-create-quiz.spec.ts:64:7 › TC-02 create a new quiz › TC-02-05 time limit boundaries (2.8s)
+  ok 13 [chromium] › tests\02-admin-create-quiz.spec.ts:85:7 › TC-02 create a new quiz › TC-02-06 the only question cannot be removed (2.2s)
+  ok 14 [chromium] › tests\02-admin-create-quiz.spec.ts:106:7 › TC-02 create a new quiz › TC-02-07 question rules (2.1s)
+  ok 15 [chromium] › tests\02-admin-create-quiz.spec.ts:145:7 › TC-02 create a new quiz › TC-02-09 a server error keeps the entered data (2.1s)
+  ok 16 [chromium] › tests\02-admin-create-quiz.spec.ts:172:7 › TC-02 create a new quiz › TC-02-11 cancel creates nothing (2.8s)
+  ok 17 [chromium] › tests\02-admin-create-quiz.spec.ts:191:9 › TC-02 create a new quiz › creating quizzes › TC-02-02 create a minimal quiz (4.3s)
+  ok 18 [chromium] › tests\02-admin-create-quiz.spec.ts:212:9 › TC-02 create a new quiz › creating quizzes › TC-02-03 create a full quiz (7.7s)
+  ok 19 [chromium] › tests\02-admin-create-quiz.spec.ts:267:9 › TC-02 create a new quiz › creating quizzes › TC-02-08 a new quiz is a draft and not in the public list (3.1s)
+  ok 20 [chromium] › tests\03-attempt-history.spec.ts:20:9 › TC-03 attempt history › without a session › TC-03-04 the history requires a session (1.2s)
+  ok 21 [chromium] › tests\03-attempt-history.spec.ts:30:7 › TC-03 attempt history › TC-03-01 the finished attempt is listed (2.1s)
+  ok 22 [chromium] › tests\03-attempt-history.spec.ts:49:7 › TC-03 attempt history › TC-03-02 the statistics match the history (2.1s)
+  ok 23 [chromium] › tests\03-attempt-history.spec.ts:62:7 › TC-03 attempt history › TC-03-03 the history is shown in Slovenian (2.4s)
+  ok 24 [cleanup] › tests\purge.teardown.ts:6:9 › purge the database (351ms)
+
+
+  1) [chromium] › tests\01-theme-language.spec.ts:121:9 › TC-01 theme and language › saved preferences › TC-01-03 save the Slovenian language 
+
+    Error: expect(locator).toBeVisible() failed
+
+    Locator: getByText('Profil posodobljen.')
+    Expected: visible
+    Timeout: 5000ms
+    Error: element(s) not found
+
+    Call log:
+      - Expect "toBeVisible" getByText('Profil posodobljen.') with timeout 5000ms
+      - waiting for getByText('Profil posodobljen.')
+
+
+      127 |       expect(request.postDataJSON()).toEqual({ language: 1, theme: 1 });
+      128 |       await expect(html(page)).toHaveAttribute("lang", "sl");
+    > 129 |       await expect(page.getByText("Profil posodobljen.")).toBeVisible();
+          |                                                           ^
+      130 |       await expect(page.getByText("Tema", { exact: true })).toBeVisible();
+      131 |       await expect(page.getByText("Jezik", { exact: true })).toBeVisible();
+      132 |       await expect(page.getByRole("button", { name: "Shrani profil" })).toBeVisible();
+        at C:\Users\pako\Documents\feri\3\zk\quizio\testing\functional_testing\tests\01-theme-language.spec.ts:129:59
+
+    attachment #1: screenshot (image/png) ──────────────────────────────────────────────────────────
+    test-results\01-theme-language-TC-01-th-691a6-save-the-Slovenian-language-chromium\test-failed-1.png
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+    Error Context: test-results\01-theme-language-TC-01-th-691a6-save-the-Slovenian-language-chromium\error-context.md
+
+    Error Context: test-results\01-theme-language-TC-01-th-691a6-save-the-Slovenian-language-chromium\error-context.md
+
+    attachment #4: trace (application/zip) ─────────────────────────────────────────────────────────
+    test-results\01-theme-language-TC-01-th-691a6-save-the-Slovenian-language-chromium\trace.zip
+    Usage:
+
+        npx playwright show-trace test-results\01-theme-language-TC-01-th-691a6-save-the-Slovenian-language-chromium\trace.zip
+
+    ────────────────────────────────────────────────────────────────────────────────────────────────
+
+  1 failed
+    [chromium] › tests\01-theme-language.spec.ts:121:9 › TC-01 theme and language › saved preferences › TC-01-03 save the Slovenian language 
+  1 did not run
+  22 passed (1.3m)
+{
+  "config": {
+    "argv": [
+      "C:\\Program Files\\nodejs\\node.exe",
+      "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\node_modules\\@playwright\\test\\cli.js",
+      "test",
+      "--reporter=list,json"
+    ],
+    "configFile": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\playwright.config.ts",
+    "rootDir": "C:/Users/pako/Documents/feri/3/zk/quizio/testing/functional_testing/tests",
+    "failOnFlakyTests": false,
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 1
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "C:/Users/pako/Documents/feri/3/zk/quizio/testing/functional_testing/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "setup",
+        "name": "setup",
+        "testDir": "C:/Users/pako/Documents/feri/3/zk/quizio/testing/functional_testing/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/auth\\.setup\\.ts/"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/pako/Documents/feri/3/zk/quizio/testing/functional_testing/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "cleanup",
+        "name": "cleanup",
+        "testDir": "C:/Users/pako/Documents/feri/3/zk/quizio/testing/functional_testing/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "/purge\\.teardown\\.ts/"
+        ],
+        "timeout": 30000
+      },
+      {
+        "outputDir": "C:/Users/pako/Documents/feri/3/zk/quizio/testing/functional_testing/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "C:/Users/pako/Documents/feri/3/zk/quizio/testing/functional_testing/tests",
+        "testIgnore": [
+          "/auth\\.setup\\.ts/",
+          "/purge\\.teardown\\.ts/"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 30000
+      }
+    ],
+    "filteredProjects": [
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "setup",
+        "testDir": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests",
+        "snapshotDir": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure"
+        },
+        "dependencies": [],
+        "teardown": "cleanup",
+        "ignoreSnapshots": false,
+        "__projectId": "setup"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "cleanup",
+        "testDir": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests",
+        "snapshotDir": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests",
+        "testIgnore": [],
+        "testMatch": {},
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure"
+        },
+        "dependencies": [],
+        "ignoreSnapshots": false,
+        "__projectId": "cleanup"
+      },
+      {
+        "grep": {},
+        "grepInvert": null,
+        "outputDir": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 1
+        },
+        "name": "chromium",
+        "testDir": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests",
+        "snapshotDir": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests",
+        "testIgnore": [
+          {},
+          {}
+        ],
+        "testMatch": "**/*.@(spec|test).?(c|m)[jt]s?(x)",
+        "timeout": 30000,
+        "use": {
+          "baseURL": "http://localhost:3000",
+          "trace": "retain-on-failure",
+          "screenshot": "only-on-failure",
+          "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.8078.4 Safari/537.36",
+          "viewport": {
+            "width": 1280,
+            "height": 720
+          },
+          "screen": {
+            "width": 1920,
+            "height": 1080
+          },
+          "deviceScaleFactor": 1,
+          "isMobile": false,
+          "hasTouch": false,
+          "defaultBrowserType": "chromium",
+          "storageState": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\.auth\\user.json"
+        },
+        "dependencies": [
+          "setup"
+        ],
+        "ignoreSnapshots": false,
+        "__projectId": "chromium"
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "list"
+      ],
+      [
+        "json"
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "default",
+    "updateSourceMethod": "patch",
+    "version": "1.64.1",
+    "workers": 1,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "auth.setup.ts",
+      "file": "auth.setup.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "purge and seed the database, log in",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "setup",
+              "projectName": "setup",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 6961,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T14:06:44.816Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "17e3fe6f4d9d8bd79c6b-7f308e444f802446e812",
+          "file": "auth.setup.ts",
+          "line": 8,
+          "column": 6
+        }
+      ]
+    },
+    {
+      "title": "purge.teardown.ts",
+      "file": "purge.teardown.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "purge the database",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 30000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "cleanup",
+              "projectName": "cleanup",
+              "results": [
+                {
+                  "workerIndex": 3,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 351,
+                  "errors": [],
+                  "stdout": [],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-12-09T14:08:00.867Z",
+                  "annotations": [],
+                  "attachments": []
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "d706d3e1f9e9858462d4-92aae6718093dfc31403",
+          "file": "purge.teardown.ts",
+          "line": 6,
+          "column": 9
+        }
+      ]
+    },
+    {
+      "title": "01-theme-language.spec.ts",
+      "file": "01-theme-language.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-01 theme and language",
+          "file": "01-theme-language.spec.ts",
+          "line": 28,
+          "column": 6,
+          "specs": [],
+          "suites": [
+            {
+              "title": "without a session",
+              "file": "01-theme-language.spec.ts",
+              "line": 32,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-01-07 anonymous access redirects to login",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 754,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-09T14:06:52.781Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "92bff8db7435cffde750-b582aeb3648accd64ada",
+                  "file": "01-theme-language.spec.ts",
+                  "line": 35,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "independent cases",
+              "file": "01-theme-language.spec.ts",
+              "line": 43,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-01-01 stored preferences are shown",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2175,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-09T14:06:53.981Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "92bff8db7435cffde750-a59ffa34a138328fecfe",
+                  "file": "01-theme-language.spec.ts",
+                  "line": 46,
+                  "column": 9
+                },
+                {
+                  "title": "TC-01-05 unsaved change is discarded",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3678,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-09T14:06:56.170Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "92bff8db7435cffde750-641ce227f2f43352abfb",
+                  "file": "01-theme-language.spec.ts",
+                  "line": 57,
+                  "column": 9
+                },
+                {
+                  "title": "TC-01-06 backend error restores the previous values",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 2695,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-09T14:06:59.860Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "92bff8db7435cffde750-ec1f750ff1002fc003ca",
+                  "file": "01-theme-language.spec.ts",
+                  "line": 72,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "saved preferences",
+              "file": "01-theme-language.spec.ts",
+              "line": 98,
+              "column": 17,
+              "specs": [
+                {
+                  "title": "TC-01-02 save the dark theme",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\01-theme-language.spec.ts",
+                            "line": 98,
+                            "column": 17
+                          }
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4708,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-09T14:07:02.569Z",
+                          "annotations": [
+                            {
+                              "type": "serial",
+                              "location": {
+                                "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\01-theme-language.spec.ts",
+                                "line": 98,
+                                "column": 17
+                              }
+                            }
+                          ],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "92bff8db7435cffde750-97b67b0ad26f4ff18066",
+                  "file": "01-theme-language.spec.ts",
+                  "line": 101,
+                  "column": 9
+                },
+                {
+                  "title": "TC-01-03 save the Slovenian language",
+                  "ok": false,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\01-theme-language.spec.ts",
+                            "line": 98,
+                            "column": 17
+                          }
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 1,
+                          "parallelIndex": 0,
+                          "status": "failed",
+                          "duration": 9176,
+                          "error": {
+                            "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Profil posodobljen.')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Profil posodobljen.') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Profil posodobljen.')\u001b[22m\n",
+                            "stack": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Profil posodobljen.')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Profil posodobljen.') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Profil posodobljen.')\u001b[22m\n\n    at C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\01-theme-language.spec.ts:129:59",
+                            "location": {
+                              "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\01-theme-language.spec.ts",
+                              "column": 59,
+                              "line": 129
+                            },
+                            "snippet": "\u001b[0m \u001b[90m 127 |\u001b[39m       expect(request\u001b[33m.\u001b[39mpostDataJSON())\u001b[33m.\u001b[39mtoEqual({ language\u001b[33m:\u001b[39m \u001b[35m1\u001b[39m\u001b[33m,\u001b[39m theme\u001b[33m:\u001b[39m \u001b[35m1\u001b[39m })\u001b[33m;\u001b[39m\n \u001b[90m 128 |\u001b[39m       \u001b[36mawait\u001b[39m expect(html(page))\u001b[33m.\u001b[39mtoHaveAttribute(\u001b[32m\"lang\"\u001b[39m\u001b[33m,\u001b[39m \u001b[32m\"sl\"\u001b[39m)\u001b[33m;\u001b[39m\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 129 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m\"Profil posodobljen.\"\u001b[39m))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m     |\u001b[39m                                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 130 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m\"Tema\"\u001b[39m\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 131 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByText(\u001b[32m\"Jezik\"\u001b[39m\u001b[33m,\u001b[39m { exact\u001b[33m:\u001b[39m \u001b[36mtrue\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\n \u001b[90m 132 |\u001b[39m       \u001b[36mawait\u001b[39m expect(page\u001b[33m.\u001b[39mgetByRole(\u001b[32m\"button\"\u001b[39m\u001b[33m,\u001b[39m { name\u001b[33m:\u001b[39m \u001b[32m\"Shrani profil\"\u001b[39m }))\u001b[33m.\u001b[39mtoBeVisible()\u001b[33m;\u001b[39m\u001b[0m"
+                          },
+                          "errors": [
+                            {
+                              "location": {
+                                "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\01-theme-language.spec.ts",
+                                "column": 59,
+                                "line": 129
+                              },
+                              "message": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mlocator\u001b[39m\u001b[2m).\u001b[22mtoBeVisible\u001b[2m(\u001b[22m\u001b[2m)\u001b[22m failed\n\nLocator: getByText('Profil posodobljen.')\nExpected: visible\nTimeout: 5000ms\nError: element(s) not found\n\nCall log:\n\u001b[2m  - Expect \"toBeVisible\" getByText('Profil posodobljen.') with timeout 5000ms\u001b[22m\n\u001b[2m  - waiting for getByText('Profil posodobljen.')\u001b[22m\n\n\n  127 |       expect(request.postDataJSON()).toEqual({ language: 1, theme: 1 });\n  128 |       await expect(html(page)).toHaveAttribute(\"lang\", \"sl\");\n> 129 |       await expect(page.getByText(\"Profil posodobljen.\")).toBeVisible();\n      |                                                           ^\n  130 |       await expect(page.getByText(\"Tema\", { exact: true })).toBeVisible();\n  131 |       await expect(page.getByText(\"Jezik\", { exact: true })).toBeVisible();\n  132 |       await expect(page.getByRole(\"button\", { name: \"Shrani profil\" })).toBeVisible();\n    at C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\01-theme-language.spec.ts:129:59"
+                            }
+                          ],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-09T14:07:07.570Z",
+                          "annotations": [
+                            {
+                              "type": "serial",
+                              "location": {
+                                "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\01-theme-language.spec.ts",
+                                "line": 98,
+                                "column": 17
+                              }
+                            }
+                          ],
+                          "attachments": [
+                            {
+                              "name": "screenshot",
+                              "contentType": "image/png",
+                              "path": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\test-results\\01-theme-language-TC-01-th-691a6-save-the-Slovenian-language-chromium\\test-failed-1.png"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\test-results\\01-theme-language-TC-01-th-691a6-save-the-Slovenian-language-chromium\\error-context.md"
+                            },
+                            {
+                              "name": "error-context",
+                              "contentType": "text/markdown",
+                              "path": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\test-results\\01-theme-language-TC-01-th-691a6-save-the-Slovenian-language-chromium\\error-context.md"
+                            },
+                            {
+                              "name": "trace",
+                              "contentType": "application/zip",
+                              "path": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\test-results\\01-theme-language-TC-01-th-691a6-save-the-Slovenian-language-chromium\\trace.zip"
+                            }
+                          ],
+                          "errorLocation": {
+                            "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\01-theme-language.spec.ts",
+                            "column": 59,
+                            "line": 129
+                          }
+                        }
+                      ],
+                      "status": "unexpected"
+                    }
+                  ],
+                  "id": "92bff8db7435cffde750-0b4c38f1c89615595416",
+                  "file": "01-theme-language.spec.ts",
+                  "line": 121,
+                  "column": 9
+                },
+                {
+                  "title": "TC-01-04 preferences survive a new session",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\01-theme-language.spec.ts",
+                            "line": 98,
+                            "column": 17
+                          }
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": -1,
+                          "parallelIndex": -1,
+                          "status": "skipped",
+                          "duration": 0,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-09T14:07:17.359Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "skipped"
+                    }
+                  ],
+                  "id": "92bff8db7435cffde750-8111a038370c48d701cf",
+                  "file": "01-theme-language.spec.ts",
+                  "line": 135,
+                  "column": 9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "02-admin-create-quiz.spec.ts",
+      "file": "02-admin-create-quiz.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-02 create a new quiz",
+          "file": "02-admin-create-quiz.spec.ts",
+          "line": 10,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-02-01 the form opens in the draft state",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2015,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T14:07:20.732Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a02e27389dbb20d1e82d-87f0cb6a0781ff3a0baf",
+              "file": "02-admin-create-quiz.spec.ts",
+              "line": 30,
+              "column": 7
+            },
+            {
+              "title": "TC-02-04 the title is required",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2304,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T14:07:22.758Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a02e27389dbb20d1e82d-a29e32140759c93e1e7b",
+              "file": "02-admin-create-quiz.spec.ts",
+              "line": 47,
+              "column": 7
+            },
+            {
+              "title": "TC-02-05 time limit boundaries",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2800,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T14:07:25.074Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a02e27389dbb20d1e82d-e746d03bdca3d986e274",
+              "file": "02-admin-create-quiz.spec.ts",
+              "line": 64,
+              "column": 7
+            },
+            {
+              "title": "TC-02-06 the only question cannot be removed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2235,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T14:07:27.884Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a02e27389dbb20d1e82d-2baf451229bc9446bfed",
+              "file": "02-admin-create-quiz.spec.ts",
+              "line": 85,
+              "column": 7
+            },
+            {
+              "title": "TC-02-07 question rules",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2051,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T14:07:30.130Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a02e27389dbb20d1e82d-47f3341e2b0704d0cc2a",
+              "file": "02-admin-create-quiz.spec.ts",
+              "line": 106,
+              "column": 7
+            },
+            {
+              "title": "TC-02-09 a server error keeps the entered data",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2121,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T14:07:32.191Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a02e27389dbb20d1e82d-7204dfbb5c726c39c21e",
+              "file": "02-admin-create-quiz.spec.ts",
+              "line": 145,
+              "column": 7
+            },
+            {
+              "title": "TC-02-11 cancel creates nothing",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2808,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T14:07:34.326Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "a02e27389dbb20d1e82d-06d5ae02c04bb9f438cc",
+              "file": "02-admin-create-quiz.spec.ts",
+              "line": 172,
+              "column": 7
+            }
+          ],
+          "suites": [
+            {
+              "title": "without a session",
+              "file": "02-admin-create-quiz.spec.ts",
+              "line": 13,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-02-10 anonymous access is blocked",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 1496,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-09T14:07:18.729Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "a02e27389dbb20d1e82d-c5764c448e028232c809",
+                  "file": "02-admin-create-quiz.spec.ts",
+                  "line": 16,
+                  "column": 9
+                }
+              ]
+            },
+            {
+              "title": "creating quizzes",
+              "file": "02-admin-create-quiz.spec.ts",
+              "line": 188,
+              "column": 17,
+              "specs": [
+                {
+                  "title": "TC-02-02 create a minimal quiz",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\02-admin-create-quiz.spec.ts",
+                            "line": 188,
+                            "column": 17
+                          }
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 4285,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-09T14:07:37.143Z",
+                          "annotations": [
+                            {
+                              "type": "serial",
+                              "location": {
+                                "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\02-admin-create-quiz.spec.ts",
+                                "line": 188,
+                                "column": 17
+                              }
+                            }
+                          ],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "a02e27389dbb20d1e82d-9167b6ef1d1261e30274",
+                  "file": "02-admin-create-quiz.spec.ts",
+                  "line": 191,
+                  "column": 9
+                },
+                {
+                  "title": "TC-02-03 create a full quiz",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\02-admin-create-quiz.spec.ts",
+                            "line": 188,
+                            "column": 17
+                          }
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 7726,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-09T14:07:41.439Z",
+                          "annotations": [
+                            {
+                              "type": "serial",
+                              "location": {
+                                "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\02-admin-create-quiz.spec.ts",
+                                "line": 188,
+                                "column": 17
+                              }
+                            }
+                          ],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "a02e27389dbb20d1e82d-ac1c5d275c1f39210237",
+                  "file": "02-admin-create-quiz.spec.ts",
+                  "line": 212,
+                  "column": 9
+                },
+                {
+                  "title": "TC-02-08 a new quiz is a draft and not in the public list",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [
+                        {
+                          "type": "serial",
+                          "location": {
+                            "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\02-admin-create-quiz.spec.ts",
+                            "line": 188,
+                            "column": 17
+                          }
+                        }
+                      ],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 3059,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-09T14:07:49.175Z",
+                          "annotations": [
+                            {
+                              "type": "serial",
+                              "location": {
+                                "file": "C:\\Users\\pako\\Documents\\feri\\3\\zk\\quizio\\testing\\functional_testing\\tests\\02-admin-create-quiz.spec.ts",
+                                "line": 188,
+                                "column": 17
+                              }
+                            }
+                          ],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "a02e27389dbb20d1e82d-9af589a27e23d63b0cd0",
+                  "file": "02-admin-create-quiz.spec.ts",
+                  "line": 267,
+                  "column": 9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "03-attempt-history.spec.ts",
+      "file": "03-attempt-history.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "TC-03 attempt history",
+          "file": "03-attempt-history.spec.ts",
+          "line": 11,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC-03-01 the finished attempt is listed",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2073,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T14:07:53.745Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8513b0156cb09ad3848d-44648e5587c64514cd40",
+              "file": "03-attempt-history.spec.ts",
+              "line": 30,
+              "column": 7
+            },
+            {
+              "title": "TC-03-02 the statistics match the history",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2089,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T14:07:55.827Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8513b0156cb09ad3848d-80f751c4d51c9bb121bd",
+              "file": "03-attempt-history.spec.ts",
+              "line": 49,
+              "column": 7
+            },
+            {
+              "title": "TC-03-03 the history is shown in Slovenian",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2355,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-12-09T14:07:57.926Z",
+                      "annotations": [],
+                      "attachments": []
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "8513b0156cb09ad3848d-79c08925d40fc6f49516",
+              "file": "03-attempt-history.spec.ts",
+              "line": 62,
+              "column": 7
+            }
+          ],
+          "suites": [
+            {
+              "title": "without a session",
+              "file": "03-attempt-history.spec.ts",
+              "line": 17,
+              "column": 8,
+              "specs": [
+                {
+                  "title": "TC-03-04 the history requires a session",
+                  "ok": true,
+                  "tags": [],
+                  "tests": [
+                    {
+                      "timeout": 30000,
+                      "annotations": [],
+                      "expectedStatus": "passed",
+                      "projectId": "chromium",
+                      "projectName": "chromium",
+                      "results": [
+                        {
+                          "workerIndex": 2,
+                          "parallelIndex": 0,
+                          "status": "passed",
+                          "duration": 1205,
+                          "errors": [],
+                          "stdout": [],
+                          "stderr": [],
+                          "retry": 0,
+                          "startTime": "2026-12-09T14:07:52.249Z",
+                          "annotations": [],
+                          "attachments": []
+                        }
+                      ],
+                      "status": "expected"
+                    }
+                  ],
+                  "id": "8513b0156cb09ad3848d-5135aa0c2751ff9674f2",
+                  "file": "03-attempt-history.spec.ts",
+                  "line": 20,
+                  "column": 9
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-12-09T14:06:43.914Z",
+    "duration": 77358.73800000001,
+    "expected": 22,
+    "skipped": 1,
+    "unexpected": 1,
+    "flaky": 0
+  }
+}

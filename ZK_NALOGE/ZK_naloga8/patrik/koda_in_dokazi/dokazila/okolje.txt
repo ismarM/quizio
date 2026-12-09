@@ -1,0 +1,11 @@
+Datum: 2026-12-09T15:25:55+01:00
+Commit: 86fcb6f0e53c0c4708da90590bed99525695a390
+OS: Windows 11 Pro 10.0.26300
+Docker version 29.8.2, build 7fc2dff
+Docker Compose projekt: quizio-n8p (postgres:16, backend, next – produkcijski build)
+postgres (PostgreSQL) 16.15 (Debian 16.15-1.pgdg13+2)
+Next.js: 16.2.6
+Node.js: v24.22.1
+go version go1.26.12 linux/amd64
+Playwright: Version 1.64.1 (Chromium)
+jscpd 4, cloc 1.96, staticcheck latest, govulncheck v1.10.0

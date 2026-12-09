@@ -1,0 +1,254 @@
+npm notice run npx
+npm notice run jscpd backend/internal next/src --min-tokens 50 --ignore **/sqlc/**,**/components/ui/**,**/*-faulty.go --reporters console,json --output ZK_NALOGE/ZK_naloga8/patrik/dokazila/E4-jscpd
+Clone found (tsx):
+ - next\src\app\admin\quizzes\[id]\results\error.tsx [6:46 - 21:2] (15 lines, 112 tokens)
+   next\src\app\admin\quizzes\[id]\attempts\[userId]\error.tsx [6:48 - 21:2]
+
+Clone found (tsx):
+ - next\src\app\admin\quizzes\new\page.tsx [24:3 - 35:28] (11 lines, 95 tokens)
+   next\src\app\admin\quizzes\[id]\page.tsx [49:3 - 60:26]
+
+Clone found (tsx):
+ - next\src\app\attempts\[id]\page.tsx [40:7 - 54:13] (14 lines, 117 tokens)
+   next\src\app\attempts\[id]\result\page.tsx [43:19 - 56:15]
+
+Clone found (tsx):
+ - next\src\components\quizzes\QuizLeaderboardMini.tsx [122:4 - 136:2] (14 lines, 164 tokens)
+   next\src\components\quizzes\QuizLeaderboardTable.tsx [137:63 - 151:2]
+
+Clone found (tsx):
+ - next\src\components\attempts\AttemptPlayer.tsx [358:24 - 364:29] (6 lines, 86 tokens)
+   next\src\app\quizzes\[id]\page.tsx [130:24 - 136:20]
+
+Clone found (tsx):
+ - next\src\components\admin\AdminQuizMobileActions.tsx [64:16 - 75:11] (11 lines, 93 tokens)
+   next\src\components\admin\AdminRoleManager.tsx [98:23 - 109:18]
+
+Clone found (tsx):
+ - next\src\components\admin\AdminQuizBrowser.tsx [117:12 - 123:56] (6 lines, 86 tokens)
+   next\src\components\quizzes\QuizBrowser.tsx [134:22 - 140:54]
+
+Clone found (tsx):
+ - next\src\components\admin\AdminQuizBrowser.tsx [426:28 - 435:10] (9 lines, 142 tokens)
+   next\src\components\admin\AdminQuizMobileActions.tsx [39:41 - 49:16]
+
+Clone found (tsx):
+ - next\src\components\admin\AdminQuizBrowser.tsx [435:49 - 444:8] (9 lines, 120 tokens)
+   next\src\components\admin\AdminQuizMobileActions.tsx [47:69 - 57:12]
+
+Clone found (tsx):
+ - next\src\components\admin\AdminQuizBrowser.tsx [489:29 - 521:9] (32 lines, 242 tokens)
+   next\src\components\admin\AdminQuizMobileActions.tsx [89:80 - 121:8]
+
+Clone found (tsx):
+ - next\src\components\admin\AdminQuizBrowser.tsx [810:23 - 827:2] (17 lines, 138 tokens)
+   next\src\components\admin\AdminQuizMobileActions.tsx [294:4 - 311:2]
+
+Clone found (tsx):
+ - next\src\app\login\LoginForm.tsx [114:64 - 126:28] (12 lines, 93 tokens)
+   next\src\app\login\LoginForm.tsx [96:76 - 108:27]
+
+Clone found (tsx):
+ - next\src\app\login\LoginForm.tsx [138:7 - 150:25] (12 lines, 93 tokens)
+   next\src\app\login\LoginForm.tsx [96:76 - 108:27]
+
+Clone found (tsx):
+ - next\src\app\dashboard\page.tsx [53:27 - 61:9] (8 lines, 103 tokens)
+   next\src\app\dashboard\page.tsx [42:25 - 50:4]
+
+Clone found (tsx):
+ - next\src\app\dashboard\page.tsx [357:80 - 369:2] (12 lines, 131 tokens)
+   next\src\components\attempts\AttemptPlayer.tsx [364:83 - 374:2]
+
+Clone found (go):
+ - backend\internal\httpapi\users\update_display_name.go [22:36 - 30:34] (8 lines, 89 tokens)
+   backend\internal\httpapi\users\update_preferences.go [20:36 - 28:34]
+
+Clone found (go):
+ - backend\internal\httpapi\users\get_user_by_email.go [27:58 - 38:2] (11 lines, 111 tokens)
+   backend\internal\httpapi\users\get_user_info.go [27:56 - 38:2]
+
+Clone found (go):
+ - backend\internal\httpapi\users\delete_user.go [14:29 - 22:32] (8 lines, 95 tokens)
+   backend\internal\httpapi\users\get_open_sessions.go [14:34 - 22:52]
+
+Clone found (go):
+ - backend\internal\httpapi\shared\quiz.go [67:46 - 77:13] (10 lines, 101 tokens)
+   backend\internal\httpapi\shared\quiz.go [49:66 - 59:16]
+
+Clone found (go):
+ - backend\internal\httpapi\shared\quiz.go [83:55 - 98:67] (15 lines, 135 tokens)
+   backend\internal\httpapi\shared\quiz.go [49:66 - 82:66]
+
+Clone found (go):
+ - backend\internal\httpapi\shared\quiz.go [99:48 - 114:66] (15 lines, 135 tokens)
+   backend\internal\httpapi\shared\quiz.go [49:66 - 82:66]
+
+Clone found (go):
+ - backend\internal\httpapi\quizzes\stream_leaderboard.go [39:32 - 49:3] (10 lines, 97 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [59:38 - 68:4]
+
+Clone found (go):
+ - backend\internal\httpapi\quizzes\publish_quiz.go [28:30 - 41:85] (13 lines, 154 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [27:29 - 40:84]
+
+Clone found (go):
+ - backend\internal\httpapi\quizzes\publish_quiz.go [47:81 - 60:23] (13 lines, 127 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [55:96 - 68:24]
+
+Clone found (go):
+ - backend\internal\httpapi\quizzes\list_quizzes.go [63:2 - 75:55] (12 lines, 149 tokens)
+   backend\internal\httpapi\users\get_submissions.go [27:2 - 39:57]
+
+Clone found (go):
+ - backend\internal\httpapi\quizzes\get_quiz_info.go [28:14 - 38:8] (10 lines, 104 tokens)
+   backend\internal\httpapi\quizzes\stream_leaderboard.go [39:11 - 68:10]
+
+Clone found (go):
+ - backend\internal\httpapi\quizzes\get_full_quiz.go [22:30 - 35:9] (13 lines, 132 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [27:29 - 39:4]
+
+Clone found (go):
+ - backend\internal\httpapi\quizzes\get_full_quiz.go [35:9 - 45:6] (10 lines, 110 tokens)
+   backend\internal\httpapi\quizzes\get_quiz_info.go [28:5 - 68:10]
+
+Clone found (go):
+ - backend\internal\httpapi\quizzes\delete_quiz.go [20:29 - 33:84] (13 lines, 154 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [27:29 - 40:84]
+
+Clone found (go):
+ - backend\internal\httpapi\quizzes\create_quiz.go [22:29 - 29:84] (7 lines, 97 tokens)
+   backend\internal\httpapi\quizzes\get_quiz_leaderboard.go [22:37 - 29:90]
+
+Clone found (go):
+ - backend\internal\httpapi\quizzes\create_quiz.go [34:2 - 47:4] (13 lines, 134 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [45:2 - 59:7]
+
+Clone found (go):
+ - backend\internal\httpapi\quizzes\create_quiz.go [67:25 - 76:69] (9 lines, 94 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [77:45 - 86:69]
+
+Clone found (go):
+ - backend\internal\httpapi\quizzes\archive_quiz.go [24:30 - 37:85] (13 lines, 154 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [27:29 - 40:84]
+
+Clone found (go):
+ - backend\internal\httpapi\quizzes\aliases.go [3:1 - 55:14] (52 lines, 476 tokens)
+   backend\internal\httpapi\users\aliases.go [3:1 - 55:15]
+
+Clone found (go):
+ - backend\internal\httpapi\questions\update_question.go [71:78 - 86:13] (15 lines, 130 tokens)
+   backend\internal\httpapi\quizzes\create_quiz.go [48:83 - 63:9]
+
+Clone found (go):
+ - backend\internal\httpapi\questions\update_question.go [109:27 - 122:3] (13 lines, 110 tokens)
+   backend\internal\httpapi\quizzes\create_quiz.go [108:39 - 122:12]
+
+Clone found (go):
+ - backend\internal\httpapi\questions\delete_question.go [23:33 - 40:8] (17 lines, 169 tokens)
+   backend\internal\httpapi\questions\update_question.go [27:33 - 44:5]
+
+Clone found (go):
+ - backend\internal\httpapi\questions\delete_question.go [36:86 - 60:8] (24 lines, 234 tokens)
+   backend\internal\httpapi\questions\update_question.go [46:81 - 70:8]
+
+Clone found (go):
+ - backend\internal\httpapi\questions\create_question.go [27:33 - 44:31] (17 lines, 173 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [27:29 - 44:31]
+
+Clone found (go):
+ - backend\internal\httpapi\questions\create_question.go [45:2 - 64:4] (19 lines, 207 tokens)
+   backend\internal\httpapi\quizzes\publish_quiz.go [46:2 - 73:9]
+
+Clone found (go):
+ - backend\internal\httpapi\questions\create_question.go [56:3 - 68:4] (12 lines, 112 tokens)
+   backend\internal\httpapi\questions\update_question.go [62:3 - 75:5]
+
+Clone found (go):
+ - backend\internal\httpapi\questions\create_question.go [69:81 - 84:40] (15 lines, 139 tokens)
+   backend\internal\httpapi\quizzes\create_quiz.go [48:83 - 86:40]
+
+Clone found (go):
+ - backend\internal\httpapi\questions\create_question.go [95:2 - 102:27] (7 lines, 93 tokens)
+   backend\internal\httpapi\questions\update_question.go [102:3 - 109:27]
+
+Clone found (go):
+ - backend\internal\httpapi\questions\create_question.go [95:28 - 116:4] (21 lines, 196 tokens)
+   backend\internal\httpapi\quizzes\create_quiz.go [101:34 - 122:12]
+
+Clone found (go):
+ - backend\internal\httpapi\questions\aliases.go [3:1 - 49:4] (46 lines, 427 tokens)
+   backend\internal\httpapi\users\aliases.go [3:1 - 49:6]
+
+Clone found (go):
+ - backend\internal\httpapi\attempts\update_attempt_status.go [26:38 - 37:8] (11 lines, 128 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [27:29 - 39:4]
+
+Clone found (go):
+ - backend\internal\httpapi\attempts\start_attempt.go [23:31 - 36:9] (13 lines, 140 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [27:29 - 39:5]
+
+Clone found (go):
+ - backend\internal\httpapi\attempts\start_attempt.go [36:2 - 46:12] (10 lines, 111 tokens)
+   backend\internal\httpapi\quizzes\get_full_quiz.go [35:2 - 68:10]
+
+Clone found (go):
+ - backend\internal\httpapi\attempts\list_quiz_attempts_admin.go [23:40 - 37:87] (14 lines, 156 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [27:29 - 40:84]
+
+Clone found (go):
+ - backend\internal\httpapi\attempts\list_quiz_attempts_admin.go [37:87 - 52:11] (15 lines, 127 tokens)
+   backend\internal\httpapi\quizzes\stream_leaderboard.go [34:80 - 68:4]
+
+Clone found (go):
+ - backend\internal\httpapi\attempts\get_attempt_status.go [22:35 - 35:5] (13 lines, 140 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [27:29 - 39:5]
+
+Clone found (go):
+ - backend\internal\httpapi\attempts\get_attempt_status.go [35:2 - 49:9] (14 lines, 144 tokens)
+   backend\internal\httpapi\attempts\update_attempt_status.go [45:2 - 59:13]
+
+Clone found (go):
+ - backend\internal\httpapi\attempts\get_attempt_status.go [75:2 - 84:2] (9 lines, 98 tokens)
+   backend\internal\httpapi\attempts\update_attempt_status.go [115:2 - 124:2]
+
+Clone found (go):
+ - backend\internal\httpapi\attempts\get_attempt_for_user.go [44:88 - 61:9] (17 lines, 146 tokens)
+   backend\internal\httpapi\attempts\update_attempt_status.go [41:81 - 58:4]
+
+Clone found (go):
+ - backend\internal\httpapi\attempts\get_attempt_for_user.go [67:2 - 76:2] (9 lines, 89 tokens)
+   backend\internal\httpapi\attempts\get_attempt_status.go [67:3 - 74:9]
+
+Clone found (go):
+ - backend\internal\httpapi\attempts\finish_attempt.go [22:32 - 35:10] (13 lines, 140 tokens)
+   backend\internal\httpapi\quizzes\update_quiz.go [27:29 - 39:5]
+
+Clone found (go):
+ - backend\internal\httpapi\attempts\aliases.go [3:1 - 54:25] (51 lines, 473 tokens)
+   backend\internal\httpapi\users\aliases.go [3:1 - 54:17]
+
+┌────────────┬────────────────┬─────────────┬──────────────┬──────────────┬──────────────────┬───────────────────┐
+│ Format     │ Files analyzed │ Total lines │ Total tokens │ Clones found │ Duplicated lines │ Duplicated tokens │
+├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
+│ typescript │ 32             │ 2251        │ 21364        │ 0            │ 0 (0%)           │ 0 (0%)            │
+├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
+│ javascript │ 45             │ 4257        │ 34423        │ 0            │ 0 (0%)           │ 0 (0%)            │
+├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
+│ tsx        │ 50             │ 8512        │ 72224        │ 15           │ 188 (2.21%)      │ 1815 (2.51%)      │
+├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
+│ css        │ 1              │ 842         │ 6825         │ 0            │ 0 (0%)           │ 0 (0%)            │
+├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
+│ go         │ 61             │ 4087        │ 34773        │ 42           │ 650 (15.9%)      │ 6530 (18.78%)     │
+├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
+│ sql        │ 1              │ 354         │ 3360         │ 0            │ 0 (0%)           │ 0 (0%)            │
+├────────────┼────────────────┼─────────────┼──────────────┼──────────────┼──────────────────┼───────────────────┤
+│ Total:     │ 190            │ 20303       │ 172969       │ 57           │ 838 (4.13%)      │ 8345 (4.82%)      │
+└────────────┴────────────────┴─────────────┴──────────────┴──────────────┴──────────────────┴───────────────────┘
+Found 57 clones.
+JSON report saved to ZK_NALOGE\ZK_naloga8\patrik\dokazila\E4-jscpd\jscpd-report.json
+time: 1.431s
+
+💡 Auto-refactor with AI: npx skills add kucherenko/jscpd
+🎩 New: Gangsta Agents — discipline your AI coding → gangsta.page
+💖 Support jscpd project → https://opencollective.com/jscpd

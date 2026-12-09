@@ -1,0 +1,11 @@
+
+Running 3 tests using 1 worker
+
+REZULTAT U5/F09 | Results -> Review prikaze poskus igralca z izbranimi odgovori (brez obvoda)
+  ok 1 A3-nadaljevanje.spec.ts:14:5 › U5 / F09 – admin pregleda rezultate igralca (9.3s)
+REZULTAT F03 | arhiviranje prek UI (kviz 9 na /admin/quizzes/archived); DELETE prek BFF -> 204, zapisov v bazi: 0
+  ok 2 A3-nadaljevanje.spec.ts:35:5 › F03 – arhiviranje in brisanje kviza (17.5s)
+REZULTAT F11/F12 | prijava prek Firebase uspe; piskotek session HttpOnly=true, SameSite=Lax, ni berljiv iz JS; gumb za registracijo viden=true
+  ok 3 A3-nadaljevanje.spec.ts:61:5 › F11 F12 – prijava in varna seja (5.4s)
+
+  3 passed (33.3s)

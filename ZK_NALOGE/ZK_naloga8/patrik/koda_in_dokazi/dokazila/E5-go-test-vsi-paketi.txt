@@ -1,0 +1,30 @@
+go: downloading github.com/DATA-DOG/go-sqlmock v1.5.2
+go: downloading github.com/jackc/pgx/v5 v5.9.2
+go: downloading github.com/go-chi/chi/v5 v5.2.5
+go: downloading github.com/swaggo/http-swagger/v2 v2.0.2
+go: downloading github.com/swaggo/swag v1.16.6
+go: downloading github.com/swaggo/files/v2 v2.0.0
+go: downloading golang.org/x/text v0.31.0
+go: downloading github.com/jackc/puddle/v2 v2.2.2
+go: downloading github.com/jackc/pgpassfile v1.0.0
+go: downloading github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761
+go: downloading github.com/go-openapi/spec v0.20.6
+go: downloading github.com/KyleBanks/depth v1.2.1
+go: downloading golang.org/x/tools v0.38.0
+go: downloading golang.org/x/sync v0.18.0
+go: downloading github.com/go-openapi/jsonpointer v0.19.5
+go: downloading github.com/go-openapi/jsonreference v0.20.0
+go: downloading github.com/go-openapi/swag v0.19.15
+go: downloading gopkg.in/yaml.v2 v2.4.0
+go: downloading github.com/mailru/easyjson v0.7.6
+go: downloading github.com/josharian/intern v1.0.0
+go: downloading golang.org/x/mod v0.29.0
+	github.com/ismarM/quizio/internal/httpapi		coverage: 0.0% of statements
+	github.com/ismarM/quizio/internal/httpapi/attempts		coverage: 0.0% of statements
+	github.com/ismarM/quizio/internal/httpapi/questions		coverage: 0.0% of statements
+	github.com/ismarM/quizio/internal/httpapi/quizzes		coverage: 0.0% of statements
+	github.com/ismarM/quizio/internal/httpapi/shared		coverage: 0.0% of statements
+	github.com/ismarM/quizio/internal/httpapi/users		coverage: 0.0% of statements
+ok  	github.com/ismarM/quizio/private/tests/quizzes	0.069s	coverage: 0.2% of statements in ./internal/httpapi/...
+ok  	github.com/ismarM/quizio/private/tests/shared	0.084s	coverage: 13.1% of statements in ./internal/httpapi/...
+exit=0

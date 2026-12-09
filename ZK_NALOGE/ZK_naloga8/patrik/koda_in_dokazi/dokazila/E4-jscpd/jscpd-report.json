@@ -1,0 +1,4449 @@
+{
+  "statistics": {
+    "detectionDate": "2026-12-09T14:06:19.654Z",
+    "formats": {
+      "typescript": {
+        "sources": {
+          "next/src/app/api/proxy/quizzes/[id]/leaderboard/stream/route.ts": {
+            "lines": 55,
+            "tokens": 515,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/api/admin/users/role/route.ts": {
+            "lines": 174,
+            "tokens": 1764,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/api/proxy/[...path]/route.ts": {
+            "lines": 105,
+            "tokens": 1141,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/api/ai/generate-questions/route.ts": {
+            "lines": 229,
+            "tokens": 2049,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/data/quiz-results.server.ts": {
+            "lines": 175,
+            "tokens": 1684,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/data/quiz-result-types.ts": {
+            "lines": 46,
+            "tokens": 363,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/data/quiz-mappers.ts": {
+            "lines": 141,
+            "tokens": 1209,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/api/upload/route.ts": {
+            "lines": 36,
+            "tokens": 434,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/api/session/route.ts": {
+            "lines": 144,
+            "tokens": 1553,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/utils/index.ts": {
+            "lines": 6,
+            "tokens": 66,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/uploads/images.ts": {
+            "lines": 41,
+            "tokens": 369,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/navigation/search-params.ts": {
+            "lines": 29,
+            "tokens": 276,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/navigation/routes.ts": {
+            "lines": 27,
+            "tokens": 309,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/mappers/quiz.ts": {
+            "lines": 38,
+            "tokens": 397,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/hooks/use-leaderboard.ts": {
+            "lines": 84,
+            "tokens": 779,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/formatting/quiz-results.ts": {
+            "lines": 49,
+            "tokens": 445,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/clients/supabase.ts": {
+            "lines": 6,
+            "tokens": 63,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/clients/firebase-client.ts": {
+            "lines": 35,
+            "tokens": 367,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/clients/firebase-admin.ts": {
+            "lines": 32,
+            "tokens": 310,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/auth/server-auth.ts": {
+            "lines": 55,
+            "tokens": 487,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/api/server-fetch.ts": {
+            "lines": 82,
+            "tokens": 793,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/api/request-integrity.ts": {
+            "lines": 57,
+            "tokens": 516,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/api/proxy-client.ts": {
+            "lines": 82,
+            "tokens": 870,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/admin-quiz-form-shared.ts": {
+            "lines": 172,
+            "tokens": 1660,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/admin-quiz-actions.ts": {
+            "lines": 73,
+            "tokens": 675,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/lib/types.ts": {
+            "lines": 165,
+            "tokens": 1202,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/i18n/routing.ts": {
+            "lines": 7,
+            "tokens": 60,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/i18n/request.ts": {
+            "lines": 27,
+            "tokens": 253,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/sitemap.ts": {
+            "lines": 12,
+            "tokens": 187,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/robots.ts": {
+            "lines": 14,
+            "tokens": 149,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/manifest.ts": {
+            "lines": 29,
+            "tokens": 207,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/proxy.ts": {
+            "lines": 24,
+            "tokens": 212,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 2251,
+          "tokens": 21364,
+          "sources": 32,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "javascript": {
+        "sources": {
+          "next/src/app/admin/quizzes/[id]/attempts/[userId]/page.tsx": {
+            "lines": 1,
+            "tokens": 3,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/[id]/attempts/[userId]/error.tsx": {
+            "lines": 3,
+            "tokens": 21,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/[id]/results/page.tsx": {
+            "lines": 35,
+            "tokens": 234,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/[id]/results/error.tsx": {
+            "lines": 3,
+            "tokens": 21,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/quizzes/[id]/leaderboard/page.tsx": {
+            "lines": 8,
+            "tokens": 57,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/attempts/[id]/result/page.tsx": {
+            "lines": 1,
+            "tokens": 3,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/[id]/page.tsx": {
+            "lines": 1,
+            "tokens": 9,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/new/page.tsx": {
+            "lines": 1,
+            "tokens": 3,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/archived/page.tsx": {
+            "lines": 29,
+            "tokens": 222,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/quizzes/[id]/page.tsx": {
+            "lines": 6,
+            "tokens": 39,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/attempts/[id]/page.tsx": {
+            "lines": 6,
+            "tokens": 45,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/quizzes/QuizLeaderboardTable.tsx": {
+            "lines": 43,
+            "tokens": 378,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/quizzes/QuizLeaderboardMini.tsx": {
+            "lines": 76,
+            "tokens": 556,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/quizzes/QuizDetailCard.tsx": {
+            "lines": 117,
+            "tokens": 1017,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/quizzes/QuizCard.tsx": {
+            "lines": 106,
+            "tokens": 786,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/quizzes/QuizBrowser.tsx": {
+            "lines": 401,
+            "tokens": 3872,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/navigation/MobileBottomNav.tsx": {
+            "lines": 31,
+            "tokens": 232,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/layout/StaticInfoPage.tsx": {
+            "lines": 25,
+            "tokens": 183,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/layout/SiteHeader.tsx": {
+            "lines": 66,
+            "tokens": 566,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/layout/SiteFooter.tsx": {
+            "lines": 90,
+            "tokens": 712,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/layout/CookieDisclaimer.tsx": {
+            "lines": 12,
+            "tokens": 85,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/home/HeroSection.tsx": {
+            "lines": 53,
+            "tokens": 415,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/home/FeatureCards.tsx": {
+            "lines": 8,
+            "tokens": 55,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/dashboard/DashboardProfileCard.tsx": {
+            "lines": 111,
+            "tokens": 826,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/dashboard/DashboardOpenSessionsPanel.tsx": {
+            "lines": 36,
+            "tokens": 312,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/auth/LogoutButton.tsx": {
+            "lines": 3,
+            "tokens": 15,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/attempts/AttemptResult.tsx": {
+            "lines": 198,
+            "tokens": 1599,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/attempts/AttemptPlayer.tsx": {
+            "lines": 104,
+            "tokens": 754,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminRouteError.tsx": {
+            "lines": 30,
+            "tokens": 219,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminRoleManager.tsx": {
+            "lines": 173,
+            "tokens": 1285,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminQuizMobileActions.tsx": {
+            "lines": 163,
+            "tokens": 1248,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminQuizEditor.tsx": {
+            "lines": 436,
+            "tokens": 3503,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminQuizBrowser.tsx": {
+            "lines": 719,
+            "tokens": 6218,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminQuizAttemptsSection.tsx": {
+            "lines": 321,
+            "tokens": 2438,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminAttemptReview.tsx": {
+            "lines": 337,
+            "tokens": 2676,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/terms/page.tsx": {
+            "lines": 25,
+            "tokens": 137,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/quizzes/page.tsx": {
+            "lines": 1,
+            "tokens": 3,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/privacy/page.tsx": {
+            "lines": 29,
+            "tokens": 158,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/login/page.tsx": {
+            "lines": 2,
+            "tokens": 15,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/login/LoginForm.tsx": {
+            "lines": 200,
+            "tokens": 1486,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/dashboard/page.tsx": {
+            "lines": 172,
+            "tokens": 1473,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/page.tsx": {
+            "lines": 44,
+            "tokens": 341,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/about/page.tsx": {
+            "lines": 17,
+            "tokens": 95,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/page.tsx": {
+            "lines": 5,
+            "tokens": 37,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/layout.tsx": {
+            "lines": 9,
+            "tokens": 71,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 4257,
+          "tokens": 34423,
+          "sources": 45,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "tsx": {
+        "sources": {
+          "next/src/app/admin/quizzes/[id]/attempts/[userId]/page.tsx": {
+            "lines": 61,
+            "tokens": 529,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/[id]/attempts/[userId]/loading.tsx": {
+            "lines": 17,
+            "tokens": 132,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/[id]/attempts/[userId]/error.tsx": {
+            "lines": 21,
+            "tokens": 155,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 15,
+            "duplicatedTokens": 112,
+            "percentage": 71.43,
+            "percentageTokens": 72.26,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/[id]/results/page.tsx": {
+            "lines": 92,
+            "tokens": 706,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/[id]/results/loading.tsx": {
+            "lines": 25,
+            "tokens": 209,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/[id]/results/error.tsx": {
+            "lines": 21,
+            "tokens": 155,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 15,
+            "duplicatedTokens": 112,
+            "percentage": 71.43,
+            "percentageTokens": 72.26,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/quizzes/[id]/leaderboard/page.tsx": {
+            "lines": 42,
+            "tokens": 361,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/attempts/[id]/result/page.tsx": {
+            "lines": 60,
+            "tokens": 531,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 14,
+            "duplicatedTokens": 117,
+            "percentage": 23.33,
+            "percentageTokens": 22.03,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/[id]/page.tsx": {
+            "lines": 75,
+            "tokens": 672,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 11,
+            "duplicatedTokens": 95,
+            "percentage": 14.67,
+            "percentageTokens": 14.14,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/new/page.tsx": {
+            "lines": 55,
+            "tokens": 472,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 11,
+            "duplicatedTokens": 95,
+            "percentage": 20,
+            "percentageTokens": 20.13,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/archived/page.tsx": {
+            "lines": 101,
+            "tokens": 845,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/quizzes/[id]/page.tsx": {
+            "lines": 146,
+            "tokens": 1393,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 6,
+            "duplicatedTokens": 86,
+            "percentage": 4.11,
+            "percentageTokens": 6.17,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/attempts/[id]/page.tsx": {
+            "lines": 74,
+            "tokens": 642,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 14,
+            "duplicatedTokens": 117,
+            "percentage": 18.92,
+            "percentageTokens": 18.22,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/quizzes/page.tsx": {
+            "lines": 15,
+            "tokens": 113,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/quizzes/QuizLeaderboardTable.tsx": {
+            "lines": 151,
+            "tokens": 1447,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 14,
+            "duplicatedTokens": 164,
+            "percentage": 9.27,
+            "percentageTokens": 11.33,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/quizzes/QuizLeaderboardMini.tsx": {
+            "lines": 136,
+            "tokens": 1138,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 14,
+            "duplicatedTokens": 164,
+            "percentage": 10.29,
+            "percentageTokens": 14.41,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/quizzes/QuizDetailCard.tsx": {
+            "lines": 219,
+            "tokens": 1782,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/quizzes/QuizCard.tsx": {
+            "lines": 177,
+            "tokens": 1343,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/quizzes/QuizBrowser.tsx": {
+            "lines": 501,
+            "tokens": 4749,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 6,
+            "duplicatedTokens": 86,
+            "percentage": 1.2,
+            "percentageTokens": 1.81,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/navigation/MobileBottomNav.tsx": {
+            "lines": 106,
+            "tokens": 813,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/layout/StaticInfoPage.tsx": {
+            "lines": 84,
+            "tokens": 608,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/layout/SiteHeader.tsx": {
+            "lines": 104,
+            "tokens": 944,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/layout/SiteFooter.tsx": {
+            "lines": 113,
+            "tokens": 889,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/layout/CookieDisclaimer.tsx": {
+            "lines": 59,
+            "tokens": 446,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/home/HeroSection.tsx": {
+            "lines": 102,
+            "tokens": 851,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/home/FeatureCards.tsx": {
+            "lines": 59,
+            "tokens": 435,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/dashboard/DashboardProfileCard.tsx": {
+            "lines": 300,
+            "tokens": 2543,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/dashboard/DashboardPanelPrimitives.tsx": {
+            "lines": 46,
+            "tokens": 314,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/dashboard/DashboardOpenSessionsPanel.tsx": {
+            "lines": 102,
+            "tokens": 896,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/auth/LogoutButton.tsx": {
+            "lines": 48,
+            "tokens": 388,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/attempts/AttemptResult.tsx": {
+            "lines": 348,
+            "tokens": 3031,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/attempts/AttemptPlayer.tsx": {
+            "lines": 374,
+            "tokens": 3261,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 18,
+            "duplicatedTokens": 217,
+            "percentage": 4.81,
+            "percentageTokens": 6.65,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminRouteError.tsx": {
+            "lines": 66,
+            "tokens": 483,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminRoleManager.tsx": {
+            "lines": 324,
+            "tokens": 2661,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 11,
+            "duplicatedTokens": 93,
+            "percentage": 3.4,
+            "percentageTokens": 3.49,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminQuizMobileActions.tsx": {
+            "lines": 311,
+            "tokens": 2584,
+            "sources": 1,
+            "clones": 5,
+            "duplicatedLines": 78,
+            "duplicatedTokens": 735,
+            "percentage": 25.08,
+            "percentageTokens": 28.44,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminQuizEditor.tsx": {
+            "lines": 854,
+            "tokens": 7530,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminQuizBrowser.tsx": {
+            "lines": 852,
+            "tokens": 7306,
+            "sources": 1,
+            "clones": 5,
+            "duplicatedLines": 73,
+            "duplicatedTokens": 728,
+            "percentage": 8.57,
+            "percentageTokens": 9.96,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminQuizAttemptsSection.tsx": {
+            "lines": 471,
+            "tokens": 3727,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/AdminAttemptReview.tsx": {
+            "lines": 490,
+            "tokens": 4042,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/components/admin/admin-quiz-form-ui.tsx": {
+            "lines": 67,
+            "tokens": 486,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/terms/page.tsx": {
+            "lines": 37,
+            "tokens": 223,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/quizzes/page.tsx": {
+            "lines": 64,
+            "tokens": 565,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/privacy/page.tsx": {
+            "lines": 41,
+            "tokens": 244,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/login/page.tsx": {
+            "lines": 19,
+            "tokens": 135,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/login/LoginForm.tsx": {
+            "lines": 394,
+            "tokens": 3340,
+            "sources": 1,
+            "clones": 4,
+            "duplicatedLines": 48,
+            "duplicatedTokens": 372,
+            "percentage": 12.18,
+            "percentageTokens": 11.14,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/dashboard/page.tsx": {
+            "lines": 369,
+            "tokens": 3367,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 28,
+            "duplicatedTokens": 337,
+            "percentage": 7.59,
+            "percentageTokens": 10.01,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/admin/page.tsx": {
+            "lines": 200,
+            "tokens": 1764,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/about/page.tsx": {
+            "lines": 29,
+            "tokens": 181,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/page.tsx": {
+            "lines": 29,
+            "tokens": 264,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "next/src/app/layout.tsx": {
+            "lines": 61,
+            "tokens": 529,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 8512,
+          "tokens": 72224,
+          "sources": 50,
+          "clones": 15,
+          "duplicatedLines": 188,
+          "duplicatedTokens": 1815,
+          "percentage": 2.21,
+          "percentageTokens": 2.51,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "css": {
+        "sources": {
+          "next/src/app/globals.css": {
+            "lines": 842,
+            "tokens": 6825,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 842,
+          "tokens": 6825,
+          "sources": 1,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "go": {
+        "sources": {
+          "backend/internal/httpapi/users/update_role.go": {
+            "lines": 70,
+            "tokens": 562,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/users/update_preferences.go": {
+            "lines": 45,
+            "tokens": 341,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 8,
+            "duplicatedTokens": 89,
+            "percentage": 17.78,
+            "percentageTokens": 26.1,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/users/update_display_name.go": {
+            "lines": 55,
+            "tokens": 431,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 8,
+            "duplicatedTokens": 89,
+            "percentage": 14.55,
+            "percentageTokens": 20.65,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/users/routes.go": {
+            "lines": 18,
+            "tokens": 181,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/users/questions.go": {
+            "lines": 11,
+            "tokens": 89,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/users/helpers.go": {
+            "lines": 15,
+            "tokens": 117,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/users/handler.go": {
+            "lines": 22,
+            "tokens": 118,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/users/get_user_info.go": {
+            "lines": 38,
+            "tokens": 286,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 11,
+            "duplicatedTokens": 111,
+            "percentage": 28.95,
+            "percentageTokens": 38.81,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/users/get_user_by_email.go": {
+            "lines": 38,
+            "tokens": 285,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 11,
+            "duplicatedTokens": 111,
+            "percentage": 28.95,
+            "percentageTokens": 38.95,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/users/get_submissions.go": {
+            "lines": 106,
+            "tokens": 962,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 12,
+            "duplicatedTokens": 149,
+            "percentage": 11.32,
+            "percentageTokens": 15.49,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/users/get_open_sessions.go": {
+            "lines": 48,
+            "tokens": 421,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 8,
+            "duplicatedTokens": 95,
+            "percentage": 16.67,
+            "percentageTokens": 22.57,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/users/delete_user.go": {
+            "lines": 28,
+            "tokens": 211,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 8,
+            "duplicatedTokens": 95,
+            "percentage": 28.57,
+            "percentageTokens": 45.02,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/users/create_user.go": {
+            "lines": 50,
+            "tokens": 391,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/users/aliases.go": {
+            "lines": 63,
+            "tokens": 562,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 149,
+            "duplicatedTokens": 1376,
+            "percentage": 236.51,
+            "percentageTokens": 244.84,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/shared/types.go": {
+            "lines": 248,
+            "tokens": 1637,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/shared/scoring.go": {
+            "lines": 52,
+            "tokens": 507,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/shared/quiz.go": {
+            "lines": 132,
+            "tokens": 1265,
+            "sources": 1,
+            "clones": 6,
+            "duplicatedLines": 80,
+            "duplicatedTokens": 742,
+            "percentage": 60.61,
+            "percentageTokens": 58.66,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/shared/null.go": {
+            "lines": 76,
+            "tokens": 623,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/shared/http.go": {
+            "lines": 96,
+            "tokens": 863,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/shared/db.go": {
+            "lines": 24,
+            "tokens": 137,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/shared/auth.go": {
+            "lines": 25,
+            "tokens": 172,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/update_quiz.go": {
+            "lines": 92,
+            "tokens": 769,
+            "sources": 1,
+            "clones": 14,
+            "duplicatedLines": 178,
+            "duplicatedTokens": 1923,
+            "percentage": 193.48,
+            "percentageTokens": 250.07,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/stream_leaderboard.go": {
+            "lines": 95,
+            "tokens": 811,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 35,
+            "duplicatedTokens": 328,
+            "percentage": 36.84,
+            "percentageTokens": 40.44,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/routes.go": {
+            "lines": 32,
+            "tokens": 301,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/questions.go": {
+            "lines": 11,
+            "tokens": 89,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/publish_quiz.go": {
+            "lines": 110,
+            "tokens": 920,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 45,
+            "duplicatedTokens": 488,
+            "percentage": 40.91,
+            "percentageTokens": 53.04,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/list_quizzes.go": {
+            "lines": 90,
+            "tokens": 799,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 12,
+            "duplicatedTokens": 149,
+            "percentage": 13.33,
+            "percentageTokens": 18.65,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/list_categories.go": {
+            "lines": 36,
+            "tokens": 292,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/leaderboard_hub.go": {
+            "lines": 175,
+            "tokens": 1587,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/helpers.go": {
+            "lines": 105,
+            "tokens": 965,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/handler.go": {
+            "lines": 31,
+            "tokens": 197,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/get_quiz_leaderboard.go": {
+            "lines": 50,
+            "tokens": 368,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 7,
+            "duplicatedTokens": 97,
+            "percentage": 14,
+            "percentageTokens": 26.36,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/get_quiz_info.go": {
+            "lines": 45,
+            "tokens": 362,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 20,
+            "duplicatedTokens": 214,
+            "percentage": 44.44,
+            "percentageTokens": 59.12,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/get_full_quiz.go": {
+            "lines": 58,
+            "tokens": 470,
+            "sources": 1,
+            "clones": 3,
+            "duplicatedLines": 33,
+            "duplicatedTokens": 353,
+            "percentage": 56.9,
+            "percentageTokens": 75.11,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/delete_quiz.go": {
+            "lines": 43,
+            "tokens": 314,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 13,
+            "duplicatedTokens": 154,
+            "percentage": 30.23,
+            "percentageTokens": 49.04,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/create_quiz.go": {
+            "lines": 154,
+            "tokens": 1424,
+            "sources": 1,
+            "clones": 7,
+            "duplicatedLines": 93,
+            "duplicatedTokens": 900,
+            "percentage": 60.39,
+            "percentageTokens": 63.2,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/archive_quiz.go": {
+            "lines": 58,
+            "tokens": 434,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 13,
+            "duplicatedTokens": 154,
+            "percentage": 22.41,
+            "percentageTokens": 35.48,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/quizzes/aliases.go": {
+            "lines": 75,
+            "tokens": 682,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 52,
+            "duplicatedTokens": 476,
+            "percentage": 69.33,
+            "percentageTokens": 69.79,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/questions/update_question.go": {
+            "lines": 150,
+            "tokens": 1365,
+            "sources": 1,
+            "clones": 6,
+            "duplicatedLines": 88,
+            "duplicatedTokens": 848,
+            "percentage": 58.67,
+            "percentageTokens": 62.12,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/questions/routes.go": {
+            "lines": 18,
+            "tokens": 143,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/questions/handler.go": {
+            "lines": 22,
+            "tokens": 118,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/questions/delete_question.go": {
+            "lines": 66,
+            "tokens": 543,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 41,
+            "duplicatedTokens": 403,
+            "percentage": 62.12,
+            "percentageTokens": 74.22,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/questions/create_question.go": {
+            "lines": 128,
+            "tokens": 1122,
+            "sources": 1,
+            "clones": 6,
+            "duplicatedLines": 91,
+            "duplicatedTokens": 920,
+            "percentage": 71.09,
+            "percentageTokens": 82,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/questions/aliases.go": {
+            "lines": 55,
+            "tokens": 489,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 46,
+            "duplicatedTokens": 427,
+            "percentage": 83.64,
+            "percentageTokens": 87.32,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/attempts/update_attempt_status.go": {
+            "lines": 124,
+            "tokens": 1235,
+            "sources": 1,
+            "clones": 4,
+            "duplicatedLines": 51,
+            "duplicatedTokens": 516,
+            "percentage": 41.13,
+            "percentageTokens": 41.78,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/attempts/start_attempt.go": {
+            "lines": 72,
+            "tokens": 615,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 23,
+            "duplicatedTokens": 251,
+            "percentage": 31.94,
+            "percentageTokens": 40.81,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/attempts/routes.go": {
+            "lines": 21,
+            "tokens": 185,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/attempts/questions.go": {
+            "lines": 11,
+            "tokens": 89,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/attempts/list_quiz_attempts_admin.go": {
+            "lines": 115,
+            "tokens": 1045,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 29,
+            "duplicatedTokens": 283,
+            "percentage": 25.22,
+            "percentageTokens": 27.08,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/attempts/helpers.go": {
+            "lines": 58,
+            "tokens": 573,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/attempts/handler.go": {
+            "lines": 22,
+            "tokens": 118,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/attempts/get_attempt_status.go": {
+            "lines": 84,
+            "tokens": 771,
+            "sources": 1,
+            "clones": 4,
+            "duplicatedLines": 45,
+            "duplicatedTokens": 471,
+            "percentage": 53.57,
+            "percentageTokens": 61.09,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/attempts/get_attempt_for_user.go": {
+            "lines": 76,
+            "tokens": 619,
+            "sources": 1,
+            "clones": 2,
+            "duplicatedLines": 26,
+            "duplicatedTokens": 235,
+            "percentage": 34.21,
+            "percentageTokens": 37.96,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/attempts/finish_attempt.go": {
+            "lines": 72,
+            "tokens": 609,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 13,
+            "duplicatedTokens": 140,
+            "percentage": 18.06,
+            "percentageTokens": 22.99,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/attempts/aliases.go": {
+            "lines": 58,
+            "tokens": 519,
+            "sources": 1,
+            "clones": 1,
+            "duplicatedLines": 51,
+            "duplicatedTokens": 473,
+            "percentage": 87.93,
+            "percentageTokens": 91.14,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/router.go": {
+            "lines": 69,
+            "tokens": 592,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/IntegrityMiddleware.go": {
+            "lines": 95,
+            "tokens": 961,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/httpapi/AuthMiddleware.go": {
+            "lines": 53,
+            "tokens": 483,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/db/migrate.go": {
+            "lines": 53,
+            "tokens": 452,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/db/db.go": {
+            "lines": 29,
+            "tokens": 238,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          },
+          "backend/internal/config/config.go": {
+            "lines": 116,
+            "tokens": 944,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 4087,
+          "tokens": 34773,
+          "sources": 61,
+          "clones": 42,
+          "duplicatedLines": 650,
+          "duplicatedTokens": 6530,
+          "percentage": 15.9,
+          "percentageTokens": 18.78,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      },
+      "sql": {
+        "sources": {
+          "backend/internal/db/queries/queries.sql": {
+            "lines": 354,
+            "tokens": 3360,
+            "sources": 1,
+            "clones": 0,
+            "duplicatedLines": 0,
+            "duplicatedTokens": 0,
+            "percentage": 0,
+            "percentageTokens": 0,
+            "newDuplicatedLines": 0,
+            "newClones": 0
+          }
+        },
+        "total": {
+          "lines": 354,
+          "tokens": 3360,
+          "sources": 1,
+          "clones": 0,
+          "duplicatedLines": 0,
+          "duplicatedTokens": 0,
+          "percentage": 0,
+          "percentageTokens": 0,
+          "newDuplicatedLines": 0,
+          "newClones": 0
+        }
+      }
+    },
+    "total": {
+      "lines": 20303,
+      "tokens": 172969,
+      "sources": 190,
+      "clones": 57,
+      "duplicatedLines": 838,
+      "duplicatedTokens": 8345,
+      "percentage": 4.13,
+      "percentageTokens": 4.82,
+      "newDuplicatedLines": 0,
+      "newClones": 0
+    }
+  },
+  "duplicates": [
+    {
+      "format": "tsx",
+      "lines": 16,
+      "fragment": "({\r\n  reset,\r\n}: {\r\n  error: Error & { digest?: string };\r\n  reset: () => void;\r\n}) {\r\n  const t = useTranslations(\"admin.errors\");\r\n\r\n  return (\r\n    <AdminRouteError\r\n      eyebrow={t(\"resultsEyebrow\")}\r\n      message={t(\"resultsMessage\")}\r\n      reset={reset}\r\n    />\r\n  );\r\n}",
+      "tokens": 112,
+      "firstFile": {
+        "name": "next\\src\\app\\admin\\quizzes\\[id]\\results\\error.tsx",
+        "start": 6,
+        "end": 21,
+        "startLoc": {
+          "line": 6,
+          "column": 46,
+          "position": 43
+        },
+        "endLoc": {
+          "line": 21,
+          "column": 2,
+          "position": 155
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\app\\admin\\quizzes\\[id]\\attempts\\[userId]\\error.tsx",
+        "start": 6,
+        "end": 21,
+        "startLoc": {
+          "line": 6,
+          "column": 48,
+          "position": 43
+        },
+        "endLoc": {
+          "line": 21,
+          "column": 2,
+          "position": 155
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 12,
+      "fragment": "return (\r\n    <main className=\"q-page min-h-screen pb-20 md:pb-0\">\r\n      <SiteHeader />\r\n\r\n      <section className=\"q-container pb-12 pt-6 md:pb-20 md:pt-10\">\r\n        <div className=\"mb-7\">\r\n          <p className=\"mb-3 inline-flex bg-[#EBE4D8] px-3 py-1 font-display text-lg leading-none text-[#006E5A]\">\r\n            {t(\"admin\")}\r\n          </p>\r\n\r\n          <h1 className=\"font-display text-[56px] leading-[0.9] text-[#211F20] md:text-[86px]\">\r\n            {t(\"createQuiz\"",
+      "tokens": 95,
+      "firstFile": {
+        "name": "next\\src\\app\\admin\\quizzes\\new\\page.tsx",
+        "start": 24,
+        "end": 35,
+        "startLoc": {
+          "line": 24,
+          "column": 3,
+          "position": 239
+        },
+        "endLoc": {
+          "line": 35,
+          "column": 28,
+          "position": 334
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\app\\admin\\quizzes\\[id]\\page.tsx",
+        "start": 49,
+        "end": 60,
+        "startLoc": {
+          "line": 49,
+          "column": 3,
+          "position": 477
+        },
+        "endLoc": {
+          "line": 60,
+          "column": 26,
+          "position": 572
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 15,
+      "fragment": "/>\r\n\r\n      <MobileBottomNav />\r\n    </main>\r\n  );\r\n}\r\n\r\nasync function loadAttempt(quizId: number): Promise<AttemptResultResponse> {\r\n  try {\r\n    return await serverFetchJson<AttemptResultResponse>(\r\n      `/api/quizzes/${quizId}/attempts`\r\n    );\r\n  } catch (error) {\r\n    if (error instanceof ServerFetchError && error.status === 404) {\r\n      return",
+      "tokens": 117,
+      "firstFile": {
+        "name": "next\\src\\app\\attempts\\[id]\\page.tsx",
+        "start": 40,
+        "end": 54,
+        "startLoc": {
+          "line": 40,
+          "column": 7,
+          "position": 358
+        },
+        "endLoc": {
+          "line": 54,
+          "column": 13,
+          "position": 475
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\app\\attempts\\[id]\\result\\page.tsx",
+        "start": 43,
+        "end": 56,
+        "startLoc": {
+          "line": 43,
+          "column": 19,
+          "position": 395
+        },
+        "endLoc": {
+          "line": 56,
+          "column": 15,
+          "position": 510
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 15,
+      "fragment": ";\r\n}\r\n\r\nfunction formatScore(achieved: number, max: number, pointsLabel: string): string {\r\n  return `${Math.round(achieved)}/${Math.round(max)} ${pointsLabel}`;\r\n}\r\n\r\nfunction getDisplayName(entry: LeaderboardEntryDTO): string {\r\n  const displayName = entry.display_name?.trim();\r\n  if (displayName && displayName !== entry.email && !displayName.includes(\"@\")) {\r\n    return displayName;\r\n  }\r\n\r\n  return entry.email.split(\"@\")[0];\r\n}",
+      "tokens": 164,
+      "firstFile": {
+        "name": "next\\src\\components\\quizzes\\QuizLeaderboardMini.tsx",
+        "start": 122,
+        "end": 136,
+        "startLoc": {
+          "line": 122,
+          "column": 4,
+          "position": 974
+        },
+        "endLoc": {
+          "line": 136,
+          "column": 2,
+          "position": 1138
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\components\\quizzes\\QuizLeaderboardTable.tsx",
+        "start": 137,
+        "end": 151,
+        "startLoc": {
+          "line": 137,
+          "column": 63,
+          "position": 1283
+        },
+        "endLoc": {
+          "line": 151,
+          "column": 2,
+          "position": 1447
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 7,
+      "fragment": "(totalSeconds: number) {\r\n  const minutes = Math.floor(totalSeconds / 60);\r\n  const seconds = Math.max(0, totalSeconds % 60);\r\n  return `${minutes}:${String(seconds).padStart(2, \"0\")}`;\r\n}\r\n\r\nfunction getSecondsRemaining",
+      "tokens": 86,
+      "firstFile": {
+        "name": "next\\src\\components\\attempts\\AttemptPlayer.tsx",
+        "start": 358,
+        "end": 364,
+        "startLoc": {
+          "line": 358,
+          "column": 24,
+          "position": 3031
+        },
+        "endLoc": {
+          "line": 364,
+          "column": 29,
+          "position": 3117
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\app\\quizzes\\[id]\\page.tsx",
+        "start": 130,
+        "end": 136,
+        "startLoc": {
+          "line": 130,
+          "column": 24,
+          "position": 1174
+        },
+        "endLoc": {
+          "line": 136,
+          "column": 20,
+          "position": 1260
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 12,
+      "fragment": "(false);\r\n      }\r\n    }\r\n\r\n    document.body.classList.add(\"overflow-hidden\");\r\n    window.addEventListener(\"keydown\", handleKeyDown);\r\n\r\n    return () => {\r\n      document.body.classList.remove(\"overflow-hidden\");\r\n      window.removeEventListener(\"keydown\", handleKeyDown);\r\n    };\r\n  }, [open",
+      "tokens": 93,
+      "firstFile": {
+        "name": "next\\src\\components\\admin\\AdminQuizMobileActions.tsx",
+        "start": 64,
+        "end": 75,
+        "startLoc": {
+          "line": 64,
+          "column": 16,
+          "position": 648
+        },
+        "endLoc": {
+          "line": 75,
+          "column": 11,
+          "position": 741
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\components\\admin\\AdminRoleManager.tsx",
+        "start": 98,
+        "end": 109,
+        "startLoc": {
+          "line": 98,
+          "column": 23,
+          "position": 951
+        },
+        "endLoc": {
+          "line": 109,
+          "column": 18,
+          "position": 1044
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 7,
+      "fragment": "quizzes.filter((quiz) => {\r\n      const search = query.toLowerCase();\r\n\r\n      const matchesQuery =\r\n        quiz.title.toLowerCase().includes(search) ||\r\n        quiz.description.toLowerCase().includes(search) ||\r\n        quiz.category.toLowerCase().includes(search) ||",
+      "tokens": 86,
+      "firstFile": {
+        "name": "next\\src\\components\\admin\\AdminQuizBrowser.tsx",
+        "start": 117,
+        "end": 123,
+        "startLoc": {
+          "line": 117,
+          "column": 12,
+          "position": 1213
+        },
+        "endLoc": {
+          "line": 123,
+          "column": 56,
+          "position": 1299
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\components\\quizzes\\QuizBrowser.tsx",
+        "start": 134,
+        "end": 140,
+        "startLoc": {
+          "line": 134,
+          "column": 22,
+          "position": 1415
+        },
+        "endLoc": {
+          "line": 140,
+          "column": 54,
+          "position": 1500
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 10,
+      "fragment": ");\r\n  const [scheduledAt, setScheduledAt] = useState(() =>\r\n    quiz.publishAt ? toDatetimeLocalValue(new Date(quiz.publishAt)) : \"\"\r\n  );\r\n  const [minPublishAt] = useState(() => toDatetimeLocalValue(new Date()));\r\n  const [pendingAction, setPendingAction] = useState<PendingAction | null>(\r\n    null\r\n  );\r\n  const [actionError, setActionError] = useState<string | null>(null);\r\n  const [",
+      "tokens": 142,
+      "firstFile": {
+        "name": "next\\src\\components\\admin\\AdminQuizBrowser.tsx",
+        "start": 426,
+        "end": 435,
+        "startLoc": {
+          "line": 426,
+          "column": 28,
+          "position": 3863
+        },
+        "endLoc": {
+          "line": 435,
+          "column": 10,
+          "position": 4005
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\components\\admin\\AdminQuizMobileActions.tsx",
+        "start": 39,
+        "end": 49,
+        "startLoc": {
+          "line": 39,
+          "column": 41,
+          "position": 327
+        },
+        "endLoc": {
+          "line": 49,
+          "column": 16,
+          "position": 471
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 10,
+      "fragment": ");\r\n\r\n  const isDraft = quiz.status === \"draft\";\r\n  const isScheduled = quiz.status === \"scheduled\";\r\n  const isPublished = quiz.status === \"published\";\r\n  const isArchived = quiz.status === \"archived\";\r\n  const canPublish = isDraft || isScheduled;\r\n  const canEdit = isDraft || isScheduled;\r\n  const isPending = pendingAction !== null;\r\n  const",
+      "tokens": 120,
+      "firstFile": {
+        "name": "next\\src\\components\\admin\\AdminQuizBrowser.tsx",
+        "start": 435,
+        "end": 444,
+        "startLoc": {
+          "line": 435,
+          "column": 49,
+          "position": 4017
+        },
+        "endLoc": {
+          "line": 444,
+          "column": 8,
+          "position": 4137
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\components\\admin\\AdminQuizMobileActions.tsx",
+        "start": 47,
+        "end": 57,
+        "startLoc": {
+          "line": 47,
+          "column": 69,
+          "position": 462
+        },
+        "endLoc": {
+          "line": 57,
+          "column": 12,
+          "position": 584
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 33,
+      "fragment": ");\r\n    } finally {\r\n      setPendingAction(null);\r\n    }\r\n  }\r\n\r\n  function handlePublishNow() {\r\n    void runAction(\"publish-now\", () => publishQuizNow(quiz));\r\n  }\r\n\r\n  function handleSchedulePublish() {\r\n    const scheduledPublish = validateScheduledPublish(scheduledAt);\r\n\r\n    if (scheduledPublish === \"missing\") {\r\n      setActionError(t(\"choosePublishTime\"));\r\n      return;\r\n    }\r\n\r\n    if (scheduledPublish === \"past\") {\r\n      setActionError(t(\"chooseFutureTime\"));\r\n      return;\r\n    }\r\n\r\n    void runAction(\"schedule\", () =>\r\n      scheduleQuizRelease(quiz, scheduledPublish.toISOString())\r\n    );\r\n  }\r\n\r\n  function handleArchive() {\r\n    void runAction(\"archive\", () => archiveQuiz(quiz));\r\n  }\r\n\r\n  return",
+      "tokens": 242,
+      "firstFile": {
+        "name": "next\\src\\components\\admin\\AdminQuizBrowser.tsx",
+        "start": 489,
+        "end": 521,
+        "startLoc": {
+          "line": 489,
+          "column": 29,
+          "position": 4517
+        },
+        "endLoc": {
+          "line": 521,
+          "column": 9,
+          "position": 4759
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\components\\admin\\AdminQuizMobileActions.tsx",
+        "start": 89,
+        "end": 121,
+        "startLoc": {
+          "line": 89,
+          "column": 80,
+          "position": 870
+        },
+        "endLoc": {
+          "line": 121,
+          "column": 8,
+          "position": 1112
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 18,
+      "fragment": ";\r\n}\r\n\r\nfunction getStatusLabel(\r\n  status: AdminQuizListItem[\"status\"],\r\n  t: ReturnType<typeof useTranslations<\"admin\">>\r\n) {\r\n  if (status === \"draft\") {\r\n    return t(\"draft\");\r\n  }\r\n  if (status === \"scheduled\") {\r\n    return t(\"scheduled\");\r\n  }\r\n  if (status === \"published\") {\r\n    return t(\"published\");\r\n  }\r\n  return t(\"archived\");\r\n}",
+      "tokens": 138,
+      "firstFile": {
+        "name": "next\\src\\components\\admin\\AdminQuizBrowser.tsx",
+        "start": 810,
+        "end": 827,
+        "startLoc": {
+          "line": 810,
+          "column": 23,
+          "position": 6958
+        },
+        "endLoc": {
+          "line": 827,
+          "column": 2,
+          "position": 7096
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\components\\admin\\AdminQuizMobileActions.tsx",
+        "start": 294,
+        "end": 311,
+        "startLoc": {
+          "line": 294,
+          "column": 4,
+          "position": 2446
+        },
+        "endLoc": {
+          "line": 311,
+          "column": 2,
+          "position": 2584
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 13,
+      "fragment": ");\r\n\r\n      await syncSessionClaims(result.user);\r\n      await applyLoggedInPreferences();\r\n      goAfterLogin();\r\n    } catch (err) {\r\n      setError(getErrorMessage(err, t(\"genericError\")));\r\n    } finally {\r\n      setIsLoading(false);\r\n    }\r\n  };\r\n\r\n  const handleEmailRegister",
+      "tokens": 93,
+      "firstFile": {
+        "name": "next\\src\\app\\login\\LoginForm.tsx",
+        "start": 114,
+        "end": 126,
+        "startLoc": {
+          "line": 114,
+          "column": 64,
+          "position": 1224
+        },
+        "endLoc": {
+          "line": 126,
+          "column": 28,
+          "position": 1317
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\app\\login\\LoginForm.tsx",
+        "start": 96,
+        "end": 108,
+        "startLoc": {
+          "line": 96,
+          "column": 76,
+          "position": 1065
+        },
+        "endLoc": {
+          "line": 108,
+          "column": 27,
+          "position": 1158
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 13,
+      "fragment": ");\r\n\r\n      await syncSessionClaims(result.user);\r\n      await applyLoggedInPreferences();\r\n      goAfterLogin();\r\n    } catch (err) {\r\n      setError(getErrorMessage(err, t(\"genericError\")));\r\n    } finally {\r\n      setIsLoading(false);\r\n    }\r\n  };\r\n\r\n  const handleModeChange",
+      "tokens": 93,
+      "firstFile": {
+        "name": "next\\src\\app\\login\\LoginForm.tsx",
+        "start": 138,
+        "end": 150,
+        "startLoc": {
+          "line": 138,
+          "column": 7,
+          "position": 1414
+        },
+        "endLoc": {
+          "line": 150,
+          "column": 25,
+          "position": 1507
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\app\\login\\LoginForm.tsx",
+        "start": 96,
+        "end": 108,
+        "startLoc": {
+          "line": 96,
+          "column": 76,
+          "position": 1065
+        },
+        "endLoc": {
+          "line": 108,
+          "column": 27,
+          "position": 1158
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 9,
+      "fragment": "(value: string, locale: string, unknown: string) {\r\n  const date = new Date(value);\r\n  if (Number.isNaN(date.getTime())) {\r\n    return unknown;\r\n  }\r\n  return new Intl.DateTimeFormat(toDateLocale(locale), {\r\n    month: \"short\",\r\n    day: \"numeric\",\r\n    year",
+      "tokens": 103,
+      "firstFile": {
+        "name": "next\\src\\app\\dashboard\\page.tsx",
+        "start": 53,
+        "end": 61,
+        "startLoc": {
+          "line": 53,
+          "column": 27,
+          "position": 472
+        },
+        "endLoc": {
+          "line": 61,
+          "column": 9,
+          "position": 575
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\app\\dashboard\\page.tsx",
+        "start": 42,
+        "end": 50,
+        "startLoc": {
+          "line": 42,
+          "column": 25,
+          "position": 351
+        },
+        "endLoc": {
+          "line": 50,
+          "column": 4,
+          "position": 454
+        }
+      }
+    },
+    {
+      "format": "tsx",
+      "lines": 13,
+      "fragment": "{\r\n  if (timeLimitSeconds <= 0) {\r\n    return 0;\r\n  }\r\n\r\n  const startDate = new Date(startTime);\r\n  if (Number.isNaN(startDate.getTime())) {\r\n    return timeLimitSeconds;\r\n  }\r\n\r\n  const elapsedSeconds = Math.floor((Date.now() - startDate.getTime()) / 1000);\r\n  return Math.max(0, timeLimitSeconds - elapsedSeconds);\r\n}",
+      "tokens": 131,
+      "firstFile": {
+        "name": "next\\src\\app\\dashboard\\page.tsx",
+        "start": 357,
+        "end": 369,
+        "startLoc": {
+          "line": 357,
+          "column": 80,
+          "position": 3236
+        },
+        "endLoc": {
+          "line": 369,
+          "column": 2,
+          "position": 3367
+        }
+      },
+      "secondFile": {
+        "name": "next\\src\\components\\attempts\\AttemptPlayer.tsx",
+        "start": 364,
+        "end": 374,
+        "startLoc": {
+          "line": 364,
+          "column": 83,
+          "position": 3134
+        },
+        "endLoc": {
+          "line": 374,
+          "column": 2,
+          "position": 3261
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 9,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\tuserID := claims.ID\r\n\r\n\tvar req UpdateDisplayNameRequest",
+      "tokens": 89,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\users\\update_display_name.go",
+        "start": 22,
+        "end": 30,
+        "startLoc": {
+          "line": 22,
+          "column": 36,
+          "position": 78
+        },
+        "endLoc": {
+          "line": 30,
+          "column": 34,
+          "position": 167
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\users\\update_preferences.go",
+        "start": 20,
+        "end": 28,
+        "startLoc": {
+          "line": 20,
+          "column": 36,
+          "position": 71
+        },
+        "endLoc": {
+          "line": 28,
+          "column": 34,
+          "position": 160
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 12,
+      "fragment": ")\r\n\tif err != nil {\r\n\t\tif errors.Is(err, sql.ErrNoRows) {\r\n\t\t\twriteError(w, http.StatusNotFound, \"not_found\", \"user not found\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\twriteError(w, http.StatusInternalServerError, \"get_user_failed\", \"failed to load user\")\r\n\t\treturn\r\n\t}\r\n\r\n\twriteJSON(w, http.StatusOK, UserResponse{User: userDTO(user)})\r\n}",
+      "tokens": 111,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\users\\get_user_by_email.go",
+        "start": 27,
+        "end": 38,
+        "startLoc": {
+          "line": 27,
+          "column": 58,
+          "position": 174
+        },
+        "endLoc": {
+          "line": 38,
+          "column": 2,
+          "position": 285
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\users\\get_user_info.go",
+        "start": 27,
+        "end": 38,
+        "startLoc": {
+          "line": 27,
+          "column": 56,
+          "position": 175
+        },
+        "endLoc": {
+          "line": 38,
+          "column": 2,
+          "position": 286
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 9,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\tuserID := claims.ID\r\n\r\n\tif err := h.queries.DeleteUser",
+      "tokens": 95,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\users\\delete_user.go",
+        "start": 14,
+        "end": 22,
+        "startLoc": {
+          "line": 14,
+          "column": 29,
+          "position": 51
+        },
+        "endLoc": {
+          "line": 22,
+          "column": 32,
+          "position": 146
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\users\\get_open_sessions.go",
+        "start": 14,
+        "end": 22,
+        "startLoc": {
+          "line": 14,
+          "column": 34,
+          "position": 51
+        },
+        "endLoc": {
+          "line": 22,
+          "column": 52,
+          "position": 146
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 11,
+      "fragment": ") QuizDTO {\r\n\treturn QuizDTO{\r\n\t\tID:               row.IDQuiz,\r\n\t\tTitle:            row.Title,\r\n\t\tDescription:      NullStringPtr(row.Description),\r\n\t\tCreatedAt:        row.CreatedAt,\r\n\t\tPublishDate:      NullTimePtr(row.PublishDate),\r\n\t\tOwnerID:          row.TkUser,\r\n\t\tIsArchived:       row.IsArchived,\r\n\t\tTimeLimitSeconds: row.TimeLimitSeconds,\r\n\t\tCategoryID",
+      "tokens": 101,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\shared\\quiz.go",
+        "start": 67,
+        "end": 77,
+        "startLoc": {
+          "line": 67,
+          "column": 46,
+          "position": 606
+        },
+        "endLoc": {
+          "line": 77,
+          "column": 13,
+          "position": 707
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\shared\\quiz.go",
+        "start": 49,
+        "end": 59,
+        "startLoc": {
+          "line": 49,
+          "column": 66,
+          "position": 435
+        },
+        "endLoc": {
+          "line": 59,
+          "column": 16,
+          "position": 536
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 16,
+      "fragment": ") QuizDTO {\r\n\treturn QuizDTO{\r\n\t\tID:               row.IDQuiz,\r\n\t\tTitle:            row.Title,\r\n\t\tDescription:      NullStringPtr(row.Description),\r\n\t\tCreatedAt:        row.CreatedAt,\r\n\t\tPublishDate:      NullTimePtr(row.PublishDate),\r\n\t\tOwnerID:          row.TkUser,\r\n\t\tIsArchived:       row.IsArchived,\r\n\t\tTimeLimitSeconds: row.TimeLimitSeconds,\r\n\t\tCategoryID:       NullInt32Ptr(row.TkCategory),\r\n\t\tImageURL:         NullStringPtr(row.ImageUrl),\r\n\t}\r\n}\r\n\r\n// QuizFromArchiveRow maps an archive response row to the API DTO.",
+      "tokens": 135,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\shared\\quiz.go",
+        "start": 83,
+        "end": 98,
+        "startLoc": {
+          "line": 83,
+          "column": 55,
+          "position": 753
+        },
+        "endLoc": {
+          "line": 98,
+          "column": 67,
+          "position": 888
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\shared\\quiz.go",
+        "start": 49,
+        "end": 82,
+        "startLoc": {
+          "line": 49,
+          "column": 66,
+          "position": 435
+        },
+        "endLoc": {
+          "line": 82,
+          "column": 66,
+          "position": 741
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 16,
+      "fragment": ") QuizDTO {\r\n\treturn QuizDTO{\r\n\t\tID:               row.IDQuiz,\r\n\t\tTitle:            row.Title,\r\n\t\tDescription:      NullStringPtr(row.Description),\r\n\t\tCreatedAt:        row.CreatedAt,\r\n\t\tPublishDate:      NullTimePtr(row.PublishDate),\r\n\t\tOwnerID:          row.TkUser,\r\n\t\tIsArchived:       row.IsArchived,\r\n\t\tTimeLimitSeconds: row.TimeLimitSeconds,\r\n\t\tCategoryID:       NullInt32Ptr(row.TkCategory),\r\n\t\tImageURL:         NullStringPtr(row.ImageUrl),\r\n\t}\r\n}\r\n\r\n// QuizFromListRow maps the list query projection to the API DTO.",
+      "tokens": 135,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\shared\\quiz.go",
+        "start": 99,
+        "end": 114,
+        "startLoc": {
+          "line": 99,
+          "column": 48,
+          "position": 900
+        },
+        "endLoc": {
+          "line": 114,
+          "column": 66,
+          "position": 1035
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\shared\\quiz.go",
+        "start": 49,
+        "end": 82,
+        "startLoc": {
+          "line": 49,
+          "column": 66,
+          "position": 435
+        },
+        "endLoc": {
+          "line": 82,
+          "column": 66,
+          "position": 741
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 11,
+      "fragment": "(r.Context(), quizID)\r\n\tif err != nil {\r\n\t\tif errors.Is(err, sql.ErrNoRows) {\r\n\t\t\twriteError(w, http.StatusNotFound, \"not_found\", \"quiz not found\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\twriteError(w, http.StatusInternalServerError, \"get_quiz_failed\", \"failed to load quiz\")\r\n\t\treturn\r\n\t}\r\n\r\n\tw",
+      "tokens": 97,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\stream_leaderboard.go",
+        "start": 39,
+        "end": 49,
+        "startLoc": {
+          "line": 39,
+          "column": 32,
+          "position": 239
+        },
+        "endLoc": {
+          "line": 49,
+          "column": 3,
+          "position": 336
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 59,
+        "end": 68,
+        "startLoc": {
+          "line": 59,
+          "column": 38,
+          "position": 418
+        },
+        "endLoc": {
+          "line": 68,
+          "column": 4,
+          "position": 513
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 14,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tquizID, err := parseIDParam(r, \"quizId\")\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_quiz_id\", \"quiz id is required\")\r\n\t\treturn\r\n\t}\r\n\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\tif !claims.IsAdmin {\r\n\t\twriteError(w, http.StatusForbidden, \"forbidden\", \"only admins can publish quizzes\"",
+      "tokens": 154,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\publish_quiz.go",
+        "start": 28,
+        "end": 41,
+        "startLoc": {
+          "line": 28,
+          "column": 30,
+          "position": 97
+        },
+        "endLoc": {
+          "line": 41,
+          "column": 85,
+          "position": 251
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 27,
+        "end": 40,
+        "startLoc": {
+          "line": 27,
+          "column": 29,
+          "position": 93
+        },
+        "endLoc": {
+          "line": 40,
+          "column": 84,
+          "position": 247
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 14,
+      "fragment": ")\r\n\t\treturn\r\n\t}\r\n\r\n\tstate, err := h.queries.GetQuizState(r.Context(), quizID)\r\n\tif err != nil {\r\n\t\tif errors.Is(err, sql.ErrNoRows) {\r\n\t\t\twriteError(w, http.StatusNotFound, \"not_found\", \"quiz not found\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\twriteError(w, http.StatusInternalServerError, \"get_quiz_failed\", \"failed to load quiz\")\r\n\t\treturn\r\n\t}\r\n\tif state.IsArchived {",
+      "tokens": 127,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\publish_quiz.go",
+        "start": 47,
+        "end": 60,
+        "startLoc": {
+          "line": 47,
+          "column": 81,
+          "position": 314
+        },
+        "endLoc": {
+          "line": 60,
+          "column": 23,
+          "position": 441
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 55,
+        "end": 68,
+        "startLoc": {
+          "line": 55,
+          "column": 96,
+          "position": 392
+        },
+        "endLoc": {
+          "line": 68,
+          "column": 24,
+          "position": 519
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 13,
+      "fragment": "limit, err := parseQueryInt32(r, \"limit\", defaultLimit)\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_query\", \"invalid limit\")\r\n\t\treturn\r\n\t}\r\n\toffset, err := parseQueryInt32(r, \"offset\", 0)\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_query\", \"invalid offset\")\r\n\t\treturn\r\n\t}\r\n\tlimit = normalizeLimit(limit)\r\n\tif offset < 0 {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_query\"",
+      "tokens": 149,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\list_quizzes.go",
+        "start": 63,
+        "end": 75,
+        "startLoc": {
+          "line": 63,
+          "column": 2,
+          "position": 505
+        },
+        "endLoc": {
+          "line": 75,
+          "column": 55,
+          "position": 654
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\users\\get_submissions.go",
+        "start": 27,
+        "end": 39,
+        "startLoc": {
+          "line": 27,
+          "column": 2,
+          "position": 153
+        },
+        "endLoc": {
+          "line": 39,
+          "column": 57,
+          "position": 302
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 11,
+      "fragment": "h.queries.GetQuizByID(r.Context(), quizID)\r\n\tif err != nil {\r\n\t\tif errors.Is(err, sql.ErrNoRows) {\r\n\t\t\twriteError(w, http.StatusNotFound, \"not_found\", \"quiz not found\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\twriteError(w, http.StatusInternalServerError, \"get_quiz_failed\", \"failed to load quiz\")\r\n\t\treturn\r\n\t}\r\n\r\n\tif row",
+      "tokens": 104,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\get_quiz_info.go",
+        "start": 28,
+        "end": 38,
+        "startLoc": {
+          "line": 28,
+          "column": 14,
+          "position": 160
+        },
+        "endLoc": {
+          "line": 38,
+          "column": 8,
+          "position": 264
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\stream_leaderboard.go",
+        "start": 39,
+        "end": 68,
+        "startLoc": {
+          "line": 39,
+          "column": 11,
+          "position": 234
+        },
+        "endLoc": {
+          "line": 68,
+          "column": 10,
+          "position": 515
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 14,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tquizID, err := parseIDParam(r, \"quizId\")\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_quiz_id\", \"quiz id is required\")\r\n\t\treturn\r\n\t}\r\n\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\r\n\tquizRow",
+      "tokens": 132,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\get_full_quiz.go",
+        "start": 22,
+        "end": 35,
+        "startLoc": {
+          "line": 22,
+          "column": 30,
+          "position": 78
+        },
+        "endLoc": {
+          "line": 35,
+          "column": 9,
+          "position": 210
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 27,
+        "end": 39,
+        "startLoc": {
+          "line": 27,
+          "column": 29,
+          "position": 93
+        },
+        "endLoc": {
+          "line": 39,
+          "column": 4,
+          "position": 223
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 11,
+      "fragment": ", err := h.queries.GetQuizByID(r.Context(), quizID)\r\n\tif err != nil {\r\n\t\tif errors.Is(err, sql.ErrNoRows) {\r\n\t\t\twriteError(w, http.StatusNotFound, \"not_found\", \"quiz not found\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\twriteError(w, http.StatusInternalServerError, \"get_quiz_failed\", \"failed to load quiz\")\r\n\t\treturn\r\n\t}\r\n\r\n\tif !",
+      "tokens": 110,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\get_full_quiz.go",
+        "start": 35,
+        "end": 45,
+        "startLoc": {
+          "line": 35,
+          "column": 9,
+          "position": 211
+        },
+        "endLoc": {
+          "line": 45,
+          "column": 6,
+          "position": 321
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\get_quiz_info.go",
+        "start": 28,
+        "end": 68,
+        "startLoc": {
+          "line": 28,
+          "column": 5,
+          "position": 154
+        },
+        "endLoc": {
+          "line": 68,
+          "column": 10,
+          "position": 515
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 14,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tquizID, err := parseIDParam(r, \"quizId\")\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_quiz_id\", \"quiz id is required\")\r\n\t\treturn\r\n\t}\r\n\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\tif !claims.IsAdmin {\r\n\t\twriteError(w, http.StatusForbidden, \"forbidden\", \"only admins can delete quizzes\"",
+      "tokens": 154,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\delete_quiz.go",
+        "start": 20,
+        "end": 33,
+        "startLoc": {
+          "line": 20,
+          "column": 29,
+          "position": 70
+        },
+        "endLoc": {
+          "line": 33,
+          "column": 84,
+          "position": 224
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 27,
+        "end": 40,
+        "startLoc": {
+          "line": 27,
+          "column": 29,
+          "position": 93
+        },
+        "endLoc": {
+          "line": 40,
+          "column": 84,
+          "position": 247
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 8,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\tif !claims.IsAdmin {\r\n\t\twriteError(w, http.StatusForbidden, \"forbidden\", \"only admins can create quizzes\"",
+      "tokens": 97,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\create_quiz.go",
+        "start": 22,
+        "end": 29,
+        "startLoc": {
+          "line": 22,
+          "column": 29,
+          "position": 77
+        },
+        "endLoc": {
+          "line": 29,
+          "column": 84,
+          "position": 174
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\get_quiz_leaderboard.go",
+        "start": 22,
+        "end": 29,
+        "startLoc": {
+          "line": 22,
+          "column": 37,
+          "position": 78
+        },
+        "endLoc": {
+          "line": 29,
+          "column": 90,
+          "position": 175
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 14,
+      "fragment": "if err := decodeJSON(r, &req); err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_payload\", \"invalid JSON payload\")\r\n\t\treturn\r\n\t}\r\n\r\n\tif req.Title == \"\" {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_payload\", \"title is required\")\r\n\t\treturn\r\n\t}\r\n\tif req.TimeLimitSeconds <= 0 {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_payload\", \"time_limit_seconds must be positive\")\r\n\t\treturn\r\n\t}\r\n\tif",
+      "tokens": 134,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\create_quiz.go",
+        "start": 34,
+        "end": 47,
+        "startLoc": {
+          "line": 34,
+          "column": 2,
+          "position": 197
+        },
+        "endLoc": {
+          "line": 47,
+          "column": 4,
+          "position": 331
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 45,
+        "end": 59,
+        "startLoc": {
+          "line": 45,
+          "column": 2,
+          "position": 270
+        },
+        "endLoc": {
+          "line": 59,
+          "column": 7,
+          "position": 406
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 10,
+      "fragment": ",\r\n\t\tTkCategory:  toNullInt32(req.CategoryID),\r\n\t\tImageUrl:    toNullString(req.ImageURL),\r\n\t})\r\n\tif err != nil {\r\n\t\tif isUniqueViolation(err) {\r\n\t\t\twriteError(w, http.StatusConflict, \"quiz_exists\", \"quiz title already exists\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\twriteError(w, http.StatusInternalServerError, \"create_quiz_failed\"",
+      "tokens": 94,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\create_quiz.go",
+        "start": 67,
+        "end": 76,
+        "startLoc": {
+          "line": 67,
+          "column": 25,
+          "position": 555
+        },
+        "endLoc": {
+          "line": 76,
+          "column": 69,
+          "position": 649
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 77,
+        "end": 86,
+        "startLoc": {
+          "line": 77,
+          "column": 45,
+          "position": 626
+        },
+        "endLoc": {
+          "line": 86,
+          "column": 69,
+          "position": 720
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 14,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tquizID, err := parseIDParam(r, \"quizId\")\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_quiz_id\", \"quiz id is required\")\r\n\t\treturn\r\n\t}\r\n\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\tif !claims.IsAdmin {\r\n\t\twriteError(w, http.StatusForbidden, \"forbidden\", \"only admins can archive quizzes\"",
+      "tokens": 154,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\archive_quiz.go",
+        "start": 24,
+        "end": 37,
+        "startLoc": {
+          "line": 24,
+          "column": 30,
+          "position": 82
+        },
+        "endLoc": {
+          "line": 37,
+          "column": 85,
+          "position": 236
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 27,
+        "end": 40,
+        "startLoc": {
+          "line": 27,
+          "column": 29,
+          "position": 93
+        },
+        "endLoc": {
+          "line": 40,
+          "column": 84,
+          "position": 247
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 53,
+      "fragment": "import \"github.com/ismarM/quizio/internal/httpapi/shared\"\r\n\r\ntype (\r\n\tCreateUserRequest        = shared.CreateUserRequest\r\n\tUpdateDisplayNameRequest = shared.UpdateDisplayNameRequest\r\n\tUpdateRoleRequest        = shared.UpdateRoleRequest\r\n\tUpdatePreferencesRequest = shared.UpdatePreferencesRequest\r\n\tQuestionInput            = shared.QuestionInput\r\n\tAnswerInput              = shared.AnswerInput\r\n\tCreateQuizRequest        = shared.CreateQuizRequest\r\n\tUpdateQuizRequest        = shared.UpdateQuizRequest\r\n\tPublishQuizRequest       = shared.PublishQuizRequest\r\n\tArchiveQuizRequest       = shared.ArchiveQuizRequest\r\n\tCreateQuestionRequest    = shared.CreateQuestionRequest\r\n\tUpdateQuestionRequest    = shared.UpdateQuestionRequest\r\n\tAttemptAnswerInput       = shared.AttemptAnswerInput\r\n\tUpdateAttemptRequest     = shared.UpdateAttemptRequest\r\n\tImageUploadRequest       = shared.ImageUploadRequest\r\n\tErrorResponse            = shared.ErrorResponse\r\n\tUserDTO                  = shared.UserDTO\r\n\tUserResponse             = shared.UserResponse\r\n\tQuizDTO                  = shared.QuizDTO\r\n\tQuizResponse             = shared.QuizResponse\r\n\tQuizListResponse         = shared.QuizListResponse\r\n\tAnswerDTO                = shared.AnswerDTO\r\n\tQuestionDTO              = shared.QuestionDTO\r\n\tQuizFullResponse         = shared.QuizFullResponse\r\n\tAttemptDTO               = shared.AttemptDTO\r\n\tOpenAttemptDTO           = shared.OpenAttemptDTO\r\n\tAttemptQuestionDTO       = shared.AttemptQuestionDTO\r\n\tAttemptStatusResponse    = shared.AttemptStatusResponse\r\n\tAttemptResultResponse    = shared.AttemptResultResponse\r\n\tOpenSessionsResponse     = shared.OpenSessionsResponse\r\n\tAttemptSessionDTO        = shared.AttemptSessionDTO\r\n\tSubmissionsResponse      = shared.SubmissionsResponse\r\n\tSubmissionSummary        = shared.SubmissionSummary\r\n\tImageResponse            = shared.ImageResponse\r\n\tCategoryDTO              = shared.CategoryDTO\r\n\tCategoryListResponse     = shared.CategoryListResponse\r\n\tLeaderboardEntryDTO      = shared.LeaderboardEntryDTO\r\n\tLeaderboardResponse      = shared.LeaderboardResponse\r\n\tQuizAttemptsResponse     = shared.QuizAttemptsResponse\r\n\tQuizAttemptDTO           = shared.QuizAttemptDTO\r\n\tUserClaims               = shared.UserClaims\r\n)\r\n\r\nconst defaultLimit = shared.DefaultLimit\r\n\r\nvar (\r\n\twriteJSON               = shared.WriteJSON\r\n\twriteError              = shared.WriteError\r\n\tdecodeJSON              = shared.DecodeJSON\r\n\tparseIDParam",
+      "tokens": 476,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\aliases.go",
+        "start": 3,
+        "end": 55,
+        "startLoc": {
+          "line": 3,
+          "column": 1,
+          "position": 7
+        },
+        "endLoc": {
+          "line": 55,
+          "column": 14,
+          "position": 483
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\users\\aliases.go",
+        "start": 3,
+        "end": 55,
+        "startLoc": {
+          "line": 3,
+          "column": 1,
+          "position": 7
+        },
+        "endLoc": {
+          "line": 55,
+          "column": 15,
+          "position": 483
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 16,
+      "fragment": ")\r\n\t\treturn\r\n\t}\r\n\r\n\tctx := r.Context()\r\n\ttx, err := h.db.BeginTx(ctx, nil)\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusInternalServerError, \"tx_failed\", \"failed to start transaction\")\r\n\t\treturn\r\n\t}\r\n\tdefer func() {\r\n\t\t_ = tx.Rollback()\r\n\t}()\r\n\r\n\tqtx := h.queries.WithTx(tx)\r\n\tquestionRow",
+      "tokens": 130,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\questions\\update_question.go",
+        "start": 71,
+        "end": 86,
+        "startLoc": {
+          "line": 71,
+          "column": 78,
+          "position": 570
+        },
+        "endLoc": {
+          "line": 86,
+          "column": 13,
+          "position": 700
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\create_quiz.go",
+        "start": 48,
+        "end": 63,
+        "startLoc": {
+          "line": 48,
+          "column": 83,
+          "position": 362
+        },
+        "endLoc": {
+          "line": 63,
+          "column": 9,
+          "position": 492
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 14,
+      "fragment": ",\r\n\t\t\t\tIsCorrect:  answer.IsCorrect,\r\n\t\t\t})\r\n\t\t\tif err != nil {\r\n\t\t\t\twriteError(w, http.StatusInternalServerError, \"create_answer_failed\", \"failed to create answer\")\r\n\t\t\t\treturn\r\n\t\t\t}\r\n\t\t\tanswers = append(answers, AnswerDTO{\r\n\t\t\t\tID:        answerRow.IDAnswer,\r\n\t\t\t\tTitle:     answerRow.Title,\r\n\t\t\t\tIsCorrect: answerRow.IsCorrect,\r\n\t\t\t})\r\n\t\t}\r\n\t}",
+      "tokens": 110,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\questions\\update_question.go",
+        "start": 109,
+        "end": 122,
+        "startLoc": {
+          "line": 109,
+          "column": 27,
+          "position": 974
+        },
+        "endLoc": {
+          "line": 122,
+          "column": 3,
+          "position": 1084
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\create_quiz.go",
+        "start": 108,
+        "end": 122,
+        "startLoc": {
+          "line": 108,
+          "column": 39,
+          "position": 1009
+        },
+        "endLoc": {
+          "line": 122,
+          "column": 12,
+          "position": 1121
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 18,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tquestionID, err := parseIDParam(r, \"questionId\")\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_question_id\", \"question id is required\")\r\n\t\treturn\r\n\t}\r\n\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\tif !claims.IsAdmin {\r\n\t\twriteError(w, http.StatusForbidden, \"forbidden\", \"only admins can manage questions\")\r\n\t\treturn\r\n\t}\r\n\r\n\tquizID",
+      "tokens": 169,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\questions\\delete_question.go",
+        "start": 23,
+        "end": 40,
+        "startLoc": {
+          "line": 23,
+          "column": 33,
+          "position": 81
+        },
+        "endLoc": {
+          "line": 40,
+          "column": 8,
+          "position": 250
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\questions\\update_question.go",
+        "start": 27,
+        "end": 44,
+        "startLoc": {
+          "line": 27,
+          "column": 33,
+          "position": 93
+        },
+        "endLoc": {
+          "line": 44,
+          "column": 5,
+          "position": 262
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 25,
+      "fragment": ")\r\n\t\treturn\r\n\t}\r\n\r\n\tquizID, err := h.queries.GetQuestionQuizID(r.Context(), questionID)\r\n\tif err != nil {\r\n\t\tif errors.Is(err, sql.ErrNoRows) {\r\n\t\t\twriteError(w, http.StatusNotFound, \"not_found\", \"question not found\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\twriteError(w, http.StatusInternalServerError, \"get_question_failed\", \"failed to load question\")\r\n\t\treturn\r\n\t}\r\n\r\n\tstate, err := h.queries.GetQuizState(r.Context(), quizID)\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusInternalServerError, \"get_quiz_failed\", \"failed to load quiz\")\r\n\t\treturn\r\n\t}\r\n\tif state.IsArchived || state.PublishDate.Valid {\r\n\t\twriteError(w, http.StatusConflict, \"quiz_locked\", \"quiz is already published\")\r\n\t\treturn\r\n\t}\r\n\r\n\tif err",
+      "tokens": 234,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\questions\\delete_question.go",
+        "start": 36,
+        "end": 60,
+        "startLoc": {
+          "line": 36,
+          "column": 86,
+          "position": 236
+        },
+        "endLoc": {
+          "line": 60,
+          "column": 8,
+          "position": 470
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\questions\\update_question.go",
+        "start": 46,
+        "end": 70,
+        "startLoc": {
+          "line": 46,
+          "column": 81,
+          "position": 310
+        },
+        "endLoc": {
+          "line": 70,
+          "column": 8,
+          "position": 544
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 18,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tquizID, err := parseIDParam(r, \"quizId\")\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_quiz_id\", \"quiz id is required\")\r\n\t\treturn\r\n\t}\r\n\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\tif !claims.IsAdmin {\r\n\t\twriteError(w, http.StatusForbidden, \"forbidden\", \"only admins can manage questions\")\r\n\t\treturn\r\n\t}\r\n\r\n\tvar req CreateQuestionRequest",
+      "tokens": 173,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\questions\\create_question.go",
+        "start": 27,
+        "end": 44,
+        "startLoc": {
+          "line": 27,
+          "column": 33,
+          "position": 93
+        },
+        "endLoc": {
+          "line": 44,
+          "column": 31,
+          "position": 266
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 27,
+        "end": 44,
+        "startLoc": {
+          "line": 27,
+          "column": 29,
+          "position": 93
+        },
+        "endLoc": {
+          "line": 44,
+          "column": 31,
+          "position": 266
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 20,
+      "fragment": "if err := decodeJSON(r, &req); err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_payload\", \"invalid JSON payload\")\r\n\t\treturn\r\n\t}\r\n\r\n\tstate, err := h.queries.GetQuizState(r.Context(), quizID)\r\n\tif err != nil {\r\n\t\tif errors.Is(err, sql.ErrNoRows) {\r\n\t\t\twriteError(w, http.StatusNotFound, \"not_found\", \"quiz not found\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\twriteError(w, http.StatusInternalServerError, \"get_quiz_failed\", \"failed to load quiz\")\r\n\t\treturn\r\n\t}\r\n\tif state.IsArchived || state.PublishDate.Valid {\r\n\t\twriteError(w, http.StatusConflict, \"quiz_locked\", \"quiz is already published\")\r\n\t\treturn\r\n\t}\r\n\r\n\tif",
+      "tokens": 207,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\questions\\create_question.go",
+        "start": 45,
+        "end": 64,
+        "startLoc": {
+          "line": 45,
+          "column": 2,
+          "position": 270
+        },
+        "endLoc": {
+          "line": 64,
+          "column": 4,
+          "position": 477
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\publish_quiz.go",
+        "start": 46,
+        "end": 73,
+        "startLoc": {
+          "line": 46,
+          "column": 2,
+          "position": 274
+        },
+        "endLoc": {
+          "line": 73,
+          "column": 9,
+          "position": 559
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 13,
+      "fragment": "writeError(w, http.StatusInternalServerError, \"get_quiz_failed\", \"failed to load quiz\")\r\n\t\treturn\r\n\t}\r\n\tif state.IsArchived || state.PublishDate.Valid {\r\n\t\twriteError(w, http.StatusConflict, \"quiz_locked\", \"quiz is already published\")\r\n\t\treturn\r\n\t}\r\n\r\n\tif req.Title == \"\" {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_payload\", \"title is required\")\r\n\t\treturn\r\n\t}\r\n\tif",
+      "tokens": 112,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\questions\\create_question.go",
+        "start": 56,
+        "end": 68,
+        "startLoc": {
+          "line": 56,
+          "column": 3,
+          "position": 405
+        },
+        "endLoc": {
+          "line": 68,
+          "column": 4,
+          "position": 517
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\questions\\update_question.go",
+        "start": 62,
+        "end": 75,
+        "startLoc": {
+          "line": 62,
+          "column": 3,
+          "position": 470
+        },
+        "endLoc": {
+          "line": 75,
+          "column": 5,
+          "position": 584
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 16,
+      "fragment": ")\r\n\t\treturn\r\n\t}\r\n\r\n\tctx := r.Context()\r\n\ttx, err := h.db.BeginTx(ctx, nil)\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusInternalServerError, \"tx_failed\", \"failed to start transaction\")\r\n\t\treturn\r\n\t}\r\n\tdefer func() {\r\n\t\t_ = tx.Rollback()\r\n\t}()\r\n\r\n\tqtx := h.queries.WithTx(tx)\r\n\tquestionRow, err := qtx.CreateQuestion",
+      "tokens": 139,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\questions\\create_question.go",
+        "start": 69,
+        "end": 84,
+        "startLoc": {
+          "line": 69,
+          "column": 81,
+          "position": 548
+        },
+        "endLoc": {
+          "line": 84,
+          "column": 40,
+          "position": 687
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\create_quiz.go",
+        "start": 48,
+        "end": 86,
+        "startLoc": {
+          "line": 48,
+          "column": 83,
+          "position": 362
+        },
+        "endLoc": {
+          "line": 86,
+          "column": 40,
+          "position": 709
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 8,
+      "fragment": "for _, answer := range req.Answers {\r\n\t\tif answer.Title == \"\" {\r\n\t\t\twriteError(w, http.StatusBadRequest, \"invalid_payload\", \"answer title is required\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\tanswerRow, err := qtx.CreateAnswer(ctx, sqlc.CreateAnswerParams{\r\n\t\t\tTitle:      answer.Title,\r\n\t\t\tTkQuestion: questionRow",
+      "tokens": 93,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\questions\\create_question.go",
+        "start": 95,
+        "end": 102,
+        "startLoc": {
+          "line": 95,
+          "column": 2,
+          "position": 796
+        },
+        "endLoc": {
+          "line": 102,
+          "column": 27,
+          "position": 889
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\questions\\update_question.go",
+        "start": 102,
+        "end": 109,
+        "startLoc": {
+          "line": 102,
+          "column": 3,
+          "position": 880
+        },
+        "endLoc": {
+          "line": 109,
+          "column": 27,
+          "position": 973
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 22,
+      "fragment": ".Answers {\r\n\t\tif answer.Title == \"\" {\r\n\t\t\twriteError(w, http.StatusBadRequest, \"invalid_payload\", \"answer title is required\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\tanswerRow, err := qtx.CreateAnswer(ctx, sqlc.CreateAnswerParams{\r\n\t\t\tTitle:      answer.Title,\r\n\t\t\tTkQuestion: questionRow.IDQuestion,\r\n\t\t\tIsCorrect:  answer.IsCorrect,\r\n\t\t})\r\n\t\tif err != nil {\r\n\t\t\twriteError(w, http.StatusInternalServerError, \"create_answer_failed\", \"failed to create answer\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\tanswers = append(answers, AnswerDTO{\r\n\t\t\tID:        answerRow.IDAnswer,\r\n\t\t\tTitle:     answerRow.Title,\r\n\t\t\tIsCorrect: answerRow.IsCorrect,\r\n\t\t})\r\n\t}\r\n\r\n\tif",
+      "tokens": 196,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\questions\\create_question.go",
+        "start": 95,
+        "end": 116,
+        "startLoc": {
+          "line": 95,
+          "column": 28,
+          "position": 808
+        },
+        "endLoc": {
+          "line": 116,
+          "column": 4,
+          "position": 1004
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\create_quiz.go",
+        "start": 101,
+        "end": 122,
+        "startLoc": {
+          "line": 101,
+          "column": 34,
+          "position": 925
+        },
+        "endLoc": {
+          "line": 122,
+          "column": 12,
+          "position": 1121
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 47,
+      "fragment": "import \"github.com/ismarM/quizio/internal/httpapi/shared\"\r\n\r\ntype (\r\n\tCreateUserRequest        = shared.CreateUserRequest\r\n\tUpdateDisplayNameRequest = shared.UpdateDisplayNameRequest\r\n\tUpdateRoleRequest        = shared.UpdateRoleRequest\r\n\tUpdatePreferencesRequest = shared.UpdatePreferencesRequest\r\n\tQuestionInput            = shared.QuestionInput\r\n\tAnswerInput              = shared.AnswerInput\r\n\tCreateQuizRequest        = shared.CreateQuizRequest\r\n\tUpdateQuizRequest        = shared.UpdateQuizRequest\r\n\tPublishQuizRequest       = shared.PublishQuizRequest\r\n\tArchiveQuizRequest       = shared.ArchiveQuizRequest\r\n\tCreateQuestionRequest    = shared.CreateQuestionRequest\r\n\tUpdateQuestionRequest    = shared.UpdateQuestionRequest\r\n\tAttemptAnswerInput       = shared.AttemptAnswerInput\r\n\tUpdateAttemptRequest     = shared.UpdateAttemptRequest\r\n\tImageUploadRequest       = shared.ImageUploadRequest\r\n\tErrorResponse            = shared.ErrorResponse\r\n\tUserDTO                  = shared.UserDTO\r\n\tUserResponse             = shared.UserResponse\r\n\tQuizDTO                  = shared.QuizDTO\r\n\tQuizResponse             = shared.QuizResponse\r\n\tQuizListResponse         = shared.QuizListResponse\r\n\tAnswerDTO                = shared.AnswerDTO\r\n\tQuestionDTO              = shared.QuestionDTO\r\n\tQuizFullResponse         = shared.QuizFullResponse\r\n\tAttemptDTO               = shared.AttemptDTO\r\n\tOpenAttemptDTO           = shared.OpenAttemptDTO\r\n\tAttemptQuestionDTO       = shared.AttemptQuestionDTO\r\n\tAttemptStatusResponse    = shared.AttemptStatusResponse\r\n\tAttemptResultResponse    = shared.AttemptResultResponse\r\n\tOpenSessionsResponse     = shared.OpenSessionsResponse\r\n\tAttemptSessionDTO        = shared.AttemptSessionDTO\r\n\tSubmissionsResponse      = shared.SubmissionsResponse\r\n\tSubmissionSummary        = shared.SubmissionSummary\r\n\tImageResponse            = shared.ImageResponse\r\n\tCategoryDTO              = shared.CategoryDTO\r\n\tCategoryListResponse     = shared.CategoryListResponse\r\n\tLeaderboardEntryDTO      = shared.LeaderboardEntryDTO\r\n\tLeaderboardResponse      = shared.LeaderboardResponse\r\n\tQuizAttemptsResponse     = shared.QuizAttemptsResponse\r\n\tQuizAttemptDTO           = shared.QuizAttemptDTO\r\n\tUserClaims               = shared.UserClaims\r\n)\r\n\r\nvar",
+      "tokens": 427,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\questions\\aliases.go",
+        "start": 3,
+        "end": 49,
+        "startLoc": {
+          "line": 3,
+          "column": 1,
+          "position": 7
+        },
+        "endLoc": {
+          "line": 49,
+          "column": 4,
+          "position": 434
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\users\\aliases.go",
+        "start": 3,
+        "end": 49,
+        "startLoc": {
+          "line": 3,
+          "column": 1,
+          "position": 7
+        },
+        "endLoc": {
+          "line": 49,
+          "column": 6,
+          "position": 434
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 12,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tquizID, err := parseIDParam(r, \"quizId\")\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_quiz_id\", \"quiz id is required\")\r\n\t\treturn\r\n\t}\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\tuserID",
+      "tokens": 128,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\update_attempt_status.go",
+        "start": 26,
+        "end": 37,
+        "startLoc": {
+          "line": 26,
+          "column": 38,
+          "position": 92
+        },
+        "endLoc": {
+          "line": 37,
+          "column": 8,
+          "position": 220
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 27,
+        "end": 39,
+        "startLoc": {
+          "line": 27,
+          "column": 29,
+          "position": 93
+        },
+        "endLoc": {
+          "line": 39,
+          "column": 4,
+          "position": 223
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 14,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tquizID, err := parseIDParam(r, \"quizId\")\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_quiz_id\", \"quiz id is required\")\r\n\t\treturn\r\n\t}\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\tuserID := claims.ID\r\n\r\n\tquizRow",
+      "tokens": 140,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\start_attempt.go",
+        "start": 23,
+        "end": 36,
+        "startLoc": {
+          "line": 23,
+          "column": 31,
+          "position": 83
+        },
+        "endLoc": {
+          "line": 36,
+          "column": 9,
+          "position": 223
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 27,
+        "end": 39,
+        "startLoc": {
+          "line": 27,
+          "column": 29,
+          "position": 93
+        },
+        "endLoc": {
+          "line": 39,
+          "column": 5,
+          "position": 232
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 11,
+      "fragment": "quizRow, err := h.queries.GetQuizByID(r.Context(), quizID)\r\n\tif err != nil {\r\n\t\tif errors.Is(err, sql.ErrNoRows) {\r\n\t\t\twriteError(w, http.StatusNotFound, \"not_found\", \"quiz not found\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\twriteError(w, http.StatusInternalServerError, \"get_quiz_failed\", \"failed to load quiz\")\r\n\t\treturn\r\n\t}\r\n\r\n\tif quizRow",
+      "tokens": 111,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\start_attempt.go",
+        "start": 36,
+        "end": 46,
+        "startLoc": {
+          "line": 36,
+          "column": 2,
+          "position": 223
+        },
+        "endLoc": {
+          "line": 46,
+          "column": 12,
+          "position": 334
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\get_full_quiz.go",
+        "start": 35,
+        "end": 68,
+        "startLoc": {
+          "line": 35,
+          "column": 2,
+          "position": 210
+        },
+        "endLoc": {
+          "line": 68,
+          "column": 10,
+          "position": 515
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 15,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tquizID, err := parseIDParam(r, \"quizId\")\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_quiz_id\", \"quiz id is required\")\r\n\t\treturn\r\n\t}\r\n\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\r\n\tif !claims.IsAdmin {\r\n\t\twriteError(w, http.StatusForbidden, \"forbidden\", \"only admins can list all attempts\"",
+      "tokens": 156,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\list_quiz_attempts_admin.go",
+        "start": 23,
+        "end": 37,
+        "startLoc": {
+          "line": 23,
+          "column": 40,
+          "position": 82
+        },
+        "endLoc": {
+          "line": 37,
+          "column": 87,
+          "position": 238
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 27,
+        "end": 40,
+        "startLoc": {
+          "line": 27,
+          "column": 29,
+          "position": 93
+        },
+        "endLoc": {
+          "line": 40,
+          "column": 84,
+          "position": 247
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 16,
+      "fragment": ")\r\n\t\treturn\r\n\t}\r\n\r\n\t// Verify quiz exists\r\n\t_, err = h.queries.GetQuizByID(r.Context(), quizID)\r\n\tif err != nil {\r\n\t\tif errors.Is(err, sql.ErrNoRows) {\r\n\t\t\twriteError(w, http.StatusNotFound, \"not_found\", \"quiz not found\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\twriteError(w, http.StatusInternalServerError, \"get_quiz_failed\", \"failed to load quiz\")\r\n\t\treturn\r\n\t}\r\n\r\n\tquestions",
+      "tokens": 127,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\list_quiz_attempts_admin.go",
+        "start": 37,
+        "end": 52,
+        "startLoc": {
+          "line": 37,
+          "column": 87,
+          "position": 239
+        },
+        "endLoc": {
+          "line": 52,
+          "column": 11,
+          "position": 366
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\stream_leaderboard.go",
+        "start": 34,
+        "end": 68,
+        "startLoc": {
+          "line": 34,
+          "column": 80,
+          "position": 209
+        },
+        "endLoc": {
+          "line": 68,
+          "column": 4,
+          "position": 513
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 14,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tquizID, err := parseIDParam(r, \"quizId\")\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_quiz_id\", \"quiz id is required\")\r\n\t\treturn\r\n\t}\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\tuserID := claims.ID\r\n\r\n\trow",
+      "tokens": 140,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\get_attempt_status.go",
+        "start": 22,
+        "end": 35,
+        "startLoc": {
+          "line": 22,
+          "column": 35,
+          "position": 79
+        },
+        "endLoc": {
+          "line": 35,
+          "column": 5,
+          "position": 219
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 27,
+        "end": 39,
+        "startLoc": {
+          "line": 27,
+          "column": 29,
+          "position": 93
+        },
+        "endLoc": {
+          "line": 39,
+          "column": 5,
+          "position": 232
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 15,
+      "fragment": "row, err := h.queries.GetAttemptWithQuiz(r.Context(), sqlc.GetAttemptWithQuizParams{\r\n\t\tTkQuiz: quizID,\r\n\t\tTkUser: userID,\r\n\t})\r\n\tif err != nil {\r\n\t\tif errors.Is(err, sql.ErrNoRows) {\r\n\t\t\twriteError(w, http.StatusNotFound, \"not_found\", \"attempt not found\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\twriteError(w, http.StatusInternalServerError, \"get_attempt_failed\", \"failed to load attempt\")\r\n\t\treturn\r\n\t}\r\n\r\n\tif row.TimeTaken.Valid {\r\n\t\tresult",
+      "tokens": 144,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\get_attempt_status.go",
+        "start": 35,
+        "end": 49,
+        "startLoc": {
+          "line": 35,
+          "column": 2,
+          "position": 219
+        },
+        "endLoc": {
+          "line": 49,
+          "column": 9,
+          "position": 363
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\update_attempt_status.go",
+        "start": 45,
+        "end": 59,
+        "startLoc": {
+          "line": 45,
+          "column": 2,
+          "position": 294
+        },
+        "endLoc": {
+          "line": 59,
+          "column": 13,
+          "position": 438
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 10,
+      "fragment": "}\r\n\r\n\tattempt := attemptFromRow(row)\r\n\tresult, err := h.buildAttemptResult(r.Context(), attempt, quizID, false)\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusInternalServerError, \"build_results_failed\", \"failed to build attempt result\")\r\n\t\treturn\r\n\t}\r\n\twriteJSON(w, http.StatusOK, result)\r\n}",
+      "tokens": 98,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\get_attempt_status.go",
+        "start": 75,
+        "end": 84,
+        "startLoc": {
+          "line": 75,
+          "column": 2,
+          "position": 673
+        },
+        "endLoc": {
+          "line": 84,
+          "column": 2,
+          "position": 771
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\update_attempt_status.go",
+        "start": 115,
+        "end": 124,
+        "startLoc": {
+          "line": 115,
+          "column": 2,
+          "position": 1137
+        },
+        "endLoc": {
+          "line": 124,
+          "column": 2,
+          "position": 1235
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 18,
+      "fragment": ")\r\n\t\treturn\r\n\t}\r\n\r\n\trow, err := h.queries.GetAttemptWithQuiz(r.Context(), sqlc.GetAttemptWithQuizParams{\r\n\t\tTkQuiz: quizID,\r\n\t\tTkUser: userID,\r\n\t})\r\n\tif err != nil {\r\n\t\tif errors.Is(err, sql.ErrNoRows) {\r\n\t\t\twriteError(w, http.StatusNotFound, \"not_found\", \"attempt not found\")\r\n\t\t\treturn\r\n\t\t}\r\n\t\twriteError(w, http.StatusInternalServerError, \"get_attempt_failed\", \"failed to load attempt\")\r\n\t\treturn\r\n\t}\r\n\r\n\tattempt",
+      "tokens": 146,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\get_attempt_for_user.go",
+        "start": 44,
+        "end": 61,
+        "startLoc": {
+          "line": 44,
+          "column": 88,
+          "position": 299
+        },
+        "endLoc": {
+          "line": 61,
+          "column": 9,
+          "position": 445
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\update_attempt_status.go",
+        "start": 41,
+        "end": 58,
+        "startLoc": {
+          "line": 41,
+          "column": 81,
+          "position": 280
+        },
+        "endLoc": {
+          "line": 58,
+          "column": 4,
+          "position": 426
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 10,
+      "fragment": "}\r\n\r\n\tresult, err := h.buildAttemptResult(r.Context(), attempt, quizID, true)\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusInternalServerError, \"build_results_failed\", \"failed to build attempt result\")\r\n\t\treturn\r\n\t}\r\n\r\n\twriteJSON(w, http.StatusOK, result)\r\n}",
+      "tokens": 89,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\get_attempt_for_user.go",
+        "start": 67,
+        "end": 76,
+        "startLoc": {
+          "line": 67,
+          "column": 2,
+          "position": 530
+        },
+        "endLoc": {
+          "line": 76,
+          "column": 2,
+          "position": 619
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\get_attempt_status.go",
+        "start": 67,
+        "end": 74,
+        "startLoc": {
+          "line": 67,
+          "column": 3,
+          "position": 583
+        },
+        "endLoc": {
+          "line": 74,
+          "column": 9,
+          "position": 669
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 14,
+      "fragment": "(w http.ResponseWriter, r *http.Request) {\r\n\tquizID, err := parseIDParam(r, \"quizId\")\r\n\tif err != nil {\r\n\t\twriteError(w, http.StatusBadRequest, \"invalid_quiz_id\", \"quiz id is required\")\r\n\t\treturn\r\n\t}\r\n\tclaims, ok := UserFromContext(r.Context())\r\n\tif !ok {\r\n\t\twriteError(w, http.StatusUnauthorized, \"unauthorized\", \"unauthorized\")\r\n\t\treturn\r\n\t}\r\n\tuserID := claims.ID\r\n\r\n\tattempts",
+      "tokens": 140,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\finish_attempt.go",
+        "start": 22,
+        "end": 35,
+        "startLoc": {
+          "line": 22,
+          "column": 32,
+          "position": 79
+        },
+        "endLoc": {
+          "line": 35,
+          "column": 10,
+          "position": 219
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\quizzes\\update_quiz.go",
+        "start": 27,
+        "end": 39,
+        "startLoc": {
+          "line": 27,
+          "column": 29,
+          "position": 93
+        },
+        "endLoc": {
+          "line": 39,
+          "column": 5,
+          "position": 232
+        }
+      }
+    },
+    {
+      "format": "go",
+      "lines": 52,
+      "fragment": "import \"github.com/ismarM/quizio/internal/httpapi/shared\"\r\n\r\ntype (\r\n\tCreateUserRequest        = shared.CreateUserRequest\r\n\tUpdateDisplayNameRequest = shared.UpdateDisplayNameRequest\r\n\tUpdateRoleRequest        = shared.UpdateRoleRequest\r\n\tUpdatePreferencesRequest = shared.UpdatePreferencesRequest\r\n\tQuestionInput            = shared.QuestionInput\r\n\tAnswerInput              = shared.AnswerInput\r\n\tCreateQuizRequest        = shared.CreateQuizRequest\r\n\tUpdateQuizRequest        = shared.UpdateQuizRequest\r\n\tPublishQuizRequest       = shared.PublishQuizRequest\r\n\tArchiveQuizRequest       = shared.ArchiveQuizRequest\r\n\tCreateQuestionRequest    = shared.CreateQuestionRequest\r\n\tUpdateQuestionRequest    = shared.UpdateQuestionRequest\r\n\tAttemptAnswerInput       = shared.AttemptAnswerInput\r\n\tUpdateAttemptRequest     = shared.UpdateAttemptRequest\r\n\tImageUploadRequest       = shared.ImageUploadRequest\r\n\tErrorResponse            = shared.ErrorResponse\r\n\tUserDTO                  = shared.UserDTO\r\n\tUserResponse             = shared.UserResponse\r\n\tQuizDTO                  = shared.QuizDTO\r\n\tQuizResponse             = shared.QuizResponse\r\n\tQuizListResponse         = shared.QuizListResponse\r\n\tAnswerDTO                = shared.AnswerDTO\r\n\tQuestionDTO              = shared.QuestionDTO\r\n\tQuizFullResponse         = shared.QuizFullResponse\r\n\tAttemptDTO               = shared.AttemptDTO\r\n\tOpenAttemptDTO           = shared.OpenAttemptDTO\r\n\tAttemptQuestionDTO       = shared.AttemptQuestionDTO\r\n\tAttemptStatusResponse    = shared.AttemptStatusResponse\r\n\tAttemptResultResponse    = shared.AttemptResultResponse\r\n\tOpenSessionsResponse     = shared.OpenSessionsResponse\r\n\tAttemptSessionDTO        = shared.AttemptSessionDTO\r\n\tSubmissionsResponse      = shared.SubmissionsResponse\r\n\tSubmissionSummary        = shared.SubmissionSummary\r\n\tImageResponse            = shared.ImageResponse\r\n\tCategoryDTO              = shared.CategoryDTO\r\n\tCategoryListResponse     = shared.CategoryListResponse\r\n\tLeaderboardEntryDTO      = shared.LeaderboardEntryDTO\r\n\tLeaderboardResponse      = shared.LeaderboardResponse\r\n\tQuizAttemptsResponse     = shared.QuizAttemptsResponse\r\n\tQuizAttemptDTO           = shared.QuizAttemptDTO\r\n\tUserClaims               = shared.UserClaims\r\n)\r\n\r\nvar (\r\n\twriteJSON               = shared.WriteJSON\r\n\twriteError              = shared.WriteError\r\n\tdecodeJSON              = shared.DecodeJSON\r\n\tparseIDParam            = shared.ParseIDParam\r\n\tnullTimeStringToSeconds",
+      "tokens": 473,
+      "firstFile": {
+        "name": "backend\\internal\\httpapi\\attempts\\aliases.go",
+        "start": 3,
+        "end": 54,
+        "startLoc": {
+          "line": 3,
+          "column": 1,
+          "position": 7
+        },
+        "endLoc": {
+          "line": 54,
+          "column": 25,
+          "position": 480
+        }
+      },
+      "secondFile": {
+        "name": "backend\\internal\\httpapi\\users\\aliases.go",
+        "start": 3,
+        "end": 54,
+        "startLoc": {
+          "line": 3,
+          "column": 1,
+          "position": 7
+        },
+        "endLoc": {
+          "line": 54,
+          "column": 17,
+          "position": 480
+        }
+      }
+    }
+  ]
+}

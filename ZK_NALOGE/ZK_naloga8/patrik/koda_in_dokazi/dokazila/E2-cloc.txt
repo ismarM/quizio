@@ -1,0 +1,15 @@
+npm notice run npx
+npm notice run cloc --exclude-dir=node_modules,sqlc,ui,.next,docs --not-match-f=(-faulty\.go|_test\.go)$ --include-lang=Go,TypeScript,JavaScript backend/internal backend/cmd next/src
+     100 files     148 text files.
+classified 148 filesDuplicate file check 148 files (146 known unique)Unique:      100 files                                               148 unique files.                              
+Counting:  100       5 files ignored.
+
+github.com/AlDanial/cloc v 1.96  T=1.85 s (78.8 files/s, 8657.0 lines/s)
+-------------------------------------------------------------------------------
+Language                     files          blank        comment           code
+-------------------------------------------------------------------------------
+TypeScript                      83           1363             11          10408
+Go                              63            502            459           3296
+-------------------------------------------------------------------------------
+SUM:                           146           1865            470          13704
+-------------------------------------------------------------------------------
