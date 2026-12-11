@@ -1,0 +1,125 @@
+Unable to find image 'sonarsource/sonar-scanner-cli:latest' locally
+latest: Pulling from sonarsource/sonar-scanner-cli
+48c7a3aa33f8: Pulling fs layer
+4d70bf08597b: Pulling fs layer
+a90054572227: Pulling fs layer
+289e4f4e5f22: Pulling fs layer
+9e3b37b567ba: Pulling fs layer
+4f4fb700ef54: Pulling fs layer
+71cb89d1756d: Pulling fs layer
+4f4fb700ef54: Already exists
+4f4fb700ef54: Pull complete
+48c7a3aa33f8: Download complete
+a90054572227: Download complete
+4d70bf08597b: Download complete
+71cb89d1756d: Download complete
+48c7a3aa33f8: Pull complete
+289e4f4e5f22: Download complete
+9e3b37b567ba: Download complete
+9e3b37b567ba: Pull complete
+a90054572227: Pull complete
+4d70bf08597b: Pull complete
+289e4f4e5f22: Pull complete
+71cb89d1756d: Pull complete
+Digest: sha256:8bb84373f00346f9a579adb7ccb2999f8cd050ab7167fa9ae08a16069de03c84
+Status: Downloaded newer image for sonarsource/sonar-scanner-cli:latest
+11:52:30.205 INFO  Scanner configuration file: /opt/sonar-scanner/conf/sonar-scanner.properties
+11:52:30.209 INFO  Project root configuration file: /usr/src/ZK_NALOGE/ZK_naloga9/patrik/sonar-project.properties
+11:52:30.225 INFO  SonarScanner CLI 8.5.0.16571
+11:52:30.229 INFO  Linux 7.3.6-200.fc44.x86_64 amd64
+11:52:31.211 INFO  Communicating with SonarQube Community Build 26.12.0.136340
+11:52:31.212 INFO  JRE provisioning: os[linux], arch[x86_64]
+11:52:33.524 INFO  Starting SonarScanner Engine...
+11:52:33.524 INFO  Java 21.0.13.1 Eclipse Adoptium (64-bit)
+11:52:34.228 INFO  Load global settings
+11:52:34.342 INFO  Load global settings (done) | time=114ms
+11:52:34.349 INFO  Server id: 147B411E-AaJk77XIGlOADJp-WyoX
+11:52:34.610 INFO  Loading required plugins
+11:52:34.611 INFO  Load plugins index
+11:52:34.711 INFO  Load plugins index (done) | time=99ms
+11:52:34.712 INFO  Load/download plugins
+11:52:34.996 INFO  Load/download plugins (done) | time=284ms
+11:52:35.218 INFO  Load project settings for component key: 'quizio-backend-n9'
+11:52:35.231 INFO  Failed to load settings with NOT_FOUND error, which can happen if the project does not exist yet
+11:52:35.244 INFO  Process project properties
+11:52:35.308 INFO  Process project properties (done) | time=64ms
+11:52:35.317 INFO  Project key: quizio-backend-n9
+11:52:35.317 INFO  Base dir: /usr/src
+11:52:35.317 INFO  Working dir: /tmp/.scannerwork
+11:52:35.427 INFO  Load quality profiles
+11:52:35.661 INFO  Load quality profiles (done) | time=233ms
+11:52:35.683 INFO  Load active rules
+11:52:36.030 INFO  Load active rules (done) | time=346ms
+11:52:36.035 INFO  Load analysis cache
+11:52:36.043 INFO  Load analysis cache (404) | time=8ms
+11:52:36.126 INFO  Preprocessing files...
+11:52:36.203 INFO  1 language detected in 63 preprocessed files (done) | time=78ms
+11:52:36.204 INFO  3 files ignored because of inclusion/exclusion patterns
+11:52:36.204 INFO  1 directory skipped because of exclusion patterns (content not counted)
+11:52:36.206 INFO  Loading plugins for detected languages
+11:52:36.206 INFO  Load/download plugins
+11:52:36.352 INFO  Load/download plugins (done) | time=145ms
+11:52:36.415 INFO  Load project repositories
+11:52:36.423 INFO  Load project repositories (done) | time=7ms
+11:52:36.453 INFO  Indexing files...
+11:52:36.454 INFO  Project configuration:
+11:52:36.454 INFO    Included sources: **/*.go
+11:52:36.454 INFO    Excluded sources: **/internal/db/sqlc/**, **/*-faulty.go, **/*_test.go
+11:52:36.481 INFO  63 files indexed (done) | time=28ms
+11:52:36.483 INFO  Quality profile for go: Sonar way core
+11:52:36.488 INFO  ------------- Run sensors on module Quizio backend (Naloga 9)
+11:52:36.552 INFO  Load metrics repository
+11:52:36.587 INFO  Load metrics repository (done) | time=36ms
+11:52:36.966 INFO  Sensor IaC YAML File Type Classification Sensor [iac]
+11:52:36.969 INFO  Sensor IaC YAML File Type Classification Sensor [iac] (done) | time=3ms
+11:52:36.972 INFO  Sensor Code Quality and Security for Go [go]
+11:52:37.101 INFO  10 folders (63 files) to be analyzed
+11:52:38.006 INFO  10/10 folders (63 files) have been analyzed
+11:52:38.008 INFO  Sensor Code Quality and Security for Go [go] (done) | time=1038ms
+11:52:38.008 INFO  Sensor IaC hadolint report Sensor [iac]
+11:52:38.009 INFO  Sensor IaC hadolint report Sensor [iac] (done) | time=0ms
+11:52:38.009 INFO  Sensor Java Config Sensor [iac]
+11:52:38.009 INFO  There are no files to be analyzed for the Java language
+11:52:38.009 INFO  Sensor Java Config Sensor [iac] (done) | time=0ms
+11:52:38.010 INFO  Sensor IaC Docker Sensor [iac]
+11:52:38.015 INFO  There are no files to be analyzed for the Docker language
+11:52:38.015 INFO  Sensor IaC Docker Sensor [iac] (done) | time=5ms
+11:52:38.016 INFO  Sensor TextAndSecretsSensor [text]
+11:52:38.031 INFO  Available processors: 8
+11:52:38.031 INFO  Using 8 threads for analysis.
+11:52:38.297 INFO  The property "sonar.tests" is not set. To improve the analysis accuracy, we categorize a file as a test file if any of the following is true:
+  * The filename starts with "test"
+  * The filename contains "test." or "tests."
+  * Any directory in the file path is named: "doc", "docs", "test", "tests", "mock" or "mocks"
+  * Any directory in the file path has a name ending in "test" or "tests"
+
+11:52:38.320 INFO  Start fetching files for the text and secrets analysis
+11:52:38.325 INFO  Using Git CLI to retrieve dirty files
+11:52:38.511 INFO  Retrieving language associated files and files included via "sonar.text.inclusions" that are tracked by git
+11:52:38.512 INFO  Starting the text and secrets analysis
+11:52:38.513 INFO  63 source files to be analyzed for the text and secrets analysis
+11:52:38.566 INFO  63/63 source files have been analyzed for the text and secrets analysis
+11:52:38.569 INFO  Sensor TextAndSecretsSensor [text] (done) | time=553ms
+11:52:38.571 INFO  ------------- Run sensors on project
+11:52:38.695 INFO  Sensor GoProjectSensor [go]
+11:52:38.695 INFO  Sensor GoProjectSensor [go] (done) | time=0ms
+11:52:38.695 INFO  Sensor IaC Project Sensor [iac]
+11:52:38.696 INFO  Sensor IaC Project Sensor [iac] (done) | time=1ms
+11:52:38.696 INFO  Sensor Zero Coverage Sensor
+11:52:38.715 INFO  Sensor Zero Coverage Sensor (done) | time=18ms
+11:52:38.715 INFO  ------------- Gather SCA dependencies on project
+11:52:38.719 INFO  Dependency analysis skipped
+11:52:38.721 INFO  SCM Publisher is disabled
+11:52:38.729 INFO  CPD Executor 3 files had no CPD blocks
+11:52:38.730 INFO  CPD Executor Calculating CPD for 60 files
+11:52:38.761 INFO  CPD Executor CPD calculation finished (done) | time=31ms
+11:52:38.886 INFO  Analysis report generated in 119ms, dir size=466.9 kB
+11:52:39.004 INFO  Analysis report compressed in 117ms, zip size=268.4 kB
+11:52:39.448 INFO  Analysis report uploaded in 445ms
+11:52:39.449 INFO  ANALYSIS SUCCESSFUL, you can find the results at: http://localhost:9000/dashboard?id=quizio-backend-n9
+11:52:39.450 INFO  Note that you will be able to access the updated dashboard once the server has processed the submitted analysis report
+11:52:39.450 INFO  More about the report processing at http://localhost:9000/api/ce/task?id=af6e7b79-6fb2-4a46-87b0-4604a4ef311e
+11:52:39.475 INFO  Analysis total time: 5.910 s
+11:52:39.477 INFO  SonarScanner Engine completed successfully
+11:52:39.515 INFO  EXECUTION SUCCESS
+11:52:39.516 INFO  Total time: 9.313s

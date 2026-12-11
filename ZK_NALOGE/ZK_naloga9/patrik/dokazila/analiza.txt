@@ -1,0 +1,42 @@
+== Projekt (SonarQube) ==
+  ncloc        3296
+  lines        4320
+  files        63
+  functions    98
+  classes      49
+  complexity   492
+
+== Navzkrižna preverba CC: SonarQube vs. ckgo (po datotekah) ==
+  datotek: 63, razlik: 0, vsota CC sonar=492 ckgo=492
+
+== Funkcije in metode po CC ==
+  nizko         82  (83.7 %)
+  zmerno        14  (14.3 %)
+  visoko         2  (2.0 %)
+  zelo visoko    0  (0.0 %)
+  n=98 povprečje=5.02 mediana=3.0 max=21
+  visoko  CC= 21  Handler.UpdateQuestion                 internal/httpapi/questions/update_question.go:27
+  visoko  CC= 21  Handler.UpdateAttemptStatus            internal/httpapi/attempts/update_attempt_status.go:26
+  zmerno  CC= 19  Handler.ListQuizAttemptsAdmin          internal/httpapi/attempts/list_quiz_attempts_admin.go:23
+  zmerno  CC= 18  Handler.CreateQuiz                     internal/httpapi/quizzes/create_quiz.go:22
+  zmerno  CC= 17  Handler.CreateQuestion                 internal/httpapi/questions/create_question.go:27
+  zmerno  CC= 15  Handler.ListQuizzes                    internal/httpapi/quizzes/list_quizzes.go:23
+  zmerno  CC= 15  IntegrityMiddleware                    internal/httpapi/IntegrityMiddleware.go:19
+  zmerno  CC= 14  main                                   cmd/server/main.go:34
+  zmerno  CC= 13  Handler.PublishQuiz                    internal/httpapi/quizzes/publish_quiz.go:28
+  zmerno  CC= 13  Handler.UpdateQuiz                     internal/httpapi/quizzes/update_quiz.go:27
+  zmerno  CC= 13  Handler.GetAttemptStatus               internal/httpapi/attempts/get_attempt_status.go:22
+  zmerno  CC= 12  Handler.GetSubmissions                 internal/httpapi/users/get_submissions.go:19
+  zmerno  CC= 11  Load                                   internal/config/config.go:25
+  zmerno  CC= 11  Handler.StartAttempt                   internal/httpapi/attempts/start_attempt.go:23
+  zmerno  CC= 11  Handler.GetAttemptForUser              internal/httpapi/attempts/get_attempt_for_user.go:24
+  zmerno  CC= 11  Handler.FinishAttempt                  internal/httpapi/attempts/finish_attempt.go:22
+
+== Razredi (tipi z metodami) ==
+  tip                      NOM  WMC tv.            CBO tv.      CBO_all LCOM4 tv.
+  quizzes.Handler           18  120 zelo visoko     36 visoko        51     1 nizko
+  attempts.Handler          10   93 zelo visoko     19 visoko        29     1 nizko
+  users.Handler             11   55 zelo visoko     23 visoko        31     1 nizko
+  questions.Handler          5   50 zelo visoko     13 zmerno        20     1 nizko
+  quizzes.LeaderboardHub     7   23 zmerno           2 nizko          9     1 nizko
+  config.Config              2    2 nizko            0 nizko          2     2 zmerno

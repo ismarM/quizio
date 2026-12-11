@@ -1,0 +1,982 @@
+{
+  "functions": [
+    {
+      "name": "UpdateQuestion",
+      "receiver": "Handler",
+      "file": "internal/httpapi/questions/update_question.go",
+      "line": 27,
+      "cc": 21,
+      "closures": 1
+    },
+    {
+      "name": "UpdateAttemptStatus",
+      "receiver": "Handler",
+      "file": "internal/httpapi/attempts/update_attempt_status.go",
+      "line": 26,
+      "cc": 21,
+      "closures": 0
+    },
+    {
+      "name": "ListQuizAttemptsAdmin",
+      "receiver": "Handler",
+      "file": "internal/httpapi/attempts/list_quiz_attempts_admin.go",
+      "line": 23,
+      "cc": 19,
+      "closures": 0
+    },
+    {
+      "name": "CreateQuiz",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/create_quiz.go",
+      "line": 22,
+      "cc": 18,
+      "closures": 1
+    },
+    {
+      "name": "CreateQuestion",
+      "receiver": "Handler",
+      "file": "internal/httpapi/questions/create_question.go",
+      "line": 27,
+      "cc": 17,
+      "closures": 1
+    },
+    {
+      "name": "ListQuizzes",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/list_quizzes.go",
+      "line": 23,
+      "cc": 15,
+      "closures": 0
+    },
+    {
+      "name": "IntegrityMiddleware",
+      "file": "internal/httpapi/IntegrityMiddleware.go",
+      "line": 19,
+      "cc": 15,
+      "closures": 2
+    },
+    {
+      "name": "main",
+      "file": "cmd/server/main.go",
+      "line": 34,
+      "cc": 14,
+      "closures": 0
+    },
+    {
+      "name": "PublishQuiz",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/publish_quiz.go",
+      "line": 28,
+      "cc": 13,
+      "closures": 0
+    },
+    {
+      "name": "UpdateQuiz",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/update_quiz.go",
+      "line": 27,
+      "cc": 13,
+      "closures": 0
+    },
+    {
+      "name": "GetAttemptStatus",
+      "receiver": "Handler",
+      "file": "internal/httpapi/attempts/get_attempt_status.go",
+      "line": 22,
+      "cc": 13,
+      "closures": 0
+    },
+    {
+      "name": "GetSubmissions",
+      "receiver": "Handler",
+      "file": "internal/httpapi/users/get_submissions.go",
+      "line": 19,
+      "cc": 12,
+      "closures": 0
+    },
+    {
+      "name": "Load",
+      "file": "internal/config/config.go",
+      "line": 25,
+      "cc": 11,
+      "closures": 0
+    },
+    {
+      "name": "StartAttempt",
+      "receiver": "Handler",
+      "file": "internal/httpapi/attempts/start_attempt.go",
+      "line": 23,
+      "cc": 11,
+      "closures": 0
+    },
+    {
+      "name": "GetAttemptForUser",
+      "receiver": "Handler",
+      "file": "internal/httpapi/attempts/get_attempt_for_user.go",
+      "line": 24,
+      "cc": 11,
+      "closures": 0
+    },
+    {
+      "name": "FinishAttempt",
+      "receiver": "Handler",
+      "file": "internal/httpapi/attempts/finish_attempt.go",
+      "line": 22,
+      "cc": 11,
+      "closures": 0
+    },
+    {
+      "name": "DeleteQuestion",
+      "receiver": "Handler",
+      "file": "internal/httpapi/questions/delete_question.go",
+      "line": 23,
+      "cc": 10,
+      "closures": 0
+    },
+    {
+      "name": "AuthMiddleware",
+      "file": "internal/httpapi/AuthMiddleware.go",
+      "line": 10,
+      "cc": 10,
+      "closures": 1
+    },
+    {
+      "name": "main",
+      "file": "cmd/generate_cert/main.go",
+      "line": 18,
+      "cc": 10,
+      "closures": 0
+    },
+    {
+      "name": "UpdateRole",
+      "receiver": "Handler",
+      "file": "internal/httpapi/users/update_role.go",
+      "line": 27,
+      "cc": 10,
+      "closures": 0
+    },
+    {
+      "name": "Migrate",
+      "file": "internal/db/migrate.go",
+      "line": 14,
+      "cc": 9,
+      "closures": 0
+    },
+    {
+      "name": "calculateLeaderboard",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/helpers.go",
+      "line": 45,
+      "cc": 9,
+      "closures": 0
+    },
+    {
+      "name": "StreamLeaderboard",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/stream_leaderboard.go",
+      "line": 25,
+      "cc": 9,
+      "closures": 0
+    },
+    {
+      "name": "runListener",
+      "receiver": "LeaderboardHub",
+      "file": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "line": 98,
+      "cc": 8,
+      "closures": 2
+    },
+    {
+      "name": "GetQuizInfo",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/get_quiz_info.go",
+      "line": 21,
+      "cc": 7,
+      "closures": 0
+    },
+    {
+      "name": "GetFullQuiz",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/get_full_quiz.go",
+      "line": 22,
+      "cc": 7,
+      "closures": 0
+    },
+    {
+      "name": "GetQuizLeaderboard",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/get_quiz_leaderboard.go",
+      "line": 22,
+      "cc": 6,
+      "closures": 0
+    },
+    {
+      "name": "UpdateDisplayName",
+      "receiver": "Handler",
+      "file": "internal/httpapi/users/update_display_name.go",
+      "line": 22,
+      "cc": 6,
+      "closures": 0
+    },
+    {
+      "name": "ArchiveQuiz",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/archive_quiz.go",
+      "line": 24,
+      "cc": 6,
+      "closures": 0
+    },
+    {
+      "name": "LoadQuizQuestions",
+      "file": "internal/httpapi/shared/quiz.go",
+      "line": 12,
+      "cc": 6,
+      "closures": 0
+    },
+    {
+      "name": "ScoreAttempt",
+      "file": "internal/httpapi/shared/scoring.go",
+      "line": 6,
+      "cc": 6,
+      "closures": 0
+    },
+    {
+      "name": "CreateUser",
+      "receiver": "Handler",
+      "file": "internal/httpapi/users/create_user.go",
+      "line": 20,
+      "cc": 5,
+      "closures": 0
+    },
+    {
+      "name": "DeleteQuiz",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/delete_quiz.go",
+      "line": 20,
+      "cc": 5,
+      "closures": 0
+    },
+    {
+      "name": "GetOpenSessions",
+      "receiver": "Handler",
+      "file": "internal/httpapi/users/get_open_sessions.go",
+      "line": 14,
+      "cc": 5,
+      "closures": 0
+    },
+    {
+      "name": "SortLeaderboardEntries",
+      "file": "internal/httpapi/shared/scoring.go",
+      "line": 36,
+      "cc": 4,
+      "closures": 1
+    },
+    {
+      "name": "NullTimeStringToSeconds",
+      "file": "internal/httpapi/shared/null.go",
+      "line": 25,
+      "cc": 4,
+      "closures": 0
+    },
+    {
+      "name": "ListCategories",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/list_categories.go",
+      "line": 14,
+      "cc": 4,
+      "closures": 0
+    },
+    {
+      "name": "buildAttemptResult",
+      "receiver": "Handler",
+      "file": "internal/httpapi/attempts/helpers.go",
+      "line": 8,
+      "cc": 4,
+      "closures": 0
+    },
+    {
+      "name": "UpdatePreferences",
+      "receiver": "Handler",
+      "file": "internal/httpapi/users/update_preferences.go",
+      "line": 20,
+      "cc": 4,
+      "closures": 0
+    },
+    {
+      "name": "GetUserInfo",
+      "receiver": "Handler",
+      "file": "internal/httpapi/users/get_user_info.go",
+      "line": 19,
+      "cc": 4,
+      "closures": 0
+    },
+    {
+      "name": "GetUserByEmail",
+      "receiver": "Handler",
+      "file": "internal/httpapi/users/get_user_by_email.go",
+      "line": 20,
+      "cc": 4,
+      "closures": 0
+    },
+    {
+      "name": "IsQuizPublishLocked",
+      "file": "internal/httpapi/quizzes/publish_quiz.go",
+      "line": 104,
+      "cc": 3,
+      "closures": 0
+    },
+    {
+      "name": "ParseIDParam",
+      "file": "internal/httpapi/shared/http.go",
+      "line": 52,
+      "cc": 3,
+      "closures": 0
+    },
+    {
+      "name": "DecodeJSON",
+      "file": "internal/httpapi/shared/http.go",
+      "line": 39,
+      "cc": 3,
+      "closures": 0
+    },
+    {
+      "name": "Unsubscribe",
+      "receiver": "LeaderboardHub",
+      "file": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "line": 50,
+      "cc": 3,
+      "closures": 0
+    },
+    {
+      "name": "listenPostgres",
+      "receiver": "LeaderboardHub",
+      "file": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "line": 78,
+      "cc": 3,
+      "closures": 0
+    },
+    {
+      "name": "ParseQueryInt32",
+      "file": "internal/httpapi/shared/http.go",
+      "line": 73,
+      "cc": 3,
+      "closures": 0
+    },
+    {
+      "name": "Broadcast",
+      "receiver": "LeaderboardHub",
+      "file": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "line": 63,
+      "cc": 3,
+      "closures": 0
+    },
+    {
+      "name": "ParseQueryBool",
+      "file": "internal/httpapi/shared/http.go",
+      "line": 86,
+      "cc": 3,
+      "closures": 0
+    },
+    {
+      "name": "loadQuizzes",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/helpers.go",
+      "line": 9,
+      "cc": 3,
+      "closures": 0
+    },
+    {
+      "name": "Open",
+      "file": "internal/db/db.go",
+      "line": 14,
+      "cc": 3,
+      "closures": 0
+    },
+    {
+      "name": "triggerUpdate",
+      "receiver": "LeaderboardHub",
+      "file": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "line": 146,
+      "cc": 3,
+      "closures": 1
+    },
+    {
+      "name": "DeleteUser",
+      "receiver": "Handler",
+      "file": "internal/httpapi/users/delete_user.go",
+      "line": 14,
+      "cc": 3,
+      "closures": 0
+    },
+    {
+      "name": "NormalizeLimit",
+      "file": "internal/httpapi/shared/http.go",
+      "line": 62,
+      "cc": 3,
+      "closures": 0
+    },
+    {
+      "name": "NullTimePtr",
+      "file": "internal/httpapi/shared/null.go",
+      "line": 17,
+      "cc": 2,
+      "closures": 0
+    },
+    {
+      "name": "ToNullString",
+      "file": "internal/httpapi/shared/null.go",
+      "line": 66,
+      "cc": 2,
+      "closures": 0
+    },
+    {
+      "name": "ToNullInt32",
+      "file": "internal/httpapi/shared/null.go",
+      "line": 58,
+      "cc": 2,
+      "closures": 0
+    },
+    {
+      "name": "NullInt32Ptr",
+      "file": "internal/httpapi/shared/null.go",
+      "line": 50,
+      "cc": 2,
+      "closures": 0
+    },
+    {
+      "name": "NullStringPtr",
+      "file": "internal/httpapi/shared/null.go",
+      "line": 9,
+      "cc": 2,
+      "closures": 0
+    },
+    {
+      "name": "requiredEnv",
+      "file": "internal/config/config.go",
+      "line": 110,
+      "cc": 2,
+      "closures": 0
+    },
+    {
+      "name": "mapAttemptResponses",
+      "file": "internal/httpapi/attempts/helpers.go",
+      "line": 49,
+      "cc": 2,
+      "closures": 0
+    },
+    {
+      "name": "NullTimeToSeconds",
+      "file": "internal/httpapi/shared/null.go",
+      "line": 41,
+      "cc": 2,
+      "closures": 0
+    },
+    {
+      "name": "NewRouter",
+      "file": "internal/httpapi/router.go",
+      "line": 21,
+      "cc": 2,
+      "closures": 3
+    },
+    {
+      "name": "IsUniqueViolation",
+      "file": "internal/httpapi/shared/db.go",
+      "line": 18,
+      "cc": 2,
+      "closures": 0
+    },
+    {
+      "name": "Subscribe",
+      "receiver": "LeaderboardHub",
+      "file": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "line": 38,
+      "cc": 2,
+      "closures": 0
+    },
+    {
+      "name": "WriteJSON",
+      "file": "internal/httpapi/shared/http.go",
+      "line": 21,
+      "cc": 2,
+      "closures": 0
+    },
+    {
+      "name": "Int32Ptr",
+      "file": "internal/httpapi/shared/null.go",
+      "line": 74,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "Start",
+      "receiver": "LeaderboardHub",
+      "file": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "line": 34,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "NewLeaderboardHub",
+      "file": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "line": 24,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "StartLeaderboard",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/handler.go",
+      "line": 29,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "New",
+      "file": "internal/httpapi/quizzes/handler.go",
+      "line": 19,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "QuizRoutes",
+      "receiver": "Handler",
+      "file": "internal/httpapi/questions/routes.go",
+      "line": 14,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "Routes",
+      "receiver": "Handler",
+      "file": "internal/httpapi/questions/routes.go",
+      "line": 6,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "New",
+      "file": "internal/httpapi/questions/handler.go",
+      "line": 17,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "loadQuizQuestions",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/questions.go",
+      "line": 9,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "Routes",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/routes.go",
+      "line": 6,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "CategoryRoutes",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/routes.go",
+      "line": 21,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "StreamRoutes",
+      "receiver": "Handler",
+      "file": "internal/httpapi/quizzes/routes.go",
+      "line": 28,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "UserRoutes",
+      "receiver": "Handler",
+      "file": "internal/httpapi/attempts/routes.go",
+      "line": 17,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "Routes",
+      "receiver": "Handler",
+      "file": "internal/httpapi/attempts/routes.go",
+      "line": 6,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "loadQuizQuestions",
+      "receiver": "Handler",
+      "file": "internal/httpapi/attempts/questions.go",
+      "line": 9,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "attemptFromRow",
+      "file": "internal/httpapi/attempts/helpers.go",
+      "line": 39,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "attemptDTOFromAttempt",
+      "file": "internal/httpapi/attempts/helpers.go",
+      "line": 30,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "New",
+      "file": "internal/httpapi/attempts/handler.go",
+      "line": 17,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "QuizFromListRow",
+      "file": "internal/httpapi/shared/quiz.go",
+      "line": 115,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "QuizFromArchiveRow",
+      "file": "internal/httpapi/shared/quiz.go",
+      "line": 99,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "New",
+      "file": "internal/httpapi/users/handler.go",
+      "line": 17,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "userDTO",
+      "file": "internal/httpapi/users/helpers.go",
+      "line": 5,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "loadQuizQuestions",
+      "receiver": "Handler",
+      "file": "internal/httpapi/users/questions.go",
+      "line": 9,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "Routes",
+      "receiver": "Handler",
+      "file": "internal/httpapi/users/routes.go",
+      "line": 6,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "QuizFromPublishRow",
+      "file": "internal/httpapi/shared/quiz.go",
+      "line": 83,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "QuizFromUpdateRow",
+      "file": "internal/httpapi/shared/quiz.go",
+      "line": 67,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "QuizFromQuizRow",
+      "file": "internal/httpapi/shared/quiz.go",
+      "line": 49,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "WriteError",
+      "file": "internal/httpapi/shared/http.go",
+      "line": 31,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "UserFromContext",
+      "file": "internal/httpapi/shared/auth.go",
+      "line": 22,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "WithUser",
+      "file": "internal/httpapi/shared/auth.go",
+      "line": 17,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "ServerAddress",
+      "receiver": "Config",
+      "file": "internal/config/config.go",
+      "line": 106,
+      "cc": 1,
+      "closures": 0
+    },
+    {
+      "name": "DatabaseURL",
+      "receiver": "Config",
+      "file": "internal/config/config.go",
+      "line": 91,
+      "cc": 1,
+      "closures": 0
+    }
+  ],
+  "types": [
+    {
+      "type": "quizzes.Handler",
+      "file": "internal/httpapi/quizzes/handler.go",
+      "nom": 18,
+      "wmc": 120,
+      "cbo": 36,
+      "cbo_all": 51,
+      "lcom4": 1,
+      "coupled": [
+        "quizzes.LeaderboardHub",
+        "shared.AnswerDTO",
+        "shared.AnswerInput",
+        "shared.ArchiveQuizRequest",
+        "shared.AttemptQuestionDTO",
+        "shared.CategoryDTO",
+        "shared.CategoryListResponse",
+        "shared.CreateQuizRequest",
+        "shared.LeaderboardEntryDTO",
+        "shared.LeaderboardResponse",
+        "shared.PublishQuizRequest",
+        "shared.QuestionDTO",
+        "shared.QuestionInput",
+        "shared.QuizDTO",
+        "shared.QuizFullResponse",
+        "shared.QuizListResponse",
+        "shared.QuizResponse",
+        "shared.UpdateQuizRequest",
+        "shared.UserClaims",
+        "sqlc.ArchiveQuizParams",
+        "sqlc.CreateAnswerParams",
+        "sqlc.CreateQuestionParams",
+        "sqlc.CreateQuizParams",
+        "sqlc.CreateQuizRow",
+        "sqlc.GetQuizByIDRow",
+        "sqlc.GetQuizStateRow",
+        "sqlc.ListFinishedAttemptsByQuizRow",
+        "sqlc.ListQuizzesParams",
+        "sqlc.ListQuizzesRow",
+        "sqlc.Queries",
+        "sqlc.QuizioAnswer",
+        "sqlc.QuizioAttemptQuestion",
+        "sqlc.QuizioCategory",
+        "sqlc.QuizioQuestion",
+        "sqlc.SetQuizPublishDateParams",
+        "sqlc.UpdateQuizParams"
+      ],
+      "lcom4_components": [
+        [
+          "ArchiveQuiz",
+          "CategoryRoutes",
+          "CreateQuiz",
+          "DeleteQuiz",
+          "GetFullQuiz",
+          "GetQuizInfo",
+          "GetQuizLeaderboard",
+          "ListCategories",
+          "ListQuizzes",
+          "PublishQuiz",
+          "Routes",
+          "StartLeaderboard",
+          "StreamLeaderboard",
+          "StreamRoutes",
+          "UpdateQuiz",
+          "calculateLeaderboard",
+          "loadQuizQuestions",
+          "loadQuizzes"
+        ]
+      ]
+    },
+    {
+      "type": "attempts.Handler",
+      "file": "internal/httpapi/attempts/handler.go",
+      "nom": 10,
+      "wmc": 93,
+      "cbo": 19,
+      "cbo_all": 29,
+      "lcom4": 1,
+      "coupled": [
+        "shared.AnswerDTO",
+        "shared.AttemptAnswerInput",
+        "shared.AttemptDTO",
+        "shared.AttemptResultResponse",
+        "shared.QuestionDTO",
+        "shared.QuizAttemptDTO",
+        "shared.QuizAttemptsResponse",
+        "shared.UpdateAttemptRequest",
+        "shared.UserClaims",
+        "sqlc.CreateAttemptParams",
+        "sqlc.GetAttemptWithQuizParams",
+        "sqlc.GetAttemptWithQuizRow",
+        "sqlc.GetQuizByIDRow",
+        "sqlc.ListAttemptsByQuizRow",
+        "sqlc.Queries",
+        "sqlc.QuizioAnswer",
+        "sqlc.QuizioAttempt",
+        "sqlc.QuizioAttemptQuestion",
+        "sqlc.UpsertAttemptQuestionParams"
+      ],
+      "lcom4_components": [
+        [
+          "FinishAttempt",
+          "GetAttemptForUser",
+          "GetAttemptStatus",
+          "ListQuizAttemptsAdmin",
+          "Routes",
+          "StartAttempt",
+          "UpdateAttemptStatus",
+          "UserRoutes",
+          "buildAttemptResult",
+          "loadQuizQuestions"
+        ]
+      ]
+    },
+    {
+      "type": "users.Handler",
+      "file": "internal/httpapi/users/handler.go",
+      "nom": 11,
+      "wmc": 55,
+      "cbo": 23,
+      "cbo_all": 31,
+      "lcom4": 1,
+      "coupled": [
+        "shared.AttemptQuestionDTO",
+        "shared.AttemptSessionDTO",
+        "shared.CreateUserRequest",
+        "shared.OpenAttemptDTO",
+        "shared.OpenSessionsResponse",
+        "shared.QuestionDTO",
+        "shared.SubmissionSummary",
+        "shared.SubmissionsResponse",
+        "shared.UpdateDisplayNameRequest",
+        "shared.UpdatePreferencesRequest",
+        "shared.UpdateRoleRequest",
+        "shared.UserClaims",
+        "shared.UserResponse",
+        "sqlc.CreateUserParams",
+        "sqlc.GetQuizByIDRow",
+        "sqlc.ListFinishedAttemptsByUserParams",
+        "sqlc.ListOpenAttemptsByUserRow",
+        "sqlc.Queries",
+        "sqlc.QuizioAttempt",
+        "sqlc.QuizioAttemptQuestion",
+        "sqlc.UpdateUserDisplayNameParams",
+        "sqlc.UpdateUserPreferencesParams",
+        "sqlc.UpdateUserRoleParams"
+      ],
+      "lcom4_components": [
+        [
+          "CreateUser",
+          "DeleteUser",
+          "GetOpenSessions",
+          "GetSubmissions",
+          "GetUserByEmail",
+          "GetUserInfo",
+          "Routes",
+          "UpdateDisplayName",
+          "UpdatePreferences",
+          "UpdateRole",
+          "loadQuizQuestions"
+        ]
+      ]
+    },
+    {
+      "type": "questions.Handler",
+      "file": "internal/httpapi/questions/handler.go",
+      "nom": 5,
+      "wmc": 50,
+      "cbo": 13,
+      "cbo_all": 20,
+      "lcom4": 1,
+      "coupled": [
+        "shared.AnswerDTO",
+        "shared.AnswerInput",
+        "shared.CreateQuestionRequest",
+        "shared.QuestionDTO",
+        "shared.UpdateQuestionRequest",
+        "shared.UserClaims",
+        "sqlc.CreateAnswerParams",
+        "sqlc.CreateQuestionParams",
+        "sqlc.GetQuizStateRow",
+        "sqlc.Queries",
+        "sqlc.QuizioAnswer",
+        "sqlc.QuizioQuestion",
+        "sqlc.UpdateQuestionParams"
+      ],
+      "lcom4_components": [
+        [
+          "CreateQuestion",
+          "DeleteQuestion",
+          "QuizRoutes",
+          "Routes",
+          "UpdateQuestion"
+        ]
+      ]
+    },
+    {
+      "type": "quizzes.LeaderboardHub",
+      "file": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "nom": 7,
+      "wmc": 23,
+      "cbo": 2,
+      "cbo_all": 9,
+      "lcom4": 1,
+      "coupled": [
+        "quizzes.Handler",
+        "shared.LeaderboardResponse"
+      ],
+      "lcom4_components": [
+        [
+          "Broadcast",
+          "Start",
+          "Subscribe",
+          "Unsubscribe",
+          "listenPostgres",
+          "runListener",
+          "triggerUpdate"
+        ]
+      ]
+    },
+    {
+      "type": "config.Config",
+      "file": "internal/config/config.go",
+      "nom": 2,
+      "wmc": 2,
+      "cbo": 0,
+      "cbo_all": 2,
+      "lcom4": 2,
+      "coupled": null,
+      "lcom4_components": [
+        [
+          "DatabaseURL"
+        ],
+        [
+          "ServerAddress"
+        ]
+      ]
+    }
+  ]
+}
