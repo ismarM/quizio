@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="938" height="256" viewBox="0 0 938 256" role="img" aria-labelledby="title summary">
+  <title id="title">Primerjava izbranih vrednosti WMC, CBO in RFC</title><desc id="summary">Prikazani so tipi Go z maksimumi in razredi TS. Dolžine primerjamo znotraj iste metrike in jezika. Go · quizzes.Handler · WMC 123. Go · quizzes.Handler · CBO 10. Go · quizzes.Handler · RFC 86. TypeScript/TSX · ServerFetchError · WMC 1. TypeScript/TSX · ServerFetchError · CBO 1. TypeScript/TSX · ServerFetchError · RFC 2</desc>
+  <rect width="100%" height="100%" rx="12" fill="#f3f6fa"/>
+  <g font-family="system-ui,sans-serif" fill="#182634">
+  <text x="20" y="35" font-size="22" font-weight="700">Primerjava izbranih vrednosti WMC, CBO in RFC</text>
+  <text x="20" y="58" font-size="13">Prikazani so tipi Go z maksimumi in razredi TS. Dolžine primerjamo znotraj iste metrike in jezika.</text>
+  <text x="20" y="94" font-size="12">Go · quizzes.Handler · WMC</text>
+  <rect x="390" y="81" width="480.00" height="16" rx="3" fill="#285c94"/>
+  <text x="877.00" y="94" font-size="12">123</text>
+  <text x="20" y="121" font-size="12">Go · quizzes.Handler · CBO</text>
+  <rect x="390" y="108" width="39.02" height="16" rx="3" fill="#197050"/>
+  <text x="436.02" y="121" font-size="12">10</text>
+  <text x="20" y="148" font-size="12">Go · quizzes.Handler · RFC</text>
+  <rect x="390" y="135" width="335.61" height="16" rx="3" fill="#8a4b16"/>
+  <text x="732.61" y="148" font-size="12">86</text>
+  <text x="20" y="175" font-size="12">TypeScript/TSX · ServerFetchError · WMC</text>
+  <rect x="390" y="162" width="3.90" height="16" rx="3" fill="#285c94"/>
+  <text x="400.90" y="175" font-size="12">1</text>
+  <text x="20" y="202" font-size="12">TypeScript/TSX · ServerFetchError · CBO</text>
+  <rect x="390" y="189" width="3.90" height="16" rx="3" fill="#197050"/>
+  <text x="400.90" y="202" font-size="12">1</text>
+  <text x="20" y="229" font-size="12">TypeScript/TSX · ServerFetchError · RFC</text>
+  <rect x="390" y="216" width="7.80" height="16" rx="3" fill="#8a4b16"/>
+  <text x="404.80" y="229" font-size="12">2</text>
+  </g>
+</svg>

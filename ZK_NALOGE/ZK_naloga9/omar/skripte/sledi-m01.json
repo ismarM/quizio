@@ -1,0 +1,167 @@
+[
+  {
+    "sklop": "Prijava in seja",
+    "sledi": [
+      [
+        "koda",
+        "next/src/app/login/LoginForm.tsx",
+        "await signInWithEmailAndPassword"
+      ],
+      [
+        "koda",
+        "next/src/app/api/session/route.ts",
+        "await adminAuth.createSessionCookie"
+      ],
+      [
+        "test",
+        "testing/functional_testing/tests/01-theme-language.spec.ts",
+        "test(\"TC-01-04"
+      ]
+    ]
+  },
+  {
+    "sklop": "Brskanje in podrobnosti kviza",
+    "sledi": [
+      [
+        "koda",
+        "next/src/app/quizzes/page.tsx",
+        "<QuizBrowser"
+      ],
+      [
+        "koda",
+        "next/src/app/quizzes/[id]/page.tsx",
+        "<QuizDetailCard"
+      ],
+      [
+        "test",
+        "testing/functional_testing/omar/scenarios.spec.ts",
+        "await startQuiz(userPage, quiz)"
+      ]
+    ]
+  },
+  {
+    "sklop": "Skrbniško upravljanje kviza",
+    "sledi": [
+      [
+        "koda",
+        "backend/internal/httpapi/quizzes/create_quiz.go",
+        " CreateQuiz("
+      ],
+      [
+        "koda",
+        "backend/internal/httpapi/quizzes/publish_quiz.go",
+        " PublishQuiz("
+      ],
+      [
+        "test",
+        "testing/functional_testing/tests/02-admin-create-quiz.spec.ts",
+        "test(\"TC-02-02"
+      ],
+      [
+        "test",
+        "testing/functional_testing/ismar/scenarios.spec.ts",
+        "test(\"ISM-FT-01"
+      ]
+    ]
+  },
+  {
+    "sklop": "Sestavljanje vprašanj",
+    "sledi": [
+      [
+        "koda",
+        "backend/internal/httpapi/quizzes/create_quiz.go",
+        "qtx.CreateQuestion"
+      ],
+      [
+        "koda",
+        "backend/internal/httpapi/quizzes/create_quiz.go",
+        "qtx.CreateAnswer"
+      ],
+      [
+        "test",
+        "testing/functional_testing/tests/02-admin-create-quiz.spec.ts",
+        "test(\"TC-02-03"
+      ]
+    ]
+  },
+  {
+    "sklop": "Reševanje in shranjevanje odgovorov",
+    "sledi": [
+      [
+        "koda",
+        "backend/internal/httpapi/attempts/update_attempt_status.go",
+        "h.queries.UpsertAttemptQuestion"
+      ],
+      [
+        "test",
+        "ZK_NALOGE/ZK_naloga6/omar/testi/additional.spec.ts",
+        "expect((await restored.json()).responses"
+      ]
+    ]
+  },
+  {
+    "sklop": "Zaključek in rezultat",
+    "sledi": [
+      [
+        "koda",
+        "backend/internal/httpapi/attempts/finish_attempt.go",
+        "h.buildAttemptResult"
+      ],
+      [
+        "test",
+        "testing/functional_testing/ismar/scenarios.spec.ts",
+        "test(\"ISM-FT-02"
+      ],
+      [
+        "test",
+        "testing/functional_testing/omar/scenarios.spec.ts",
+        "test(\"OMR-FT-02"
+      ]
+    ]
+  },
+  {
+    "sklop": "Zgodovina in nastavitve uporabnika",
+    "sledi": [
+      [
+        "koda",
+        "next/src/app/dashboard/page.tsx",
+        "/api/users/me/submissions"
+      ],
+      [
+        "koda",
+        "backend/internal/httpapi/users/update_preferences.go",
+        " UpdatePreferences("
+      ],
+      [
+        "test",
+        "testing/functional_testing/tests/03-attempt-history.spec.ts",
+        "test(\"TC-03-01"
+      ],
+      [
+        "test",
+        "testing/functional_testing/tests/01-theme-language.spec.ts",
+        "test(\"TC-01-02"
+      ]
+    ]
+  },
+  {
+    "sklop": "Lestvica",
+    "sledi": [
+      [
+        "koda",
+        "backend/internal/httpapi/quizzes/stream_leaderboard.go",
+        " StreamLeaderboard("
+      ],
+      [
+        "test",
+        "testing/functional_testing/omar/scenarios.spec.ts",
+        "test(\"OMR-FT-03"
+      ],
+      [
+        "test",
+        "testing/functional_testing/omar/scenarios.spec.ts",
+        "expect(row).toContainText"
+      ]
+    ]
+  }
+]

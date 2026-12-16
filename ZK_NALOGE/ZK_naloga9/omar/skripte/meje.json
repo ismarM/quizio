@@ -1,0 +1,42 @@
+{
+  "go": {
+    "CC": [
+      {
+        "do": 10,
+        "raven": "nizko"
+      },
+      {
+        "do": 20,
+        "raven": "srednje"
+      },
+      {
+        "do": 50,
+        "raven": "visoko"
+      },
+      {
+        "do": null,
+        "raven": "zelo visoko"
+      }
+    ]
+  },
+  "ts": {
+    "CC": [
+      {
+        "do": 10,
+        "raven": "nizko"
+      },
+      {
+        "do": 20,
+        "raven": "srednje"
+      },
+      {
+        "do": 50,
+        "raven": "visoko"
+      },
+      {
+        "do": null,
+        "raven": "zelo visoko"
+      }
+    ]
+  }
+}

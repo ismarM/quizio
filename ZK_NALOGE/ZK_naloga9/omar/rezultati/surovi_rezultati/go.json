@@ -1,0 +1,1874 @@
+{
+  "Files": [
+    {
+      "Path": "cmd/server/main.go",
+      "LOC": 89,
+      "SLOC": 61
+    },
+    {
+      "Path": "internal/config/config.go",
+      "LOC": 116,
+      "SLOC": 96
+    },
+    {
+      "Path": "internal/db/db.go",
+      "LOC": 29,
+      "SLOC": 22
+    },
+    {
+      "Path": "internal/db/migrate.go",
+      "LOC": 53,
+      "SLOC": 44
+    },
+    {
+      "Path": "internal/httpapi/AuthMiddleware.go",
+      "LOC": 53,
+      "SLOC": 42
+    },
+    {
+      "Path": "internal/httpapi/IntegrityMiddleware.go",
+      "LOC": 95,
+      "SLOC": 80
+    },
+    {
+      "Path": "internal/httpapi/attempts/aliases.go",
+      "LOC": 58,
+      "SLOC": 55
+    },
+    {
+      "Path": "internal/httpapi/attempts/finish_attempt.go",
+      "LOC": 72,
+      "SLOC": 54
+    },
+    {
+      "Path": "internal/httpapi/attempts/get_attempt_for_user.go",
+      "LOC": 76,
+      "SLOC": 53
+    },
+    {
+      "Path": "internal/httpapi/attempts/get_attempt_status.go",
+      "LOC": 84,
+      "SLOC": 66
+    },
+    {
+      "Path": "internal/httpapi/attempts/handler.go",
+      "LOC": 22,
+      "SLOC": 16
+    },
+    {
+      "Path": "internal/httpapi/attempts/helpers.go",
+      "LOC": 58,
+      "SLOC": 55
+    },
+    {
+      "Path": "internal/httpapi/attempts/list_quiz_attempts_admin.go",
+      "LOC": 115,
+      "SLOC": 87
+    },
+    {
+      "Path": "internal/httpapi/attempts/questions.go",
+      "LOC": 11,
+      "SLOC": 8
+    },
+    {
+      "Path": "internal/httpapi/attempts/routes.go",
+      "LOC": 21,
+      "SLOC": 16
+    },
+    {
+      "Path": "internal/httpapi/attempts/start_attempt.go",
+      "LOC": 72,
+      "SLOC": 53
+    },
+    {
+      "Path": "internal/httpapi/attempts/update_attempt_status.go",
+      "LOC": 124,
+      "SLOC": 101
+    },
+    {
+      "Path": "internal/httpapi/questions/aliases.go",
+      "LOC": 55,
+      "SLOC": 52
+    },
+    {
+      "Path": "internal/httpapi/questions/create_question.go",
+      "LOC": 128,
+      "SLOC": 100
+    },
+    {
+      "Path": "internal/httpapi/questions/delete_question.go",
+      "LOC": 66,
+      "SLOC": 45
+    },
+    {
+      "Path": "internal/httpapi/questions/handler.go",
+      "LOC": 22,
+      "SLOC": 16
+    },
+    {
+      "Path": "internal/httpapi/questions/routes.go",
+      "LOC": 18,
+      "SLOC": 13
+    },
+    {
+      "Path": "internal/httpapi/questions/update_question.go",
+      "LOC": 150,
+      "SLOC": 121
+    },
+    {
+      "Path": "internal/httpapi/quizzes/aliases.go",
+      "LOC": 75,
+      "SLOC": 71
+    },
+    {
+      "Path": "internal/httpapi/quizzes/archive_quiz.go",
+      "LOC": 58,
+      "SLOC": 36
+    },
+    {
+      "Path": "internal/httpapi/quizzes/create_quiz.go",
+      "LOC": 154,
+      "SLOC": 128
+    },
+    {
+      "Path": "internal/httpapi/quizzes/delete_quiz.go",
+      "LOC": 43,
+      "SLOC": 25
+    },
+    {
+      "Path": "internal/httpapi/quizzes/get_full_quiz.go",
+      "LOC": 58,
+      "SLOC": 38
+    },
+    {
+      "Path": "internal/httpapi/quizzes/get_quiz_info.go",
+      "LOC": 45,
+      "SLOC": 29
+    },
+    {
+      "Path": "internal/httpapi/quizzes/get_quiz_leaderboard.go",
+      "LOC": 50,
+      "SLOC": 32
+    },
+    {
+      "Path": "internal/httpapi/quizzes/handler.go",
+      "LOC": 31,
+      "SLOC": 23
+    },
+    {
+      "Path": "internal/httpapi/quizzes/helpers.go",
+      "LOC": 105,
+      "SLOC": 90
+    },
+    {
+      "Path": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "LOC": 175,
+      "SLOC": 144
+    },
+    {
+      "Path": "internal/httpapi/quizzes/list_categories.go",
+      "LOC": 36,
+      "SLOC": 22
+    },
+    {
+      "Path": "internal/httpapi/quizzes/list_quizzes.go",
+      "LOC": 90,
+      "SLOC": 63
+    },
+    {
+      "Path": "internal/httpapi/quizzes/publish_quiz.go",
+      "LOC": 110,
+      "SLOC": 79
+    },
+    {
+      "Path": "internal/httpapi/quizzes/questions.go",
+      "LOC": 11,
+      "SLOC": 8
+    },
+    {
+      "Path": "internal/httpapi/quizzes/routes.go",
+      "LOC": 32,
+      "SLOC": 25
+    },
+    {
+      "Path": "internal/httpapi/quizzes/stream_leaderboard.go",
+      "LOC": 95,
+      "SLOC": 69
+    },
+    {
+      "Path": "internal/httpapi/quizzes/update_quiz.go",
+      "LOC": 92,
+      "SLOC": 67
+    },
+    {
+      "Path": "internal/httpapi/router.go",
+      "LOC": 69,
+      "SLOC": 56
+    },
+    {
+      "Path": "internal/httpapi/shared/auth.go",
+      "LOC": 25,
+      "SLOC": 16
+    },
+    {
+      "Path": "internal/httpapi/shared/db.go",
+      "LOC": 24,
+      "SLOC": 18
+    },
+    {
+      "Path": "internal/httpapi/shared/http.go",
+      "LOC": 96,
+      "SLOC": 77
+    },
+    {
+      "Path": "internal/httpapi/shared/null.go",
+      "LOC": 76,
+      "SLOC": 59
+    },
+    {
+      "Path": "internal/httpapi/shared/quiz.go",
+      "LOC": 132,
+      "SLOC": 116
+    },
+    {
+      "Path": "internal/httpapi/shared/scoring.go",
+      "LOC": 52,
+      "SLOC": 42
+    },
+    {
+      "Path": "internal/httpapi/shared/types.go",
+      "LOC": 248,
+      "SLOC": 207
+    },
+    {
+      "Path": "internal/httpapi/users/aliases.go",
+      "LOC": 63,
+      "SLOC": 59
+    },
+    {
+      "Path": "internal/httpapi/users/create_user.go",
+      "LOC": 50,
+      "SLOC": 33
+    },
+    {
+      "Path": "internal/httpapi/users/delete_user.go",
+      "LOC": 28,
+      "SLOC": 15
+    },
+    {
+      "Path": "internal/httpapi/users/get_open_sessions.go",
+      "LOC": 48,
+      "SLOC": 33
+    },
+    {
+      "Path": "internal/httpapi/users/get_submissions.go",
+      "LOC": 106,
+      "SLOC": 80
+    },
+    {
+      "Path": "internal/httpapi/users/get_user_by_email.go",
+      "LOC": 38,
+      "SLOC": 24
+    },
+    {
+      "Path": "internal/httpapi/users/get_user_info.go",
+      "LOC": 38,
+      "SLOC": 24
+    },
+    {
+      "Path": "internal/httpapi/users/handler.go",
+      "LOC": 22,
+      "SLOC": 16
+    },
+    {
+      "Path": "internal/httpapi/users/helpers.go",
+      "LOC": 15,
+      "SLOC": 13
+    },
+    {
+      "Path": "internal/httpapi/users/questions.go",
+      "LOC": 11,
+      "SLOC": 8
+    },
+    {
+      "Path": "internal/httpapi/users/routes.go",
+      "LOC": 18,
+      "SLOC": 15
+    },
+    {
+      "Path": "internal/httpapi/users/update_display_name.go",
+      "LOC": 55,
+      "SLOC": 36
+    },
+    {
+      "Path": "internal/httpapi/users/update_preferences.go",
+      "LOC": 45,
+      "SLOC": 28
+    },
+    {
+      "Path": "internal/httpapi/users/update_role.go",
+      "LOC": 70,
+      "SLOC": 47
+    }
+  ],
+  "Functions": [
+    {
+      "Path": "cmd/server/main.go",
+      "Name": "main",
+      "Line": 34,
+      "Column": 1,
+      "End": 89,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 49,
+      "CC": 14
+    },
+    {
+      "Path": "internal/config/config.go",
+      "Name": "Load",
+      "Line": 25,
+      "Column": 1,
+      "End": 89,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 54,
+      "CC": 11
+    },
+    {
+      "Path": "internal/config/config.go",
+      "Name": "DatabaseURL",
+      "Line": 91,
+      "Column": 1,
+      "End": 104,
+      "Owner": "github.com/ismarM/quizio/internal/config.Config",
+      "Kind": "metoda",
+      "SLOC": 12,
+      "CC": 1
+    },
+    {
+      "Path": "internal/config/config.go",
+      "Name": "ServerAddress",
+      "Line": 106,
+      "Column": 1,
+      "End": 108,
+      "Owner": "github.com/ismarM/quizio/internal/config.Config",
+      "Kind": "metoda",
+      "SLOC": 3,
+      "CC": 1
+    },
+    {
+      "Path": "internal/config/config.go",
+      "Name": "requiredEnv",
+      "Line": 110,
+      "Column": 1,
+      "End": 116,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 7,
+      "CC": 2
+    },
+    {
+      "Path": "internal/db/db.go",
+      "Name": "Open",
+      "Line": 14,
+      "Column": 1,
+      "End": 29,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 13,
+      "CC": 3
+    },
+    {
+      "Path": "internal/db/migrate.go",
+      "Name": "Migrate",
+      "Line": 14,
+      "Column": 1,
+      "End": 53,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 34,
+      "CC": 9
+    },
+    {
+      "Path": "internal/httpapi/AuthMiddleware.go",
+      "Name": "AuthMiddleware",
+      "Line": 10,
+      "Column": 1,
+      "End": 53,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 36,
+      "CC": 10
+    },
+    {
+      "Path": "internal/httpapi/AuthMiddleware.go",
+      "Name": "<anonimna>",
+      "Line": 11,
+      "Column": 26,
+      "End": 52,
+      "Owner": "",
+      "Kind": "anonimna",
+      "SLOC": 34,
+      "CC": 10
+    },
+    {
+      "Path": "internal/httpapi/IntegrityMiddleware.go",
+      "Name": "IntegrityMiddleware",
+      "Line": 19,
+      "Column": 1,
+      "End": 95,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 66,
+      "CC": 15
+    },
+    {
+      "Path": "internal/httpapi/IntegrityMiddleware.go",
+      "Name": "<anonimna>",
+      "Line": 21,
+      "Column": 9,
+      "End": 94,
+      "Owner": "",
+      "Kind": "anonimna",
+      "SLOC": 63,
+      "CC": 15
+    },
+    {
+      "Path": "internal/httpapi/IntegrityMiddleware.go",
+      "Name": "<anonimna>",
+      "Line": 22,
+      "Column": 27,
+      "End": 93,
+      "Owner": "",
+      "Kind": "anonimna",
+      "SLOC": 61,
+      "CC": 15
+    },
+    {
+      "Path": "internal/httpapi/router.go",
+      "Name": "NewRouter",
+      "Line": 21,
+      "Column": 1,
+      "End": 69,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 39,
+      "CC": 2
+    },
+    {
+      "Path": "internal/httpapi/router.go",
+      "Name": "<anonimna>",
+      "Line": 46,
+      "Column": 10,
+      "End": 49,
+      "Owner": "",
+      "Kind": "anonimna",
+      "SLOC": 4,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/router.go",
+      "Name": "<anonimna>",
+      "Line": 52,
+      "Column": 10,
+      "End": 66,
+      "Owner": "",
+      "Kind": "anonimna",
+      "SLOC": 13,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/router.go",
+      "Name": "<anonimna>",
+      "Line": 55,
+      "Column": 19,
+      "End": 65,
+      "Owner": "",
+      "Kind": "anonimna",
+      "SLOC": 10,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/attempts/finish_attempt.go",
+      "Name": "FinishAttempt",
+      "Line": 22,
+      "Column": 1,
+      "End": 72,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/attempts.Handler",
+      "Kind": "metoda",
+      "SLOC": 47,
+      "CC": 11
+    },
+    {
+      "Path": "internal/httpapi/attempts/get_attempt_for_user.go",
+      "Name": "GetAttemptForUser",
+      "Line": 24,
+      "Column": 1,
+      "End": 76,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/attempts.Handler",
+      "Kind": "metoda",
+      "SLOC": 46,
+      "CC": 11
+    },
+    {
+      "Path": "internal/httpapi/attempts/get_attempt_status.go",
+      "Name": "GetAttemptStatus",
+      "Line": 22,
+      "Column": 1,
+      "End": 84,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/attempts.Handler",
+      "Kind": "metoda",
+      "SLOC": 59,
+      "CC": 13
+    },
+    {
+      "Path": "internal/httpapi/attempts/handler.go",
+      "Name": "New",
+      "Line": 17,
+      "Column": 1,
+      "End": 22,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 6,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/attempts/helpers.go",
+      "Name": "buildAttemptResult",
+      "Line": 8,
+      "Column": 1,
+      "End": 29,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/attempts.Handler",
+      "Kind": "metoda",
+      "SLOC": 21,
+      "CC": 4
+    },
+    {
+      "Path": "internal/httpapi/attempts/helpers.go",
+      "Name": "attemptDTOFromAttempt",
+      "Line": 30,
+      "Column": 1,
+      "End": 38,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 9,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/attempts/helpers.go",
+      "Name": "attemptFromRow",
+      "Line": 39,
+      "Column": 1,
+      "End": 48,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 10,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/attempts/helpers.go",
+      "Name": "mapAttemptResponses",
+      "Line": 49,
+      "Column": 1,
+      "End": 58,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 10,
+      "CC": 2
+    },
+    {
+      "Path": "internal/httpapi/attempts/list_quiz_attempts_admin.go",
+      "Name": "ListQuizAttemptsAdmin",
+      "Line": 23,
+      "Column": 1,
+      "End": 115,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/attempts.Handler",
+      "Kind": "metoda",
+      "SLOC": 80,
+      "CC": 19
+    },
+    {
+      "Path": "internal/httpapi/attempts/questions.go",
+      "Name": "loadQuizQuestions",
+      "Line": 9,
+      "Column": 1,
+      "End": 11,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/attempts.Handler",
+      "Kind": "metoda",
+      "SLOC": 3,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/attempts/routes.go",
+      "Name": "Routes",
+      "Line": 6,
+      "Column": 1,
+      "End": 14,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/attempts.Handler",
+      "Kind": "metoda",
+      "SLOC": 9,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/attempts/routes.go",
+      "Name": "UserRoutes",
+      "Line": 17,
+      "Column": 1,
+      "End": 21,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/attempts.Handler",
+      "Kind": "metoda",
+      "SLOC": 5,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/attempts/start_attempt.go",
+      "Name": "StartAttempt",
+      "Line": 23,
+      "Column": 1,
+      "End": 72,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/attempts.Handler",
+      "Kind": "metoda",
+      "SLOC": 45,
+      "CC": 11
+    },
+    {
+      "Path": "internal/httpapi/attempts/update_attempt_status.go",
+      "Name": "UpdateAttemptStatus",
+      "Line": 26,
+      "Column": 1,
+      "End": 124,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/attempts.Handler",
+      "Kind": "metoda",
+      "SLOC": 93,
+      "CC": 21
+    },
+    {
+      "Path": "internal/httpapi/questions/create_question.go",
+      "Name": "CreateQuestion",
+      "Line": 27,
+      "Column": 1,
+      "End": 128,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/questions.Handler",
+      "Kind": "metoda",
+      "SLOC": 93,
+      "CC": 17
+    },
+    {
+      "Path": "internal/httpapi/questions/create_question.go",
+      "Name": "<anonimna>",
+      "Line": 79,
+      "Column": 8,
+      "End": 81,
+      "Owner": "",
+      "Kind": "anonimna",
+      "SLOC": 3,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/questions/delete_question.go",
+      "Name": "DeleteQuestion",
+      "Line": 23,
+      "Column": 1,
+      "End": 66,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/questions.Handler",
+      "Kind": "metoda",
+      "SLOC": 39,
+      "CC": 10
+    },
+    {
+      "Path": "internal/httpapi/questions/handler.go",
+      "Name": "New",
+      "Line": 17,
+      "Column": 1,
+      "End": 22,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 6,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/questions/routes.go",
+      "Name": "Routes",
+      "Line": 6,
+      "Column": 1,
+      "End": 11,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/questions.Handler",
+      "Kind": "metoda",
+      "SLOC": 6,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/questions/routes.go",
+      "Name": "QuizRoutes",
+      "Line": 14,
+      "Column": 1,
+      "End": 18,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/questions.Handler",
+      "Kind": "metoda",
+      "SLOC": 5,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/questions/update_question.go",
+      "Name": "UpdateQuestion",
+      "Line": 27,
+      "Column": 1,
+      "End": 150,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/questions.Handler",
+      "Kind": "metoda",
+      "SLOC": 114,
+      "CC": 21
+    },
+    {
+      "Path": "internal/httpapi/questions/update_question.go",
+      "Name": "<anonimna>",
+      "Line": 81,
+      "Column": 8,
+      "End": 83,
+      "Owner": "",
+      "Kind": "anonimna",
+      "SLOC": 3,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/quizzes/archive_quiz.go",
+      "Name": "ArchiveQuiz",
+      "Line": 24,
+      "Column": 1,
+      "End": 58,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 31,
+      "CC": 6
+    },
+    {
+      "Path": "internal/httpapi/quizzes/create_quiz.go",
+      "Name": "CreateQuiz",
+      "Line": 22,
+      "Column": 1,
+      "End": 154,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 123,
+      "CC": 18
+    },
+    {
+      "Path": "internal/httpapi/quizzes/create_quiz.go",
+      "Name": "<anonimna>",
+      "Line": 58,
+      "Column": 8,
+      "End": 60,
+      "Owner": "",
+      "Kind": "anonimna",
+      "SLOC": 3,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/quizzes/delete_quiz.go",
+      "Name": "DeleteQuiz",
+      "Line": 20,
+      "Column": 1,
+      "End": 43,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 21,
+      "CC": 5
+    },
+    {
+      "Path": "internal/httpapi/quizzes/get_full_quiz.go",
+      "Name": "GetFullQuiz",
+      "Line": 22,
+      "Column": 1,
+      "End": 58,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 32,
+      "CC": 7
+    },
+    {
+      "Path": "internal/httpapi/quizzes/get_quiz_info.go",
+      "Name": "GetQuizInfo",
+      "Line": 21,
+      "Column": 1,
+      "End": 45,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 22,
+      "CC": 7
+    },
+    {
+      "Path": "internal/httpapi/quizzes/get_quiz_leaderboard.go",
+      "Name": "GetQuizLeaderboard",
+      "Line": 22,
+      "Column": 1,
+      "End": 50,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 26,
+      "CC": 6
+    },
+    {
+      "Path": "internal/httpapi/quizzes/handler.go",
+      "Name": "New",
+      "Line": 19,
+      "Column": 1,
+      "End": 26,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 8,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/quizzes/handler.go",
+      "Name": "StartLeaderboard",
+      "Line": 29,
+      "Column": 1,
+      "End": 31,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 3,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/quizzes/helpers.go",
+      "Name": "loadQuizzes",
+      "Line": 9,
+      "Column": 1,
+      "End": 42,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 34,
+      "CC": 3
+    },
+    {
+      "Path": "internal/httpapi/quizzes/helpers.go",
+      "Name": "calculateLeaderboard",
+      "Line": 45,
+      "Column": 1,
+      "End": 105,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 51,
+      "CC": 9
+    },
+    {
+      "Path": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "Name": "NewLeaderboardHub",
+      "Line": 24,
+      "Column": 1,
+      "End": 31,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 8,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "Name": "Start",
+      "Line": 34,
+      "Column": 1,
+      "End": 36,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub",
+      "Kind": "metoda",
+      "SLOC": 3,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "Name": "Subscribe",
+      "Line": 38,
+      "Column": 1,
+      "End": 48,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub",
+      "Kind": "metoda",
+      "SLOC": 10,
+      "CC": 2
+    },
+    {
+      "Path": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "Name": "Unsubscribe",
+      "Line": 50,
+      "Column": 1,
+      "End": 61,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub",
+      "Kind": "metoda",
+      "SLOC": 11,
+      "CC": 3
+    },
+    {
+      "Path": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "Name": "Broadcast",
+      "Line": 63,
+      "Column": 1,
+      "End": 76,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub",
+      "Kind": "metoda",
+      "SLOC": 12,
+      "CC": 4
+    },
+    {
+      "Path": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "Name": "listenPostgres",
+      "Line": 78,
+      "Column": 1,
+      "End": 96,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub",
+      "Kind": "metoda",
+      "SLOC": 18,
+      "CC": 6
+    },
+    {
+      "Path": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "Name": "runListener",
+      "Line": 98,
+      "Column": 1,
+      "End": 144,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub",
+      "Kind": "metoda",
+      "SLOC": 40,
+      "CC": 8
+    },
+    {
+      "Path": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "Name": "<anonimna>",
+      "Line": 107,
+      "Column": 20,
+      "End": 114,
+      "Owner": "",
+      "Kind": "anonimna",
+      "SLOC": 8,
+      "CC": 2
+    },
+    {
+      "Path": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "Name": "<anonimna>",
+      "Line": 123,
+      "Column": 8,
+      "End": 128,
+      "Owner": "",
+      "Kind": "anonimna",
+      "SLOC": 5,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "Name": "triggerUpdate",
+      "Line": 146,
+      "Column": 1,
+      "End": 175,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub",
+      "Kind": "metoda",
+      "SLOC": 23,
+      "CC": 3
+    },
+    {
+      "Path": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "Name": "<anonimna>",
+      "Line": 156,
+      "Column": 5,
+      "End": 174,
+      "Owner": "",
+      "Kind": "anonimna",
+      "SLOC": 14,
+      "CC": 2
+    },
+    {
+      "Path": "internal/httpapi/quizzes/list_categories.go",
+      "Name": "ListCategories",
+      "Line": 14,
+      "Column": 1,
+      "End": 36,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 20,
+      "CC": 4
+    },
+    {
+      "Path": "internal/httpapi/quizzes/list_quizzes.go",
+      "Name": "ListQuizzes",
+      "Line": 23,
+      "Column": 1,
+      "End": 90,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 61,
+      "CC": 15
+    },
+    {
+      "Path": "internal/httpapi/quizzes/publish_quiz.go",
+      "Name": "PublishQuiz",
+      "Line": 28,
+      "Column": 1,
+      "End": 101,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 65,
+      "CC": 13
+    },
+    {
+      "Path": "internal/httpapi/quizzes/publish_quiz.go",
+      "Name": "IsQuizPublishLocked",
+      "Line": 104,
+      "Column": 1,
+      "End": 110,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 6,
+      "CC": 3
+    },
+    {
+      "Path": "internal/httpapi/quizzes/questions.go",
+      "Name": "loadQuizQuestions",
+      "Line": 9,
+      "Column": 1,
+      "End": 11,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 3,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/quizzes/routes.go",
+      "Name": "Routes",
+      "Line": 6,
+      "Column": 1,
+      "End": 18,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 13,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/quizzes/routes.go",
+      "Name": "CategoryRoutes",
+      "Line": 21,
+      "Column": 1,
+      "End": 25,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 5,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/quizzes/routes.go",
+      "Name": "StreamRoutes",
+      "Line": 28,
+      "Column": 1,
+      "End": 32,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 5,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/quizzes/stream_leaderboard.go",
+      "Name": "StreamLeaderboard",
+      "Line": 25,
+      "Column": 1,
+      "End": 95,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 59,
+      "CC": 12
+    },
+    {
+      "Path": "internal/httpapi/quizzes/update_quiz.go",
+      "Name": "UpdateQuiz",
+      "Line": 27,
+      "Column": 1,
+      "End": 92,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Kind": "metoda",
+      "SLOC": 60,
+      "CC": 13
+    },
+    {
+      "Path": "internal/httpapi/shared/auth.go",
+      "Name": "WithUser",
+      "Line": 17,
+      "Column": 1,
+      "End": 19,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 3,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/shared/auth.go",
+      "Name": "UserFromContext",
+      "Line": 22,
+      "Column": 1,
+      "End": 25,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 4,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/shared/db.go",
+      "Name": "IsUniqueViolation",
+      "Line": 18,
+      "Column": 1,
+      "End": 24,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 7,
+      "CC": 2
+    },
+    {
+      "Path": "internal/httpapi/shared/http.go",
+      "Name": "WriteJSON",
+      "Line": 21,
+      "Column": 1,
+      "End": 28,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 8,
+      "CC": 2
+    },
+    {
+      "Path": "internal/httpapi/shared/http.go",
+      "Name": "WriteError",
+      "Line": 31,
+      "Column": 1,
+      "End": 36,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 6,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/shared/http.go",
+      "Name": "DecodeJSON",
+      "Line": 39,
+      "Column": 1,
+      "End": 49,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 11,
+      "CC": 3
+    },
+    {
+      "Path": "internal/httpapi/shared/http.go",
+      "Name": "ParseIDParam",
+      "Line": 52,
+      "Column": 1,
+      "End": 59,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 8,
+      "CC": 3
+    },
+    {
+      "Path": "internal/httpapi/shared/http.go",
+      "Name": "NormalizeLimit",
+      "Line": 62,
+      "Column": 1,
+      "End": 70,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 9,
+      "CC": 3
+    },
+    {
+      "Path": "internal/httpapi/shared/http.go",
+      "Name": "ParseQueryInt32",
+      "Line": 73,
+      "Column": 1,
+      "End": 83,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 11,
+      "CC": 3
+    },
+    {
+      "Path": "internal/httpapi/shared/http.go",
+      "Name": "ParseQueryBool",
+      "Line": 86,
+      "Column": 1,
+      "End": 96,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 11,
+      "CC": 3
+    },
+    {
+      "Path": "internal/httpapi/shared/null.go",
+      "Name": "NullStringPtr",
+      "Line": 9,
+      "Column": 1,
+      "End": 14,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 6,
+      "CC": 2
+    },
+    {
+      "Path": "internal/httpapi/shared/null.go",
+      "Name": "NullTimePtr",
+      "Line": 17,
+      "Column": 1,
+      "End": 22,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 6,
+      "CC": 2
+    },
+    {
+      "Path": "internal/httpapi/shared/null.go",
+      "Name": "NullTimeStringToSeconds",
+      "Line": 25,
+      "Column": 1,
+      "End": 38,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 14,
+      "CC": 4
+    },
+    {
+      "Path": "internal/httpapi/shared/null.go",
+      "Name": "NullTimeToSeconds",
+      "Line": 41,
+      "Column": 1,
+      "End": 47,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 7,
+      "CC": 2
+    },
+    {
+      "Path": "internal/httpapi/shared/null.go",
+      "Name": "NullInt32Ptr",
+      "Line": 50,
+      "Column": 1,
+      "End": 55,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 6,
+      "CC": 2
+    },
+    {
+      "Path": "internal/httpapi/shared/null.go",
+      "Name": "ToNullInt32",
+      "Line": 58,
+      "Column": 1,
+      "End": 63,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 6,
+      "CC": 2
+    },
+    {
+      "Path": "internal/httpapi/shared/null.go",
+      "Name": "ToNullString",
+      "Line": 66,
+      "Column": 1,
+      "End": 71,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 6,
+      "CC": 2
+    },
+    {
+      "Path": "internal/httpapi/shared/null.go",
+      "Name": "Int32Ptr",
+      "Line": 74,
+      "Column": 1,
+      "End": 76,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 3,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/shared/quiz.go",
+      "Name": "LoadQuizQuestions",
+      "Line": 12,
+      "Column": 1,
+      "End": 46,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 33,
+      "CC": 6
+    },
+    {
+      "Path": "internal/httpapi/shared/quiz.go",
+      "Name": "QuizFromQuizRow",
+      "Line": 49,
+      "Column": 1,
+      "End": 64,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 16,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/shared/quiz.go",
+      "Name": "QuizFromUpdateRow",
+      "Line": 67,
+      "Column": 1,
+      "End": 80,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 14,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/shared/quiz.go",
+      "Name": "QuizFromPublishRow",
+      "Line": 83,
+      "Column": 1,
+      "End": 96,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 14,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/shared/quiz.go",
+      "Name": "QuizFromArchiveRow",
+      "Line": 99,
+      "Column": 1,
+      "End": 112,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 14,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/shared/quiz.go",
+      "Name": "QuizFromListRow",
+      "Line": 115,
+      "Column": 1,
+      "End": 132,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 18,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/shared/scoring.go",
+      "Name": "ScoreAttempt",
+      "Line": 6,
+      "Column": 1,
+      "End": 33,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 25,
+      "CC": 6
+    },
+    {
+      "Path": "internal/httpapi/shared/scoring.go",
+      "Name": "SortLeaderboardEntries",
+      "Line": 36,
+      "Column": 1,
+      "End": 52,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 15,
+      "CC": 4
+    },
+    {
+      "Path": "internal/httpapi/shared/scoring.go",
+      "Name": "<anonimna>",
+      "Line": 37,
+      "Column": 22,
+      "End": 51,
+      "Owner": "",
+      "Kind": "anonimna",
+      "SLOC": 13,
+      "CC": 4
+    },
+    {
+      "Path": "internal/httpapi/users/create_user.go",
+      "Name": "CreateUser",
+      "Line": 20,
+      "Column": 1,
+      "End": 50,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/users.Handler",
+      "Kind": "metoda",
+      "SLOC": 28,
+      "CC": 5
+    },
+    {
+      "Path": "internal/httpapi/users/delete_user.go",
+      "Name": "DeleteUser",
+      "Line": 14,
+      "Column": 1,
+      "End": 28,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/users.Handler",
+      "Kind": "metoda",
+      "SLOC": 13,
+      "CC": 3
+    },
+    {
+      "Path": "internal/httpapi/users/get_open_sessions.go",
+      "Name": "GetOpenSessions",
+      "Line": 14,
+      "Column": 1,
+      "End": 48,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/users.Handler",
+      "Kind": "metoda",
+      "SLOC": 31,
+      "CC": 5
+    },
+    {
+      "Path": "internal/httpapi/users/get_submissions.go",
+      "Name": "GetSubmissions",
+      "Line": 19,
+      "Column": 1,
+      "End": 106,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/users.Handler",
+      "Kind": "metoda",
+      "SLOC": 75,
+      "CC": 12
+    },
+    {
+      "Path": "internal/httpapi/users/get_user_by_email.go",
+      "Name": "GetUserByEmail",
+      "Line": 20,
+      "Column": 1,
+      "End": 38,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/users.Handler",
+      "Kind": "metoda",
+      "SLOC": 17,
+      "CC": 4
+    },
+    {
+      "Path": "internal/httpapi/users/get_user_info.go",
+      "Name": "GetUserInfo",
+      "Line": 19,
+      "Column": 1,
+      "End": 38,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/users.Handler",
+      "Kind": "metoda",
+      "SLOC": 18,
+      "CC": 4
+    },
+    {
+      "Path": "internal/httpapi/users/handler.go",
+      "Name": "New",
+      "Line": 17,
+      "Column": 1,
+      "End": 22,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 6,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/users/helpers.go",
+      "Name": "userDTO",
+      "Line": 5,
+      "Column": 1,
+      "End": 15,
+      "Owner": "",
+      "Kind": "funkcija",
+      "SLOC": 11,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/users/questions.go",
+      "Name": "loadQuizQuestions",
+      "Line": 9,
+      "Column": 1,
+      "End": 11,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/users.Handler",
+      "Kind": "metoda",
+      "SLOC": 3,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/users/routes.go",
+      "Name": "Routes",
+      "Line": 6,
+      "Column": 1,
+      "End": 18,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/users.Handler",
+      "Kind": "metoda",
+      "SLOC": 13,
+      "CC": 1
+    },
+    {
+      "Path": "internal/httpapi/users/update_display_name.go",
+      "Name": "UpdateDisplayName",
+      "Line": 22,
+      "Column": 1,
+      "End": 55,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/users.Handler",
+      "Kind": "metoda",
+      "SLOC": 30,
+      "CC": 6
+    },
+    {
+      "Path": "internal/httpapi/users/update_preferences.go",
+      "Name": "UpdatePreferences",
+      "Line": 20,
+      "Column": 1,
+      "End": 45,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/users.Handler",
+      "Kind": "metoda",
+      "SLOC": 23,
+      "CC": 4
+    },
+    {
+      "Path": "internal/httpapi/users/update_role.go",
+      "Name": "UpdateRole",
+      "Line": 27,
+      "Column": 1,
+      "End": 70,
+      "Owner": "github.com/ismarM/quizio/internal/httpapi/users.Handler",
+      "Kind": "metoda",
+      "SLOC": 38,
+      "CC": 10
+    }
+  ],
+  "Objects": [
+    {
+      "Path": "internal/config/config.go",
+      "Name": "github.com/ismarM/quizio/internal/config.Config",
+      "Line": 13,
+      "Column": 6,
+      "End": 23,
+      "WMC": 2,
+      "Methods": 2,
+      "Coupling": [],
+      "Responses": [
+        "(*net/url.URL).Query",
+        "(*net/url.URL).String",
+        "(github.com/ismarM/quizio/internal/config.Config).DatabaseURL",
+        "(github.com/ismarM/quizio/internal/config.Config).ServerAddress",
+        "(net/url.Values).Encode",
+        "(net/url.Values).Set",
+        "fmt.Sprintf",
+        "net/url.UserPassword"
+      ],
+      "Unresolved": 0
+    },
+    {
+      "Path": "internal/httpapi/attempts/handler.go",
+      "Name": "github.com/ismarM/quizio/internal/httpapi/attempts.Handler",
+      "Line": 11,
+      "Column": 6,
+      "End": 14,
+      "WMC": 93,
+      "Methods": 10,
+      "Coupling": [
+        "context.Context",
+        "database/sql.DB",
+        "github.com/go-chi/chi/v5.Router",
+        "github.com/ismarM/quizio/internal/db/sqlc.Queries",
+        "github.com/ismarM/quizio/internal/httpapi/shared.AttemptDTO",
+        "github.com/ismarM/quizio/internal/httpapi/shared.AttemptResultResponse",
+        "github.com/ismarM/quizio/internal/httpapi/shared.QuestionDTO",
+        "net/http.Request",
+        "net/http.ResponseWriter"
+      ],
+      "Responses": [
+        "(*github.com/go-chi/chi/v5.Mux).Get",
+        "(*github.com/go-chi/chi/v5.Mux).Patch",
+        "(*github.com/go-chi/chi/v5.Mux).Post",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).CreateAttempt",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).FinalizeAttempt",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).FinalizeAttemptIfExpired",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).GetAttemptWithQuiz",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).GetQuestionQuizID",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).GetQuizByID",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).ListAnswersByQuestion",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).ListAttemptQuestions",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).ListAttemptsByQuiz",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).ListAttemptsByUser",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).UpsertAttemptQuestion",
+        "(*github.com/ismarM/quizio/internal/httpapi/attempts.Handler).FinishAttempt",
+        "(*github.com/ismarM/quizio/internal/httpapi/attempts.Handler).GetAttemptForUser",
+        "(*github.com/ismarM/quizio/internal/httpapi/attempts.Handler).GetAttemptStatus",
+        "(*github.com/ismarM/quizio/internal/httpapi/attempts.Handler).ListQuizAttemptsAdmin",
+        "(*github.com/ismarM/quizio/internal/httpapi/attempts.Handler).Routes",
+        "(*github.com/ismarM/quizio/internal/httpapi/attempts.Handler).StartAttempt",
+        "(*github.com/ismarM/quizio/internal/httpapi/attempts.Handler).UpdateAttemptStatus",
+        "(*github.com/ismarM/quizio/internal/httpapi/attempts.Handler).UserRoutes",
+        "(*github.com/ismarM/quizio/internal/httpapi/attempts.Handler).buildAttemptResult",
+        "(*github.com/ismarM/quizio/internal/httpapi/attempts.Handler).loadQuizQuestions",
+        "(*net/http.Request).Context",
+        "(time.Time).Add",
+        "(time.Time).After",
+        "errors.Is",
+        "github.com/go-chi/chi/v5.NewRouter",
+        "github.com/ismarM/quizio/internal/httpapi/attempts.attemptDTOFromAttempt",
+        "github.com/ismarM/quizio/internal/httpapi/attempts.attemptFromRow",
+        "github.com/ismarM/quizio/internal/httpapi/attempts.mapAttemptResponses",
+        "github.com/ismarM/quizio/internal/httpapi/shared.DecodeJSON",
+        "github.com/ismarM/quizio/internal/httpapi/shared.IsUniqueViolation",
+        "github.com/ismarM/quizio/internal/httpapi/shared.LoadQuizQuestions",
+        "github.com/ismarM/quizio/internal/httpapi/shared.NullTimeStringToSeconds",
+        "github.com/ismarM/quizio/internal/httpapi/shared.ParseIDParam",
+        "github.com/ismarM/quizio/internal/httpapi/shared.QuizFromQuizRow",
+        "github.com/ismarM/quizio/internal/httpapi/shared.WriteError",
+        "github.com/ismarM/quizio/internal/httpapi/shared.WriteJSON",
+        "strings.Index",
+        "time.Now"
+      ],
+      "Unresolved": 6
+    },
+    {
+      "Path": "internal/httpapi/questions/handler.go",
+      "Name": "github.com/ismarM/quizio/internal/httpapi/questions.Handler",
+      "Line": 11,
+      "Column": 6,
+      "End": 14,
+      "WMC": 50,
+      "Methods": 5,
+      "Coupling": [
+        "database/sql.DB",
+        "github.com/go-chi/chi/v5.Router",
+        "github.com/ismarM/quizio/internal/db/sqlc.Queries",
+        "net/http.Request",
+        "net/http.ResponseWriter"
+      ],
+      "Responses": [
+        "(*database/sql.DB).BeginTx",
+        "(*database/sql.Tx).Commit",
+        "(*github.com/go-chi/chi/v5.Mux).Delete",
+        "(*github.com/go-chi/chi/v5.Mux).Post",
+        "(*github.com/go-chi/chi/v5.Mux).Put",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).CreateAnswer",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).CreateQuestion",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).DeleteAnswersByQuestion",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).DeleteQuestion",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).GetQuestionQuizID",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).GetQuizState",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).ListAnswersByQuestion",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).UpdateQuestion",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).WithTx",
+        "(*github.com/ismarM/quizio/internal/httpapi/questions.Handler).CreateQuestion",
+        "(*github.com/ismarM/quizio/internal/httpapi/questions.Handler).DeleteQuestion",
+        "(*github.com/ismarM/quizio/internal/httpapi/questions.Handler).QuizRoutes",
+        "(*github.com/ismarM/quizio/internal/httpapi/questions.Handler).Routes",
+        "(*github.com/ismarM/quizio/internal/httpapi/questions.Handler).UpdateQuestion",
+        "(*net/http.Request).Context",
+        "errors.Is",
+        "github.com/go-chi/chi/v5.NewRouter",
+        "github.com/ismarM/quizio/internal/httpapi/shared.DecodeJSON",
+        "github.com/ismarM/quizio/internal/httpapi/shared.ParseIDParam",
+        "github.com/ismarM/quizio/internal/httpapi/shared.WriteError",
+        "github.com/ismarM/quizio/internal/httpapi/shared.WriteJSON"
+      ],
+      "Unresolved": 5
+    },
+    {
+      "Path": "internal/httpapi/quizzes/handler.go",
+      "Name": "github.com/ismarM/quizio/internal/httpapi/quizzes.Handler",
+      "Line": 12,
+      "Column": 6,
+      "End": 16,
+      "WMC": 123,
+      "Methods": 18,
+      "Coupling": [
+        "context.Context",
+        "database/sql.DB",
+        "github.com/go-chi/chi/v5.Router",
+        "github.com/ismarM/quizio/internal/db/sqlc.Queries",
+        "github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub",
+        "github.com/ismarM/quizio/internal/httpapi/shared.LeaderboardResponse",
+        "github.com/ismarM/quizio/internal/httpapi/shared.QuestionDTO",
+        "github.com/ismarM/quizio/internal/httpapi/shared.QuizDTO",
+        "net/http.Request",
+        "net/http.ResponseWriter"
+      ],
+      "Responses": [
+        "(*database/sql.DB).BeginTx",
+        "(*database/sql.Tx).Commit",
+        "(*github.com/go-chi/chi/v5.Mux).Delete",
+        "(*github.com/go-chi/chi/v5.Mux).Get",
+        "(*github.com/go-chi/chi/v5.Mux).Patch",
+        "(*github.com/go-chi/chi/v5.Mux).Post",
+        "(*github.com/go-chi/chi/v5.Mux).Put",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).ArchiveQuiz",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).CreateAnswer",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).CreateQuestion",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).CreateQuiz",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).DeleteQuiz",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).GetQuizByID",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).GetQuizState",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).ListAttemptQuestions",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).ListCategories",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).ListFinishedAttemptsByQuiz",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).ListQuizzes",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).SetQuizPublishDate",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).UpdateQuiz",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).WithTx",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).ArchiveQuiz",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).CategoryRoutes",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).CreateQuiz",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).DeleteQuiz",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).GetFullQuiz",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).GetQuizInfo",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).GetQuizLeaderboard",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).ListCategories",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).ListQuizzes",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).PublishQuiz",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).Routes",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).StartLeaderboard",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).StreamLeaderboard",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).StreamRoutes",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).UpdateQuiz",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).calculateLeaderboard",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).loadQuizQuestions",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.Handler).loadQuizzes",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub).Start",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub).Subscribe",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub).Unsubscribe",
+        "(*net/http.Request).Context",
+        "(*net/http.ResponseController).Flush",
+        "(*net/http.ResponseController).SetWriteDeadline",
+        "(*net/url.URL).Query",
+        "(*time.Ticker).Stop",
+        "(context.Context).Done",
+        "(net/http.Header).Set",
+        "(net/http.ResponseWriter).Header",
+        "(net/http.ResponseWriter).WriteHeader",
+        "(net/url.Values).Get",
+        "(time.Time).After",
+        "encoding/json.Marshal",
+        "errors.Is",
+        "fmt.Fprint",
+        "fmt.Fprintf",
+        "github.com/go-chi/chi/v5.NewRouter",
+        "github.com/ismarM/quizio/internal/httpapi/quizzes.IsQuizPublishLocked",
+        "github.com/ismarM/quizio/internal/httpapi/shared.DecodeJSON",
+        "github.com/ismarM/quizio/internal/httpapi/shared.Int32Ptr",
+        "github.com/ismarM/quizio/internal/httpapi/shared.IsUniqueViolation",
+        "github.com/ismarM/quizio/internal/httpapi/shared.LoadQuizQuestions",
+        "github.com/ismarM/quizio/internal/httpapi/shared.NormalizeLimit",
+        "github.com/ismarM/quizio/internal/httpapi/shared.NullInt32Ptr",
+        "github.com/ismarM/quizio/internal/httpapi/shared.NullStringPtr",
+        "github.com/ismarM/quizio/internal/httpapi/shared.NullTimePtr",
+        "github.com/ismarM/quizio/internal/httpapi/shared.NullTimeStringToSeconds",
+        "github.com/ismarM/quizio/internal/httpapi/shared.ParseIDParam",
+        "github.com/ismarM/quizio/internal/httpapi/shared.ParseQueryBool",
+        "github.com/ismarM/quizio/internal/httpapi/shared.ParseQueryInt32",
+        "github.com/ismarM/quizio/internal/httpapi/shared.QuizFromArchiveRow",
+        "github.com/ismarM/quizio/internal/httpapi/shared.QuizFromListRow",
+        "github.com/ismarM/quizio/internal/httpapi/shared.QuizFromPublishRow",
+        "github.com/ismarM/quizio/internal/httpapi/shared.QuizFromQuizRow",
+        "github.com/ismarM/quizio/internal/httpapi/shared.QuizFromUpdateRow",
+        "github.com/ismarM/quizio/internal/httpapi/shared.ScoreAttempt",
+        "github.com/ismarM/quizio/internal/httpapi/shared.SortLeaderboardEntries",
+        "github.com/ismarM/quizio/internal/httpapi/shared.ToNullInt32",
+        "github.com/ismarM/quizio/internal/httpapi/shared.ToNullString",
+        "github.com/ismarM/quizio/internal/httpapi/shared.WriteError",
+        "github.com/ismarM/quizio/internal/httpapi/shared.WriteJSON",
+        "log.Printf",
+        "net/http.NewResponseController",
+        "time.NewTicker",
+        "time.Now"
+      ],
+      "Unresolved": 11
+    },
+    {
+      "Path": "internal/httpapi/quizzes/leaderboard_hub.go",
+      "Name": "github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub",
+      "Line": 16,
+      "Column": 6,
+      "End": 22,
+      "WMC": 27,
+      "Methods": 7,
+      "Coupling": [
+        "context.Context",
+        "database/sql.DB",
+        "github.com/ismarM/quizio/internal/httpapi/shared.LeaderboardResponse",
+        "sync.RWMutex"
+      ],
+      "Responses": [
+        "(*database/sql.Conn).Close",
+        "(*database/sql.Conn).Raw",
+        "(*database/sql.DB).Conn",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub).Broadcast",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub).Start",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub).Subscribe",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub).Unsubscribe",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub).listenPostgres",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub).runListener",
+        "(*github.com/ismarM/quizio/internal/httpapi/quizzes.LeaderboardHub).triggerUpdate",
+        "(*github.com/jackc/pgx/v5.Conn).Exec",
+        "(*github.com/jackc/pgx/v5.Conn).WaitForNotification",
+        "(*sync.RWMutex).Lock",
+        "(*sync.RWMutex).RLock",
+        "(*sync.RWMutex).RUnlock",
+        "(*sync.RWMutex).Unlock",
+        "(context.Context).Done",
+        "log.Printf",
+        "log.Println",
+        "strconv.ParseInt",
+        "time.After"
+      ],
+      "Unresolved": 2
+    },
+    {
+      "Path": "internal/httpapi/users/handler.go",
+      "Name": "github.com/ismarM/quizio/internal/httpapi/users.Handler",
+      "Line": 11,
+      "Column": 6,
+      "End": 14,
+      "WMC": 55,
+      "Methods": 11,
+      "Coupling": [
+        "context.Context",
+        "database/sql.DB",
+        "github.com/go-chi/chi/v5.Router",
+        "github.com/ismarM/quizio/internal/db/sqlc.Queries",
+        "github.com/ismarM/quizio/internal/httpapi/shared.QuestionDTO",
+        "net/http.Request",
+        "net/http.ResponseWriter"
+      ],
+      "Responses": [
+        "(*github.com/go-chi/chi/v5.Mux).Delete",
+        "(*github.com/go-chi/chi/v5.Mux).Get",
+        "(*github.com/go-chi/chi/v5.Mux).Patch",
+        "(*github.com/go-chi/chi/v5.Mux).Post",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).CreateUser",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).DeleteUser",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).FinalizeExpiredAttemptsForUser",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).GetQuizByID",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).GetUserByEmail",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).GetUserByID",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).ListAttemptQuestions",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).ListFinishedAttemptsByUser",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).ListOpenAttemptsByUser",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).UpdateUserDisplayName",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).UpdateUserPreferences",
+        "(*github.com/ismarM/quizio/internal/db/sqlc.Queries).UpdateUserRole",
+        "(*github.com/ismarM/quizio/internal/httpapi/users.Handler).CreateUser",
+        "(*github.com/ismarM/quizio/internal/httpapi/users.Handler).DeleteUser",
+        "(*github.com/ismarM/quizio/internal/httpapi/users.Handler).GetOpenSessions",
+        "(*github.com/ismarM/quizio/internal/httpapi/users.Handler).GetSubmissions",
+        "(*github.com/ismarM/quizio/internal/httpapi/users.Handler).GetUserByEmail",
+        "(*github.com/ismarM/quizio/internal/httpapi/users.Handler).GetUserInfo",
+        "(*github.com/ismarM/quizio/internal/httpapi/users.Handler).Routes",
+        "(*github.com/ismarM/quizio/internal/httpapi/users.Handler).UpdateDisplayName",
+        "(*github.com/ismarM/quizio/internal/httpapi/users.Handler).UpdatePreferences",
+        "(*github.com/ismarM/quizio/internal/httpapi/users.Handler).UpdateRole",
+        "(*github.com/ismarM/quizio/internal/httpapi/users.Handler).loadQuizQuestions",
+        "(*net/http.Request).Context",
+        "(net/http.Header).Get",
+        "errors.Is",
+        "github.com/go-chi/chi/v5.NewRouter",
+        "github.com/go-chi/chi/v5.URLParam",
+        "github.com/ismarM/quizio/internal/httpapi/shared.DecodeJSON",
+        "github.com/ismarM/quizio/internal/httpapi/shared.IsUniqueViolation",
+        "github.com/ismarM/quizio/internal/httpapi/shared.LoadQuizQuestions",
+        "github.com/ismarM/quizio/internal/httpapi/shared.NormalizeLimit",
+        "github.com/ismarM/quizio/internal/httpapi/shared.NullTimeStringToSeconds",
+        "github.com/ismarM/quizio/internal/httpapi/shared.ParseQueryInt32",
+        "github.com/ismarM/quizio/internal/httpapi/shared.ScoreAttempt",
+        "github.com/ismarM/quizio/internal/httpapi/shared.ToNullString",
+        "github.com/ismarM/quizio/internal/httpapi/shared.WriteError",
+        "github.com/ismarM/quizio/internal/httpapi/shared.WriteJSON",
+        "github.com/ismarM/quizio/internal/httpapi/users.userDTO",
+        "strconv.ParseInt",
+        "strings.TrimSpace"
+      ],
+      "Unresolved": 7
+    }
+  ]
+}

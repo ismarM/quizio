@@ -1,0 +1,770 @@
+[
+  {
+    "datoteka": "backend/.air.toml",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/.dockerignore",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/.env.example",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/.gitignore",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/Dockerfile",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/README.md",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/cmd/generate_cert/main.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/cmd/server/main.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/docs/docs.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/docs/swagger.json",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/docs/swagger.yaml",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/go.mod",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/go.sum",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/internal/config/config.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/db/db.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/db/migrate.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/db/queries/queries.sql",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/internal/db/sqlc/db.go",
+    "izlocitev": "generirano s sqlc"
+  },
+  {
+    "datoteka": "backend/internal/db/sqlc/models.go",
+    "izlocitev": "generirano s sqlc"
+  },
+  {
+    "datoteka": "backend/internal/db/sqlc/queries.sql.go",
+    "izlocitev": "generirano s sqlc"
+  },
+  {
+    "datoteka": "backend/internal/httpapi/AuthMiddleware.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/IntegrityMiddleware.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/attempts/aliases.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/attempts/finish_attempt.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/attempts/get_attempt_for_user.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/attempts/get_attempt_status.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/attempts/handler.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/attempts/helpers.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/attempts/list_quiz_attempts_admin.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/attempts/questions.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/attempts/routes.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/attempts/start_attempt.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/attempts/update_attempt_status.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/questions/aliases.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/questions/create_question.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/questions/delete_question.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/questions/handler.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/questions/routes.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/questions/update_question.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/aliases.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/archive_quiz.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/create_quiz.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/delete_quiz.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/get_full_quiz.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/get_quiz_info.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/get_quiz_leaderboard.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/handler.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/helpers.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/leaderboard_hub.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/list_categories.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/list_quizzes.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/publish_quiz-faulty.go",
+    "izlocitev": "test ali namenska mutacija"
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/publish_quiz.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/questions.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/routes.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/stream_leaderboard.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/quizzes/update_quiz.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/router.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/shared/auth.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/shared/db.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/shared/http.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/shared/null.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/shared/quiz.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/shared/scoring-faulty.go",
+    "izlocitev": "test ali namenska mutacija"
+  },
+  {
+    "datoteka": "backend/internal/httpapi/shared/scoring.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/shared/types.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/aliases.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/create_user.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/delete_user.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/get_open_sessions.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/get_submissions.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/get_user_by_email.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/get_user_info.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/handler.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/helpers.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/questions.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/routes.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/update_display_name.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/update_preferences.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/internal/httpapi/users/update_role.go",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "backend/migrations/000001_init.down.sql",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/migrations/000001_init.up.sql",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/migrations/000002_constraints_and_intervals.down.sql",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/migrations/000002_constraints_and_intervals.up.sql",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/migrations/000003_add_category_and_image.down.sql",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/migrations/000003_add_category_and_image.up.sql",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/migrations/000004_leaderboard_notify.down.sql",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/migrations/000004_leaderboard_notify.up.sql",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/private/tests/quizzes/publish_lock_quality_test.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/private/tests/quizzes/publish_quiz_test.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/private/tests/shared/auth_test.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/private/tests/shared/decode_json_test.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/private/tests/shared/http_test.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/private/tests/shared/leaderboard_quality_test.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/private/tests/shared/normalize_limit_test.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/private/tests/shared/null_test.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/private/tests/shared/quiz_mapping_test.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/private/tests/shared/scoring_quality_test.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/private/tests/shared/scoring_test.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/private/tests/shared/update_attempt_status_test.go",
+    "izlocitev": "test, pomožni ukaz ali dokumentacija"
+  },
+  {
+    "datoteka": "backend/scripts/demonstrate_mutations.ps1",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "backend/sqlc.yaml",
+    "izlocitev": "konfiguracija, SQL, dokumentacija ali drugo gradivo"
+  },
+  {
+    "datoteka": "next/src/app/about/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/admin/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/admin/quizzes/[id]/attempts/[userId]/error.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/admin/quizzes/[id]/attempts/[userId]/loading.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/admin/quizzes/[id]/attempts/[userId]/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/admin/quizzes/[id]/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/admin/quizzes/[id]/results/error.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/admin/quizzes/[id]/results/loading.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/admin/quizzes/[id]/results/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/admin/quizzes/archived/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/admin/quizzes/new/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/admin/quizzes/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/api/admin/users/role/route.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/api/ai/generate-questions/route.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/api/proxy/[...path]/route.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/api/proxy/quizzes/[id]/leaderboard/stream/route.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/api/session/route.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/api/upload/route.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/attempts/[id]/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/attempts/[id]/result/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/dashboard/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/favicon.ico",
+    "izlocitev": "gradivo ali slog"
+  },
+  {
+    "datoteka": "next/src/app/globals.css",
+    "izlocitev": "gradivo ali slog"
+  },
+  {
+    "datoteka": "next/src/app/layout.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/login/LoginForm.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/login/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/manifest.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/privacy/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/quizzes/[id]/leaderboard/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/quizzes/[id]/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/quizzes/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/robots.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/sitemap.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/app/terms/page.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/AdminAttemptReview.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/AdminQuizAttemptsSection.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/AdminQuizBrowser.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/AdminQuizEditor.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/AdminQuizForm.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/AdminQuizMobileActions.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/AdminRoleManager.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/AdminRouteError.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/admin-quiz-actions.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/admin-quiz-form-shared.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/admin-quiz-form-ui.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/data/quiz-mappers.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/data/quiz-result-types.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/admin/data/quiz-results.server.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/attempts/AttemptPlayer.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/attempts/AttemptResult.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/auth/LogoutButton.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/dashboard/DashboardOpenSessionsPanel.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/dashboard/DashboardPanelPrimitives.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/dashboard/DashboardProfileCard.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/home/FeatureCards.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/home/HeroSection.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/layout/CookieDisclaimer.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/layout/SiteFooter.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/layout/SiteHeader.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/layout/StaticInfoPage.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/navigation/MobileBottomNav.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/quizzes/QuizBrowser.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/quizzes/QuizCard.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/quizzes/QuizDetailCard.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/quizzes/QuizLeaderboardMini.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/quizzes/QuizLeaderboardTable.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/ui/badge.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/ui/button.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/ui/card.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/ui/input.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/components/ui/separator.tsx",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/i18n/request.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/i18n/routing.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/api/proxy-client.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/api/request-integrity.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/api/server-fetch.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/auth/server-auth.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/clients/firebase-admin.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/clients/firebase-client.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/clients/supabase.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/formatting/quiz-results.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/hooks/use-leaderboard.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/mappers/quiz.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/navigation/routes.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/navigation/search-params.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/types.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/uploads/images.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/lib/utils/index.ts",
+    "izlocitev": ""
+  },
+  {
+    "datoteka": "next/src/proxy.ts",
+    "izlocitev": ""
+  }
+]

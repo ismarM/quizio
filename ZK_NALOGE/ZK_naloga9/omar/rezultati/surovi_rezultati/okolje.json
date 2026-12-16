@@ -1,0 +1,9 @@
+{
+  "commit": "1180c34fdd3bd6d5014b8aa36c509af2f0b70376",
+  "Node": "v24.18.0",
+  "Go": "go version go1.27.0 windows/amd64",
+  "gocyclo": "v0.6.0",
+  "ESLint": "9.39.4",
+  "@typescript-eslint/parser": "8.59.3",
+  "TypeScript": "5.9.3"
+}

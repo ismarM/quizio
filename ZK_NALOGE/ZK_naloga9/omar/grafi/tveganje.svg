@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="938" height="364" viewBox="0 0 938 364" role="img" aria-labelledby="title summary">
+  <title id="title">Ravni tveganja za ciklomatično kompleksnost</title><desc id="summary">Odstotek funkcij in metod po jeziku. Kriteriji so začasni. Go · nizko 82.73. Go · srednje 15.45. Go · visoko 1.82. Go · zelo visoko 0. Go · ni mogoče zanesljivo razvrstiti 0. TypeScript/TSX · nizko 97.65. TypeScript/TSX · srednje 2.2. TypeScript/TSX · visoko 0.15. TypeScript/TSX · zelo visoko 0. TypeScript/TSX · ni mogoče zanesljivo razvrstiti 0</desc>
+  <rect width="100%" height="100%" rx="12" fill="#f3f6fa"/>
+  <g font-family="system-ui,sans-serif" fill="#182634">
+  <text x="20" y="35" font-size="22" font-weight="700">Ravni tveganja za ciklomatično kompleksnost</text>
+  <text x="20" y="58" font-size="13">Odstotek funkcij in metod po jeziku. Kriteriji so začasni.</text>
+  <text x="20" y="94" font-size="12">Go · nizko</text>
+  <rect x="390" y="81" width="397.10" height="16" rx="3" fill="#197050"/>
+  <text x="794.10" y="94" font-size="12">82.73</text>
+  <text x="20" y="121" font-size="12">Go · srednje</text>
+  <rect x="390" y="108" width="74.16" height="16" rx="3" fill="#a16b05"/>
+  <text x="471.16" y="121" font-size="12">15.45</text>
+  <text x="20" y="148" font-size="12">Go · visoko</text>
+  <rect x="390" y="135" width="8.74" height="16" rx="3" fill="#b53841"/>
+  <text x="405.74" y="148" font-size="12">1.82</text>
+  <text x="20" y="175" font-size="12">Go · zelo visoko</text>
+  <rect x="390" y="162" width="0.00" height="16" rx="3" fill="#64286e"/>
+  <text x="397.00" y="175" font-size="12">0</text>
+  <text x="20" y="202" font-size="12">Go · ni mogoče zanesljivo razvrstiti</text>
+  <rect x="390" y="189" width="0.00" height="16" rx="3" fill="#68737b"/>
+  <text x="397.00" y="202" font-size="12">0</text>
+  <text x="20" y="229" font-size="12">TypeScript/TSX · nizko</text>
+  <rect x="390" y="216" width="468.72" height="16" rx="3" fill="#197050"/>
+  <text x="865.72" y="229" font-size="12">97.65</text>
+  <text x="20" y="256" font-size="12">TypeScript/TSX · srednje</text>
+  <rect x="390" y="243" width="10.56" height="16" rx="3" fill="#a16b05"/>
+  <text x="407.56" y="256" font-size="12">2.2</text>
+  <text x="20" y="283" font-size="12">TypeScript/TSX · visoko</text>
+  <rect x="390" y="270" width="0.72" height="16" rx="3" fill="#b53841"/>
+  <text x="397.72" y="283" font-size="12">0.15</text>
+  <text x="20" y="310" font-size="12">TypeScript/TSX · zelo visoko</text>
+  <rect x="390" y="297" width="0.00" height="16" rx="3" fill="#64286e"/>
+  <text x="397.00" y="310" font-size="12">0</text>
+  <text x="20" y="337" font-size="12">TypeScript/TSX · ni mogoče zanesljivo razvrstiti</text>
+  <rect x="390" y="324" width="0.00" height="16" rx="3" fill="#68737b"/>
+  <text x="397.00" y="337" font-size="12">0</text>
+  </g>
+</svg>

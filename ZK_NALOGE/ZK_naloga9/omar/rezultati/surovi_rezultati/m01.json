@@ -1,0 +1,242 @@
+[
+  {
+    "sklop": "Prijava in seja",
+    "sledi": [
+      {
+        "vrsta": "koda",
+        "datoteka": "next/src/app/login/LoginForm.tsx",
+        "iskani_niz": "await signInWithEmailAndPassword",
+        "vrstice": [
+          96
+        ]
+      },
+      {
+        "vrsta": "koda",
+        "datoteka": "next/src/app/api/session/route.ts",
+        "iskani_niz": "await adminAuth.createSessionCookie",
+        "vrstice": [
+          106
+        ]
+      },
+      {
+        "vrsta": "test",
+        "datoteka": "testing/functional_testing/tests/01-theme-language.spec.ts",
+        "iskani_niz": "test(\"TC-01-04",
+        "vrstice": [
+          135
+        ]
+      }
+    ]
+  },
+  {
+    "sklop": "Brskanje in podrobnosti kviza",
+    "sledi": [
+      {
+        "vrsta": "koda",
+        "datoteka": "next/src/app/quizzes/page.tsx",
+        "iskani_niz": "<QuizBrowser",
+        "vrstice": [
+          57
+        ]
+      },
+      {
+        "vrsta": "koda",
+        "datoteka": "next/src/app/quizzes/[id]/page.tsx",
+        "iskani_niz": "<QuizDetailCard",
+        "vrstice": [
+          70
+        ]
+      },
+      {
+        "vrsta": "test",
+        "datoteka": "testing/functional_testing/omar/scenarios.spec.ts",
+        "iskani_niz": "await startQuiz(userPage, quiz)",
+        "vrstice": [
+          60
+        ]
+      }
+    ]
+  },
+  {
+    "sklop": "Skrbniško upravljanje kviza",
+    "sledi": [
+      {
+        "vrsta": "koda",
+        "datoteka": "backend/internal/httpapi/quizzes/create_quiz.go",
+        "iskani_niz": " CreateQuiz(",
+        "vrstice": [
+          22
+        ]
+      },
+      {
+        "vrsta": "koda",
+        "datoteka": "backend/internal/httpapi/quizzes/publish_quiz.go",
+        "iskani_niz": " PublishQuiz(",
+        "vrstice": [
+          28
+        ]
+      },
+      {
+        "vrsta": "test",
+        "datoteka": "testing/functional_testing/tests/02-admin-create-quiz.spec.ts",
+        "iskani_niz": "test(\"TC-02-02",
+        "vrstice": [
+          191
+        ]
+      },
+      {
+        "vrsta": "test",
+        "datoteka": "testing/functional_testing/ismar/scenarios.spec.ts",
+        "iskani_niz": "test(\"ISM-FT-01",
+        "vrstice": [
+          9
+        ]
+      }
+    ]
+  },
+  {
+    "sklop": "Sestavljanje vprašanj",
+    "sledi": [
+      {
+        "vrsta": "koda",
+        "datoteka": "backend/internal/httpapi/quizzes/create_quiz.go",
+        "iskani_niz": "qtx.CreateQuestion",
+        "vrstice": [
+          90
+        ]
+      },
+      {
+        "vrsta": "koda",
+        "datoteka": "backend/internal/httpapi/quizzes/create_quiz.go",
+        "iskani_niz": "qtx.CreateAnswer",
+        "vrstice": [
+          106
+        ]
+      },
+      {
+        "vrsta": "test",
+        "datoteka": "testing/functional_testing/tests/02-admin-create-quiz.spec.ts",
+        "iskani_niz": "test(\"TC-02-03",
+        "vrstice": [
+          212
+        ]
+      }
+    ]
+  },
+  {
+    "sklop": "Reševanje in shranjevanje odgovorov",
+    "sledi": [
+      {
+        "vrsta": "koda",
+        "datoteka": "backend/internal/httpapi/attempts/update_attempt_status.go",
+        "iskani_niz": "h.queries.UpsertAttemptQuestion",
+        "vrstice": [
+          107
+        ]
+      },
+      {
+        "vrsta": "test",
+        "datoteka": "ZK_NALOGE/ZK_naloga6/omar/testi/additional.spec.ts",
+        "iskani_niz": "expect((await restored.json()).responses",
+        "vrstice": [
+          152
+        ]
+      }
+    ]
+  },
+  {
+    "sklop": "Zaključek in rezultat",
+    "sledi": [
+      {
+        "vrsta": "koda",
+        "datoteka": "backend/internal/httpapi/attempts/finish_attempt.go",
+        "iskani_niz": "h.buildAttemptResult",
+        "vrstice": [
+          65
+        ]
+      },
+      {
+        "vrsta": "test",
+        "datoteka": "testing/functional_testing/ismar/scenarios.spec.ts",
+        "iskani_niz": "test(\"ISM-FT-02",
+        "vrstice": [
+          29
+        ]
+      },
+      {
+        "vrsta": "test",
+        "datoteka": "testing/functional_testing/omar/scenarios.spec.ts",
+        "iskani_niz": "test(\"OMR-FT-02",
+        "vrstice": [
+          49
+        ]
+      }
+    ]
+  },
+  {
+    "sklop": "Zgodovina in nastavitve uporabnika",
+    "sledi": [
+      {
+        "vrsta": "koda",
+        "datoteka": "next/src/app/dashboard/page.tsx",
+        "iskani_niz": "/api/users/me/submissions",
+        "vrstice": [
+          94
+        ]
+      },
+      {
+        "vrsta": "koda",
+        "datoteka": "backend/internal/httpapi/users/update_preferences.go",
+        "iskani_niz": " UpdatePreferences(",
+        "vrstice": [
+          20
+        ]
+      },
+      {
+        "vrsta": "test",
+        "datoteka": "testing/functional_testing/tests/03-attempt-history.spec.ts",
+        "iskani_niz": "test(\"TC-03-01",
+        "vrstice": [
+          30
+        ]
+      },
+      {
+        "vrsta": "test",
+        "datoteka": "testing/functional_testing/tests/01-theme-language.spec.ts",
+        "iskani_niz": "test(\"TC-01-02",
+        "vrstice": [
+          101
+        ]
+      }
+    ]
+  },
+  {
+    "sklop": "Lestvica",
+    "sledi": [
+      {
+        "vrsta": "koda",
+        "datoteka": "backend/internal/httpapi/quizzes/stream_leaderboard.go",
+        "iskani_niz": " StreamLeaderboard(",
+        "vrstice": [
+          25
+        ]
+      },
+      {
+        "vrsta": "test",
+        "datoteka": "testing/functional_testing/omar/scenarios.spec.ts",
+        "iskani_niz": "test(\"OMR-FT-03",
+        "vrstice": [
+          92
+        ]
+      },
+      {
+        "vrsta": "test",
+        "datoteka": "testing/functional_testing/omar/scenarios.spec.ts",
+        "iskani_niz": "expect(row).toContainText",
+        "vrstice": [
+          133
+        ]
+      }
+    ]
+  }
+]
