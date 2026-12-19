@@ -165,7 +165,9 @@ export function getValidationErrors({
 }
 
 export function createId() {
-  if ("randomUUID" in crypto) {
+  // crypto.randomUUID je na voljo le v varnem kontekstu (HTTPS/localhost);
+  // getRandomValues pa povsod, zato ga uporabimo kot kriptografsko varen nadomestek.
+  if (typeof crypto.randomUUID === "function") {
     return crypto.randomUUID();
   }
   const bytes = crypto.getRandomValues(new Uint8Array(16));
