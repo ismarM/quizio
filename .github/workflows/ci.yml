@@ -131,7 +131,11 @@ jobs:
 
       - name: Go tests with coverage (vhod za SonarQube)
         working-directory: ./backend
-        run: go test -coverpkg=./... -coverprofile=coverage.out ./...
+        run: |
+          go test -coverpkg=./... -coverprofile=coverage.out ./...
+          # go.mod je v backend/, ne v korenu repozitorija, zato SonarQube ne zna preslikati
+          # poti modula (github.com/ismarM/quizio/...) v datoteke projekta. Prepišemo jih v absolutne.
+          sed -i "s#^github.com/ismarM/quizio/#$GITHUB_WORKSPACE/backend/#" coverage.out
 
       - name: Set up Node.js (za analizo JS/TS)
         uses: actions/setup-node@v4
