@@ -84,7 +84,7 @@ function AdminQuizBrowserInner({
   const statusOptions = archivedView ? archivedStatuses : activeStatuses;
   const categoryOptions = useMemo(() => {
     const unique = new Set(quizzes.map((quiz) => quiz.category));
-    return ["all", ...Array.from(unique).sort()];
+    return ["all", ...Array.from(unique).sort((a, b) => a.localeCompare(b))];
   }, [quizzes]);
 
   useEffect(() => {

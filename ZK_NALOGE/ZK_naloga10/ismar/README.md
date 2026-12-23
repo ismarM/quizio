@@ -10,4 +10,4 @@ Ker je vsaka analiza prva, quality gate preveri celotno analizirano kodo. Zahtev
 
 ## Prikaz na vajah
 
-V GitHub Actions odpri CI za vejo t3/sonarqube-ismar. Pokaži dogodek push, korak SonarQube scan, tabelo pogojev v povzetku in datoteke JSON v artefaktu. Pri seznamih težav in varnostnih točk je izvoženih največ prvih 500 zadetkov.
+V GitHub Actions odpri CI za vejo t3/sonarqube-ismar. Pokaži dogodek push, korak SonarQube scan, tabelo pogojev v povzetku in datoteke JSON v artefaktu. Seznam težav vsebuje prvih 500 zadetkov. Za varnostne točke je prikazano skupno število.

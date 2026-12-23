@@ -199,7 +199,6 @@ jobs:
           curl "${A[@]}" "$SONAR_HOST_URL/api/measures/component?component=$K&metricKeys=$M" > sonar-report/measures.json
           curl "${A[@]}" "$SONAR_HOST_URL/api/qualitygates/project_status?projectKey=$K" > sonar-report/quality-gate.json
           curl "${A[@]}" "$SONAR_HOST_URL/api/issues/search?componentKeys=$K&resolved=false&ps=500" > sonar-report/issues.json
-          curl "${A[@]}" "$SONAR_HOST_URL/api/hotspots/search?projectKey=$K&ps=500" > sonar-report/hotspots.json
 
           rating() { case "$1" in 1.0) echo A;; 2.0) echo B;; 3.0) echo C;; 4.0) echo D;; 5.0) echo E;; *) echo "$1";; esac; }
           v() { jq -r --arg m "$1" '.component.measures[] | select(.metric==$m) | .value' sonar-report/measures.json; }
