@@ -2,12 +2,17 @@ name: CI
 
 on:
   push:
-    branches: [main, master]
+    branches: ['**']
   pull_request:
     branches: [main, master]
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   frontend:
+    if: github.event_name != 'push' || github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
     name: Frontend + BFF (Next.js)
     runs-on: ubuntu-latest
 
@@ -53,6 +58,7 @@ jobs:
         run: npm run build
 
   backend:
+    if: github.event_name != 'push' || github.ref == 'refs/heads/main' || github.ref == 'refs/heads/master'
     name: Backend (Go)
     runs-on: ubuntu-latest
 
@@ -97,3 +103,134 @@ jobs:
           name: backend-coverage
           path: backend/coverage.out
           if-no-files-found: ignore
+
+  sonarqube:
+    name: SonarQube (Community Build)
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    # SonarQube Community Build teče kot servisni vsebnik ob jobu (efemerni strežnik).
+    # Ne potrebuje zunanjega računa ali skrivnosti; rezultati gredo v povzetek joba in artefakt.
+    services:
+      sonarqube:
+        image: sonarqube:community
+        ports:
+          - 9000:9000
+        env:
+          SONAR_ES_BOOTSTRAP_CHECKS_DISABLE: 'true'
+
+    env:
+      SONAR_HOST_URL: http://localhost:9000
+      SONAR_PROJECT_KEY: quizio
+
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 0 # celotna zgodovina za SCM (blame) podatke
+
+      - name: Set up Node.js (za analizo JS/TS)
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20.19.0
+          cache: npm
+          cache-dependency-path: next/package-lock.json
+
+      - name: Install frontend dependencies (tipi za analizo TS)
+        working-directory: ./next
+        run: npm ci --ignore-scripts
+
+      - name: Wait for SonarQube server
+        run: |
+          for i in $(seq 1 60); do
+            STATUS=$(curl -s "$SONAR_HOST_URL/api/system/status" | jq -r '.status' 2>/dev/null || true)
+            echo "[$i] status=$STATUS"
+            [ "$STATUS" = "UP" ] && exit 0
+            sleep 5
+          done
+          echo "SonarQube se ni zagnal v 5 minutah" && exit 1
+
+      - name: Configure SonarQube (geslo, žeton, quality gate)
+        run: |
+          PASS="Ci-$(openssl rand -hex 12)-Aa1!"
+          echo "::add-mask::$PASS"
+          curl -sf -u admin:admin -X POST "$SONAR_HOST_URL/api/users/change_password" \
+            --data-urlencode "login=admin" --data-urlencode "previousPassword=admin" \
+            --data-urlencode "password=$PASS"
+          A=(-sf -u "admin:$PASS")
+
+          TOKEN=$(curl "${A[@]}" -X POST "$SONAR_HOST_URL/api/user_tokens/generate" \
+            --data-urlencode "name=ci-${GITHUB_RUN_ID}" --data-urlencode "type=GLOBAL_ANALYSIS_TOKEN" | jq -er '.token')
+          echo "::add-mask::$TOKEN"
+          echo "SONAR_TOKEN=$TOKEN" >> "$GITHUB_ENV"
+          echo "SONAR_ADMIN_AUTH=admin:$PASS" >> "$GITHUB_ENV"
+
+          # Lastni quality gate nad celotno kodo: strežnik je efemeren, zato je vsaka
+          # analiza "prva" in pogoji privzetega "Sonar way" (samo nova koda) se ne bi ovrednotili.
+          G=Quizio
+          curl "${A[@]}" -X POST "$SONAR_HOST_URL/api/qualitygates/create" --data-urlencode "name=$G" > /dev/null
+          cond() {
+            curl "${A[@]}" -X POST "$SONAR_HOST_URL/api/qualitygates/create_condition" \
+              --data-urlencode "gateName=$G" --data-urlencode "metric=$1" \
+              --data-urlencode "op=$2" --data-urlencode "error=$3" > /dev/null
+            echo "pogoj: $1 $2 $3"
+          }
+          cond security_rating          GT 1    # varnost: ocena A (brez ranljivosti)
+          cond reliability_rating       GT 3    # zanesljivost: najmanj ocena C (brez kritičnih/blocker hroščev)
+          cond sqale_rating             GT 1    # vzdrževalnost: ocena A
+          cond duplicated_lines_density GT 10   # podvojena koda največ 10 %
+          curl "${A[@]}" -X POST "$SONAR_HOST_URL/api/qualitygates/set_as_default" --data-urlencode "name=$G"
+
+      - name: SonarQube scan
+        uses: SonarSource/sonarqube-scan-action@v6
+        with:
+          args: >
+            -Dsonar.projectVersion=${{ github.sha }}
+            -Dsonar.qualitygate.wait=true
+            -Dsonar.qualitygate.timeout=300
+
+      - name: Export SonarQube results
+        if: always() && env.SONAR_ADMIN_AUTH != ''
+        run: |
+          mkdir -p sonar-report
+          A=(-fsS -u "$SONAR_ADMIN_AUTH")
+          K=$SONAR_PROJECT_KEY
+          M=ncloc,files,functions,complexity,cognitive_complexity,bugs,vulnerabilities,code_smells,security_hotspots,duplicated_lines_density,reliability_rating,security_rating,sqale_rating,sqale_index
+          curl "${A[@]}" "$SONAR_HOST_URL/api/measures/component?component=$K&metricKeys=$M" > sonar-report/measures.json
+          curl "${A[@]}" "$SONAR_HOST_URL/api/qualitygates/project_status?projectKey=$K" > sonar-report/quality-gate.json
+          curl "${A[@]}" "$SONAR_HOST_URL/api/issues/search?componentKeys=$K&resolved=false&ps=500" > sonar-report/issues.json
+
+          rating() { case "$1" in 1.0) echo A;; 2.0) echo B;; 3.0) echo C;; 4.0) echo D;; 5.0) echo E;; *) echo "$1";; esac; }
+          v() { jq -r --arg m "$1" '.component.measures[] | select(.metric==$m) | .value' sonar-report/measures.json; }
+          {
+            echo "## SonarQube – rezultati analize (\`${GITHUB_SHA::7}\`)"
+            echo
+            echo "**Quality gate:** $(jq -r '.projectStatus.status' sonar-report/quality-gate.json)"
+            echo
+            echo "| Pogoj | Dejanska vrednost | Prag | Stanje |"
+            echo "|---|---|---|---|"
+            jq -r '.projectStatus.conditions[] | "| \(.metricKey) | \(.actualValue) | \(.comparator) \(.errorThreshold) | \(.status) |"' sonar-report/quality-gate.json
+            echo
+            echo "| Metrika | Vrednost |"
+            echo "|---|---|"
+            echo "| NCLOC | $(v ncloc) |"
+            echo "| Hrošči (bugs) | $(v bugs) – ocena $(rating "$(v reliability_rating)") |"
+            echo "| Ranljivosti | $(v vulnerabilities) – ocena $(rating "$(v security_rating)") |"
+            echo "| Varnostne točke (hotspots) | $(v security_hotspots) |"
+            echo "| Code smells | $(v code_smells) – ocena $(rating "$(v sqale_rating)") |"
+            echo "| Tehnični dolg (min) | $(v sqale_index) |"
+            echo "| Podvojene vrstice | $(v duplicated_lines_density) % |"
+            echo "| Ciklomatična kompleksnost | $(v complexity) |"
+            echo
+            echo "**Odprte težave po resnosti (prvih 500)**"
+            echo
+            jq -r '[.issues[].severity] | group_by(.) | map("- \(.[0]): \(length)") | .[]' sonar-report/issues.json
+          } | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload SonarQube report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: sonarqube-report
+          path: sonar-report/
+          if-no-files-found: error
