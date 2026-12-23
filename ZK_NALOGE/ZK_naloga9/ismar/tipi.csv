@@ -1,0 +1,7 @@
+type,nom,wmc,cbo,lcom4,tveganje_wmc,tveganje_cbo,tveganje_lcom4,najvišje
+quizzes.Handler,18,120,36,1,zelo visoko,visoko,nizko,zelo visoko
+attempts.Handler,10,93,19,1,zelo visoko,visoko,nizko,zelo visoko
+users.Handler,11,55,23,1,zelo visoko,visoko,nizko,zelo visoko
+questions.Handler,5,50,13,1,zelo visoko,zmerno,nizko,zelo visoko
+quizzes.LeaderboardHub,7,23,2,1,zmerno,nizko,nizko,zmerno
+config.Config,2,2,0,2,nizko,nizko,zmerno,zmerno
